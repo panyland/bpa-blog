@@ -119,37 +119,73 @@ body {
 .blogikirjoitukset {
   display: grid;
   grid-template-columns: repeat(3, minmax(400px, auto));
-  grid-auto-rows: minmax(400px, auto);
+  grid-auto-rows: minmax(200px, auto);
   grid-gap: 30px;
   margin: 40px auto;
   animation: fade-in ease-in-out 1s forwards;
 }
 
 .blogikirjoitus {
-  border: 1px solid #ccc;
+  border: 2px solid var(--part-color, #ccc);
   border-radius: 15px;
   box-shadow: 2px 2px #ddd;
   width: 400px;
-  height: 400px;
+  height: 200px;
   transition: transform 0.4s ease;
 }
+
+/* Series part colour coding (card border only) */
+.part-1 { --part-color: #9dbbdc; }
+.part-2 { --part-color: #e0a3a3; }
+.part-3 { --part-color: #bba8dd; }
+.part-4 { --part-color: #e8c08f; }
+.part-5 { --part-color: #e3a9c2; }
+.part-6 { --part-color: #95cfc2; }
+.part-7 { --part-color: #b1cf98; }
+.part-8 { --part-color: #d8c98a; }
+.part-9 { --part-color: #a9b3bf; }
 
 .blogi-ikkuna {
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
+  gap: 10px;
   height: 100%;
+  padding: 0 15px;
 }
 
 .blogikirjoitukset a {
+  display: block;
+  height: 100%;
   color: inherit;
   text-decoration: none;
 }
 
 .blogikuva {
   width: 100%;
-  height: 75%;
+  height: 70%;
+  object-fit: contain;
   border-radius: 15px;
+}
+
+/* Cards with a thumbnail: image on top, title and part label below */
+.blogikirjoitus:has(.blogikuva) {
+  height: 360px;
+}
+
+.blogikirjoitus:has(.blogikuva) .blogi-ikkuna {
+  justify-content: flex-start;
+  padding: 0 0 12px;
+  gap: 0;
+}
+
+.blogikirjoitus:has(.blogikuva) .blogi-ikkuna h3 {
+  margin-top: auto;
+}
+
+.blogikirjoitus:has(.blogikuva) .blogi-ikkuna p {
+  margin: 8px 0 auto;
 }
 
 .blogi-ikkuna h3 {
@@ -161,7 +197,9 @@ body {
 }
 
 .blogi-ikkuna p {
-  margin: auto;
+  margin: 0;
+  font-size: 14px;
+  color: #666;
 }
 
 .blogikirjoitus:hover {
@@ -186,6 +224,11 @@ body {
 
 .blogiteksti p {
   font-weight: normal;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.aiheet {
   font-size: 18px;
   line-height: 1.7;
 }
@@ -222,11 +265,14 @@ body {
 @media screen and (max-width: 890px) {
   .blogikirjoitukset {
     grid-template-columns: repeat(2, minmax(320px, auto));
-    grid-auto-rows: minmax(320px, auto);
+    grid-auto-rows: minmax(180px, auto);
   }
   .blogikirjoitus {
     width: 320px;
-    height: 320px;
+    height: 180px;
+  }
+  .blogikirjoitus:has(.blogikuva) {
+    height: 300px;
   }
   .blogi-ikkuna h3 {
     font-size: 16px;
@@ -235,7 +281,7 @@ body {
   }
   .blogi-ikkuna p {
     font-size: 12px;
-    margin: auto;
+    margin: 0;
   }
 }
 
@@ -245,7 +291,10 @@ body {
   }
   .blogikirjoitus {
     width: 400px;
-    height: 400px;
+    height: 200px;
+  }
+  .blogikirjoitus:has(.blogikuva) {
+    height: 360px;
   }
   .blogi-ikkuna h3 {
     font-size: revert;
@@ -253,8 +302,8 @@ body {
     margin-bottom: 0;
   }
   .blogi-ikkuna p {
-    font-size: revert;
-    margin: auto;
+    font-size: 14px;
+    margin: 0;
   }
 }
 
@@ -279,7 +328,10 @@ body {
   }
   .blogikirjoitus {
     width: 320px;
-    height: 320px;
+    height: 180px;
+  }
+  .blogikirjoitus:has(.blogikuva) {
+    height: 300px;
   }
   .blogi-ikkuna h3 {
     font-size: 16px;
@@ -288,7 +340,7 @@ body {
   }
   .blogi-ikkuna p {
     font-size: 12px;
-    margin: auto;
+    margin: 0;
   }
   .blogiteksti h1 {
     font-size: 25px;

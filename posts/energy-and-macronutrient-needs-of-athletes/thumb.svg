@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d8c98a"/></marker>
+</defs>
+<rect width="400" height="300" fill="#fff"/>
+<g fill="none" stroke="#444" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M200 150 L200.0 55.0 A95 95 0 1 1 170.6 240.4 Z" fill="#d8c98a" stroke="#d8c98a"/><circle cx="200" cy="150" r="95"/><path d="M200 150 L109.6 120.6 M200 150 L200.0 55.0 M200 150 L170.6 240.4"/><path d="M55 70 L55 230 M43 70 L43 105 Q43 118 55 118 Q67 118 67 105 L67 70"/><path d="M345 230 L345 70 Q365 95 360 150 L345 150"/>
+</g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d8c98a"/></marker>
+</defs>
+<rect width="400" height="300" fill="#fff"/>
+<g fill="none" stroke="#444" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M25 250 L135 70 L195 150 L235 105 L310 250 Z"/><path d="M110 111 L135 70 L160 103 L148 96 L135 108 L122 96 Z" fill="#444"/><circle cx="317" cy="235" r="4" fill="#d8c98a" stroke="#d8c98a" stroke-width="2"/><circle cx="329" cy="235" r="4" fill="#d8c98a" stroke="#d8c98a" stroke-width="2"/><circle cx="341" cy="235" r="4" fill="#d8c98a" stroke="#d8c98a" stroke-width="2"/><circle cx="353" cy="235" r="4" fill="#d8c98a" stroke="#d8c98a" stroke-width="2"/><circle cx="323" cy="205" r="4" fill="#d8c98a" stroke="#d8c98a" stroke-width="2"/><circle cx="335" cy="205" r="4" fill="#d8c98a" stroke="#d8c98a" stroke-width="2"/><circle cx="347" cy="205" r="4" fill="#d8c98a" stroke="#d8c98a" stroke-width="2"/><circle cx="323" cy="175" r="4" fill="#d8c98a" stroke="#d8c98a" stroke-width="2"/><circle cx="335" cy="175" r="4" fill="#d8c98a" stroke="#d8c98a" stroke-width="2"/><circle cx="347" cy="175" r="4" fill="#d8c98a" stroke="#d8c98a" stroke-width="2"/><circle cx="329" cy="145" r="4" fill="#d8c98a" stroke="#d8c98a" stroke-width="2"/><circle cx="341" cy="145" r="4" fill="#d8c98a" stroke="#d8c98a" stroke-width="2"/><circle cx="335" cy="115" r="4" fill="#d8c98a" stroke="#d8c98a" stroke-width="2"/><circle cx="335" cy="85" r="4" fill="#d8c98a" stroke="#d8c98a" stroke-width="2"/>
+</g>
+</svg>

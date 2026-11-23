@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e3a9c2"/></marker>
+</defs>
+<rect width="400" height="300" fill="#fff"/>
+<g fill="none" stroke="#444" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#e4e4e4" stroke-width="1"><line x1="30" y1="30" x2="30" y2="270"/><line x1="60" y1="30" x2="60" y2="270"/><line x1="90" y1="30" x2="90" y2="270"/><line x1="120" y1="30" x2="120" y2="270"/><line x1="150" y1="30" x2="150" y2="270"/><line x1="180" y1="30" x2="180" y2="270"/><line x1="210" y1="30" x2="210" y2="270"/><line x1="240" y1="30" x2="240" y2="270"/><line x1="270" y1="30" x2="270" y2="270"/><line x1="300" y1="30" x2="300" y2="270"/><line x1="330" y1="30" x2="330" y2="270"/><line x1="360" y1="30" x2="360" y2="270"/><line x1="30" y1="30" x2="370" y2="30"/><line x1="30" y1="60" x2="370" y2="60"/><line x1="30" y1="90" x2="370" y2="90"/><line x1="30" y1="120" x2="370" y2="120"/><line x1="30" y1="150" x2="370" y2="150"/><line x1="30" y1="180" x2="370" y2="180"/><line x1="30" y1="210" x2="370" y2="210"/><line x1="30" y1="240" x2="370" y2="240"/><line x1="30" y1="270" x2="370" y2="270"/></g><path d="M30 170 L50 170 Q60 150 70 170 L80 170 L85 182 L93 65 L101 198 L107 170 L125 170 Q140 132 155 170 L180 170 L200 170 Q210 150 220 170 L230 170 L235 182 L243 65 L251 198 L257 170 L275 170 Q290 132 305 170 L330 170 L370 170" stroke="#e3a9c2"/>
+</g>
+</svg>

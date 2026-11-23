@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#bba8dd"/></marker>
+</defs>
+<rect width="400" height="300" fill="#fff"/>
+<g fill="none" stroke="#444" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 150 Q200 60 350 150 Q200 240 50 150 Z"/><line x1="80" y1="150" x2="320" y2="150" stroke-width="3"/><ellipse cx="170" cy="150" rx="5" ry="24" stroke="#bba8dd" stroke-width="3"/><ellipse cx="181" cy="150" rx="5" ry="24" stroke="#bba8dd" stroke-width="3"/><ellipse cx="192" cy="150" rx="5" ry="24" stroke="#bba8dd" stroke-width="3"/><ellipse cx="203" cy="150" rx="5" ry="24" stroke="#bba8dd" stroke-width="3"/><ellipse cx="214" cy="150" rx="5" ry="24" stroke="#bba8dd" stroke-width="3"/><ellipse cx="225" cy="150" rx="5" ry="24" stroke="#bba8dd" stroke-width="3"/><path d="M200 126 C200 90 230 60 230 25" stroke="#bba8dd" stroke-width="3"/>
+</g>
+</svg>

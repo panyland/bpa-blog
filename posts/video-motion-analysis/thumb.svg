@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a9b3bf"/></marker>
+</defs>
+<rect width="400" height="300" fill="#fff"/>
+<g fill="none" stroke="#444" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="25" y="110" width="70" height="50" rx="6"/><path d="M95 125 L118 112 L118 158 L95 145"/><path d="M120 135 L225 55 M120 135 L215 260" stroke-width="2" stroke-dasharray="4 8"/><circle cx="262" cy="62" r="16"/><path d="M261 78 L256 160 M258 95 L292 125 L300 162 M256 160 L278 210 L272 255 M256 160 L236 210 L220 250"/><circle cx="258" cy="95" r="7" fill="#a9b3bf" stroke="#a9b3bf" stroke-width="2"/><circle cx="292" cy="125" r="7" fill="#a9b3bf" stroke="#a9b3bf" stroke-width="2"/><circle cx="256" cy="160" r="7" fill="#a9b3bf" stroke="#a9b3bf" stroke-width="2"/><circle cx="278" cy="210" r="7" fill="#a9b3bf" stroke="#a9b3bf" stroke-width="2"/><circle cx="272" cy="255" r="7" fill="#a9b3bf" stroke="#a9b3bf" stroke-width="2"/><circle cx="236" cy="210" r="7" fill="#a9b3bf" stroke="#a9b3bf" stroke-width="2"/>
+</g>
+</svg>

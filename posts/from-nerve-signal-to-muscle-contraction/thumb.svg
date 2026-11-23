@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0a3a3"/></marker>
+</defs>
+<rect width="400" height="300" fill="#fff"/>
+<g fill="none" stroke="#444" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 80 L40 220 M360 80 L360 220"/><path d="M40 105 L188 105 M212 105 L360 105 M40 195 L188 195 M212 195 L360 195" stroke-width="3"/><line x1="110" y1="150" x2="290" y2="150" stroke-width="10"/><path d="M120 144 L108 112 M120 156 L108 188" stroke="#e0a3a3" stroke-width="4"/><path d="M142 144 L130 112 M142 156 L130 188" stroke="#e0a3a3" stroke-width="4"/><path d="M164 144 L152 112 M164 156 L152 188" stroke="#e0a3a3" stroke-width="4"/><path d="M230 144 L242 112 M230 156 L242 188" stroke="#e0a3a3" stroke-width="4"/><path d="M252 144 L264 112 M252 156 L264 188" stroke="#e0a3a3" stroke-width="4"/><path d="M274 144 L286 112 M274 156 L286 188" stroke="#e0a3a3" stroke-width="4"/>
+</g>
+</svg>
