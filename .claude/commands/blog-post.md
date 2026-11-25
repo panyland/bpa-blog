@@ -1,119 +1,70 @@
-Write a new blog post for this sport science and biomedical engineering blog.
+Turn a finished Markdown draft from drafts/ into a post page, filling in its placeholders. The user writes the posts; do not write or rewrite their prose.
 
-**Topic:** $ARGUMENTS
+**Draft:** $ARGUMENTS (a slug or a path, e.g. `the-action-potential` or `drafts/the-action-potential.md`)
 
-Work through the steps below in order. At every **[WAIT FOR APPROVAL]** checkpoint, stop completely and do not proceed until the user explicitly says to continue.
-
----
-
-## Step 1 — Draft a PubMed search strategy [WAIT FOR APPROVAL]
-
-Propose a PubMed search strategy. Present it with:
-
-- **Query string** — a complete, valid PubMed query using MeSH terms (`[MeSH Terms]`), title/abstract keywords (`[tiab]`), Boolean operators (AND, OR, NOT), and any useful field tags
-- **Filters** — article types to prioritise (systematic reviews, meta-analyses, RCTs); language (English); suggested publication date range
-- **Estimated scope** — rough estimate of how many results to expect
-
-Stop here. Ask the user to approve, modify, or reject the strategy. Do not run any searches yet.
+The placeholder syntax is documented in `drafts/_template.md`.
 
 ---
 
-## Step 2 — Search PubMed and select articles [WAIT FOR APPROVAL]
+## Step 1 — Read and check [WAIT FOR APPROVAL]
 
-Once the strategy is approved, run the search using the NCBI E-utilities API (no API key needed). Use Bash tool to execute these curl calls.
+1. Read the draft. The slug is the file name; the `# heading` is the post title.
+2. Find the matching card in `index.html` (`posts/<slug>/index.html`) and note its part (`part-N` class and `Part N · ...` label). If there is no matching card or post folder, stop and ask.
+3. List every `[[...]]` placeholder with what you plan to put there:
+   - **FORMULA:** the LaTeX you will use, and whether it is block or inline.
+   - **IMAGE:** a one-line plan of the figure.
+   - **REF:** the full reference you found. Look it up on PubMed with NCBI E-utilities (`esearch.fcgi` then `efetch.fcgi?...&rettype=medline&retmode=text`) or by DOI. Never invent details; if you can't find it, say so.
+   - **TODO:** your answer, plus any change to the text you would suggest. Make no change unless the user approves it.
 
-**Search — retrieve up to 80 PMIDs:**
-```bash
-curl -s "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=QUERY_URL_ENCODED&retmax=80&retmode=json"
-```
-
-**Fetch metadata and abstracts in MEDLINE text format:**
-```bash
-curl -s -X POST "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi" \
-  -d "db=pubmed&id=PMID1,PMID2,...&rettype=medline&retmode=text"
-```
-
-The MEDLINE format returns fields like `TI` (title), `AU` (authors), `AB` (abstract), `TA` (journal), `DP` (date), `AID` (DOI). Read all abstracts and select the **8–12 most relevant** papers.
-
-Present the selected articles as a numbered list: title, first author et al., journal, year, PMID, and a one-sentence note on why it is relevant.
-
-Stop here. Ask the user to approve the list. The user may remove articles or ask for replacements before you continue.
+Stop and wait for the user to approve or adjust the list.
 
 ---
 
-## Step 3 — Write the blog post
+## Step 2 — Build the page
 
-After the article list is approved, write the post. Match the style of the existing posts on this site — read `posts/recovery/index.html` or `posts/hrv/index.html` for reference on tone, length, and structure:
-
-- Flowing, evidence-based paragraphs — scientific but accessible to an educated general audience
-- No unnecessary jargon; explain technical terms when they are essential
-- **No em dashes** (—) used as sentence separators; rephrase those as separate sentences or use commas instead
-- **No inline citations** — do not mention author names or years inside the body text
-- Cover the topic thoroughly but keep the writing concise — cut anything that does not add meaning
-- Length should match the topic: a focused topic warrants a shorter post, a complex one warrants a longer one; do not pad or artificially constrain
-- A **References** section at the end, formatted exactly like the existing posts:
-  `Author(s). Title. Journal. Year;volume(issue):pages. doi: ...`
-
----
-
-## Step 4 — Create the files
-
-1. Choose a short, lowercase, hyphenated slug from the topic (e.g. `vo2max`, `sleep`, `tendon-stiffness`)
-
-2. Create the directory `posts/{slug}/`
-
-3. Create `posts/{slug}/index.html` using this exact template structure — fill in the post title, date (today's date formatted as `DD Mon YYYY`, e.g. `03 Jun 2026`), and body content:
+Rewrite `posts/<slug>/index.html`. Keep the existing `<head>`, header, nav bar and part label. Replace the topic outline (`<ul class="aiheet">`) with the post body. Keep the user's wording exactly; only convert Markdown to HTML and fill placeholders.
 
 ```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Open+Sans:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="../../style.css">
-  <title>Paavo Nyländen</title>
-</head>
-<body>
-  <header class="otsikko">
-    <h1>Sport Science & Engineering</h1>
-    <p>By Paavo Nyländen</p>
-  </header>
-
-  <div class="navigointi"><a class="back-link" href="../../index.html">&#8592; Blog</a></div>
-
   <div class="blogiteksti">
     <h1>POST TITLE</h1>
-    <p>DD Mon YYYY</p>
+    <p>Part N · Part name</p>
 
-    <!-- paragraphs go here -->
+    <p>...</p>
+    <h2>Subheading</h2>
+    <p>...</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-1.svg" alt="Short description">
+      <figcaption>Figure 1. Caption.</figcaption>
+    </figure>
 
     <h2>References</h2>
     <div class="lahteet">
-      <!-- references go here, each in its own <p> -->
+      <p>Author A, Author B. Title. Journal. Year;volume(issue):pages. doi: ...</p>
     </div>
   </div>
-
-  <footer class="alatunniste">
-    <p>CONTACT</p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/paavonylanden/">Paavo Nyländen</a></p>
-  </footer>
-</body>
-</html>
 ```
 
-4. Add a new card at the **top** of the post grid in `index.html` (inside `.blogikirjoitukset`, before the first existing card), using `images/placeholder.png` and today's date:
+**Formulas.** Write them as LaTeX: `\[ ... \]` for a block, `\( ... \)` inline. If the post has any formulas, add KaTeX to `<head>`:
 
 ```html
-<div class="blogikirjoitus">
-  <a href="posts/{slug}/index.html">
-    <div class="blogi-ikkuna">
-      <img class="blogikuva" src="images/placeholder.png" alt="{Topic}">
-      <h3>{Post title}</h3>
-      <p>DD Mon YYYY</p>
-    </div>
-  </a>
-</div>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body)"></script>
 ```
+
+If the user wrote `$...$` or `$$...$$` themselves, convert them to the `\( \)` / `\[ \]` forms. Otherwise a `$` in normal text, such as a price, would be read as maths.
+
+**Images.** Save each figure as `posts/<slug>/fig-N.svg` (numbered in order), in the same line-art style as the thumbnails (see `tools/thumbs.py`): white background, `#444` strokes, width 3–4, round caps and joins, one accent in the part colour (`COLORS` in `tools/thumbs.py`, same as `.part-N` in `style.css`). Use a wider viewBox when needed (e.g. 600×350). Add text labels in Open Sans at a readable size. Every figure gets a numbered `figcaption`.
+
+**References.** Remove `[[REF: ...]]` markers from the body text and list the references in the order they first appear, formatted as `Author(s). Title. Journal. Year;volume(issue):pages. doi: ...`. Use up to 6 authors, then "et al.".
+
+**Text.** Escape `&`, `<` and `>` in HTML. Use curly or straight quotes as the user wrote them. Do not add em dashes or change punctuation.
+
+---
+
+## Step 3 — Check and report
+
+1. Render the page with headless Chromium (`chromium --headless --virtual-time-budget=3000 --window-size=1200,900 --screenshot=... file://...`) at desktop and ~420px width, and look at the screenshots: formulas rendered, figures readable, no overflow.
+2. Make sure the home page card links to the post (it should already).
+3. Report to the user: the page path, the figures you made, the references you added, and your TODO answers. Leave the draft file as it is. Don't commit unless asked.

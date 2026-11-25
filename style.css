@@ -316,6 +316,29 @@ body {
   max-width: 100%;
 }
 
+.blogiteksti figure {
+  align-self: stretch;
+  margin: 28px 0;
+  text-align: center;
+}
+
+.blogiteksti figure .tekstikuva {
+  margin: 0 auto 10px;
+}
+
+.blogiteksti figcaption {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.blogiteksti .katex-display {
+  align-self: stretch;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 0;
+}
+
 
 /* Footer */
 .alatunniste {
