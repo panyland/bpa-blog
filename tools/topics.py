@@ -1,8 +1,8 @@
 PARTS = [
 ("How the body is built to move", [
- ("What is biomechanics and exercise physiology?", [
-  "What each field studies and where they overlap",
-  "Questions they answer in sport, health and rehabilitation",
+ ("What is the biology of sport and exercise?", [
+  "The fields it brings together and where they overlap",
+  "Questions it answers in sport, health and rehabilitation",
   "Typical methods and measurements",
   "How this series is built, from tissue to performance"]),
  ("Newton's laws and the moving body", [

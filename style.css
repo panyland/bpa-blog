@@ -7,9 +7,21 @@ html, body {
   overflow-x: hidden;
 }
 
+:root {
+  --text: #222;
+  --muted: #666;
+  --line: #e6e6e3;
+  --bg: #f7f7f5;
+  --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
 body {
   margin: 0;
   font-family: 'Open Sans', sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--bg);
 }
 
 
@@ -19,7 +31,8 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  background-image: url(header.jpg);
+  padding: 80px 20px;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.55)), url(header.jpg);
   background-size: cover;
   background-repeat: no-repeat;
   background-position: 70% 20%;
@@ -27,9 +40,14 @@ body {
 }
 
 .otsikko h1 {
-  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-family: var(--serif);
+  font-weight: 600;
   font-size: 55px;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
   color: white;
+  margin: 0;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
 }
 
 .otsikko p {
@@ -46,8 +64,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 50px;
-  background-color: #202020;
+  height: 44px;
+  background-color: #1b1b1b;
 }
 
 .back-link {
@@ -97,18 +115,26 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-top: 20px;
+  margin-top: 32px;
   animation: slide-in ease-in-out 1s forwards;
 }
 
 .search-input {
-  padding: 8px;
-  border: none;
-  border-radius: 4px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-  width: 300px;
+  padding: 12px 18px;
+  border: 1px solid #ddd;
+  border-radius: 999px;
+  background-color: white;
+  box-shadow: var(--shadow);
+  width: 340px;
+  font-family: inherit;
   font-size: 16px;
   outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-input:focus {
+  border-color: #9aa3ad;
+  box-shadow: 0 0 0 4px rgba(120, 130, 145, 0.18);
 }
 
 
@@ -126,12 +152,21 @@ body {
 }
 
 .blogikirjoitus {
-  border: 2px solid var(--part-color, #ccc);
-  border-radius: 15px;
-  box-shadow: 2px 2px #ddd;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--part-color, #ccc);
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: var(--shadow);
+  overflow: hidden;
   width: 400px;
   height: 200px;
-  transition: transform 0.4s ease;
+  transition: transform 0.3s ease-out;
+  will-change: transform;
+}
+
+.blogikirjoitus:focus-within {
+  outline: 3px solid var(--part-color, #ccc);
+  outline-offset: 3px;
 }
 
 /* Series part colour coding (card border only) */
@@ -166,7 +201,6 @@ body {
   width: 100%;
   height: 70%;
   object-fit: contain;
-  border-radius: 15px;
 }
 
 /* Cards with a thumbnail: image on top, title and part label below */
@@ -194,12 +228,17 @@ body {
   padding-left: 5px;
   padding-right: 5px;
   text-align: center;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.35;
 }
 
 .blogi-ikkuna p {
   margin: 0;
-  font-size: 14px;
-  color: #666;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: color-mix(in srgb, var(--part-color, #999) 55%, #333);
 }
 
 .blogikirjoitus:hover {
@@ -212,25 +251,59 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin: 30px auto 50px;
-  max-width: 1000px;
+  margin: 40px auto 60px;
+  max-width: 760px;
   padding: 0 20px;
+  color: #333;
   animation: fade-in ease-in-out 1s forwards;
 }
 
 .blogiteksti h1 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 1.2;
   text-align: center;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.blogiteksti h1 + p {
+  margin-top: 0;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.blogiteksti h2,
+.blogiteksti h3 {
+  font-family: var(--serif);
+  font-weight: 600;
+  color: var(--text);
+  align-self: stretch;
 }
 
 .blogiteksti p {
   font-weight: normal;
   font-size: 18px;
-  line-height: 1.7;
+  line-height: 1.75;
+  align-self: stretch;
 }
 
 .aiheet {
   font-size: 18px;
   line-height: 1.7;
+  align-self: stretch;
+}
+
+.aiheet li {
+  margin-bottom: 6px;
+}
+
+.aiheet li::marker {
+  color: var(--muted);
 }
 
 .lahteet p {
@@ -246,10 +319,26 @@ body {
 
 /* Footer */
 .alatunniste {
-  font-weight: bold;
-  background-color: #f1f1f1;
-  padding: 20px;
-  margin-bottom: 50px;
+  border-top: 1px solid var(--line);
+  padding: 28px 20px 36px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.alatunniste p {
+  margin: 4px 0;
+}
+
+.alatunniste a {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+}
+
+.alatunniste a:hover {
+  color: #000;
 }
 
 
