@@ -1,3 +1,3 @@
-# Website for blog posts and other interesting stuff.
+# Website for blog posts about sport science, biomechanics and exercise physiology.
 
-Hosted on GitHub Pages: https://panyland.github.io/blog-website/
+Hosted on GitHub Pages: https://panyland.github.io/bpa-blog/
