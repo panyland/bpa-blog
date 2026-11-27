@@ -1,6 +1,6 @@
 PARTS = [
 ("How the body is built to move", [
- ("What is the biology of sport and exercise?", [
+ ("Biology of sport and exercise as a field of science", [
   "The fields it brings together and where they overlap",
   "Questions it answers in sport, health and rehabilitation",
   "Typical methods and measurements",

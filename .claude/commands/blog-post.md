@@ -1,4 +1,4 @@
-Turn a finished Markdown draft from drafts/ into a post page, filling in its placeholders. The user writes the posts; do not write or rewrite their prose.
+Turn a finished Markdown draft from drafts/ into a post page, filling in its placeholders. The user writes the posts; do not write or rewrite their prose beyond the approved grammar and fluency edits (Step 1.4).
 
 **Draft:** $ARGUMENTS (a slug or a path, e.g. `the-action-potential` or `drafts/the-action-potential.md`)
 
@@ -15,6 +15,10 @@ The placeholder syntax is documented in `drafts/_template.md`.
    - **IMAGE:** a one-line plan of the figure.
    - **REF:** the full reference you found. Look it up on PubMed with NCBI E-utilities (`esearch.fcgi` then `efetch.fcgi?...&rettype=medline&retmode=text`) or by DOI. Never invent details; if you can't find it, say so.
    - **TODO:** your answer, plus any change to the text you would suggest. Make no change unless the user approves it.
+4. Proofread the user's own text and list proposed edits as `original → corrected`, grouped by paragraph:
+   - **Spelling and grammar:** typos, agreement, articles, missing words, capitalisation.
+   - **Fluency:** awkward or run-on sentences, reworded only as much as needed. Keep the user's meaning, voice, terminology and paragraph structure; do not add content or em dashes.
+   - Also flag a mismatch between the `# heading` and the home page card title.
 
 Stop and wait for the user to approve or adjust the list.
 
@@ -22,7 +26,7 @@ Stop and wait for the user to approve or adjust the list.
 
 ## Step 2 — Build the page
 
-Rewrite `posts/<slug>/index.html`. Keep the existing `<head>`, header, nav bar and part label. Replace the topic outline (`<ul class="aiheet">`) with the post body. Keep the user's wording exactly; only convert Markdown to HTML and fill placeholders.
+Rewrite `posts/<slug>/index.html`. Keep the existing `<head>`, header, nav bar and part label. Replace the topic outline (`<ul class="aiheet">`) with the post body. Keep the user's wording exactly, apart from the grammar and fluency edits approved in Step 1; only convert Markdown to HTML and fill placeholders.
 
 ```html
   <div class="blogiteksti">
@@ -59,7 +63,7 @@ If the user wrote `$...$` or `$$...$$` themselves, convert them to the `\( \)` /
 
 **References.** Remove `[[REF: ...]]` markers from the body text and list the references in the order they first appear, formatted as `Author(s). Title. Journal. Year;volume(issue):pages. doi: ...`. Use up to 6 authors, then "et al.".
 
-**Text.** Escape `&`, `<` and `>` in HTML. Use curly or straight quotes as the user wrote them. Do not add em dashes or change punctuation.
+**Text.** Escape `&`, `<` and `>` in HTML. Use curly or straight quotes as the user wrote them. Do not add em dashes or change punctuation beyond the approved edits.
 
 ---
 
@@ -67,4 +71,4 @@ If the user wrote `$...$` or `$$...$$` themselves, convert them to the `\( \)` /
 
 1. Render the page with headless Chromium (`chromium --headless --virtual-time-budget=3000 --window-size=1200,900 --screenshot=... file://...`) at desktop and ~420px width, and look at the screenshots: formulas rendered, figures readable, no overflow.
 2. Make sure the home page card links to the post (it should already).
-3. Report to the user: the page path, the figures you made, the references you added, and your TODO answers. Leave the draft file as it is. Don't commit unless asked.
+3. Report to the user: the page path, the figures you made, the references you added, your TODO answers, and that the approved grammar edits were applied. Leave the draft file as it is. Don't commit unless asked.

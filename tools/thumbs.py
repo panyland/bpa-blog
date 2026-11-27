@@ -48,7 +48,7 @@ def osteons():
 
 THUMBS = {
  # Part 1
- "what-is-the-biology-of-sport-and-exercise": f'''
+ "biology-of-sport-and-exercise-as-a-field-of-science": f'''
 <line x1="70" y1="258" x2="330" y2="258"/>
 <circle cx="205" cy="68" r="18"/>
 <path d="M203 87 L192 170"/>
