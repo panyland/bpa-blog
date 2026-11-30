@@ -326,6 +326,24 @@ body {
   margin: 0 auto 10px;
 }
 
+.blogiteksti .kaava-lohko {
+  text-align: center;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 22px;
+  margin: 8px 0;
+}
+
+.kuva-tulossa {
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  padding: 28px 20px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
 .blogiteksti figcaption {
   font-size: 14px;
   line-height: 1.5;

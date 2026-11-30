@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300">
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6f9ccc"/></marker>
+</defs>
+<rect width="600" height="300" fill="#fff"/>
+<g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <!-- left: individual forces (sum = 80 right, 30 up) -->
+  <line x1="170" y1="160" x2="170" y2="250" stroke="#444" marker-end="url(#ag)"/>
+  <line x1="170" y1="160" x2="320" y2="40" stroke="#444" marker-end="url(#ag)"/>
+  <line x1="170" y1="160" x2="100" y2="160" stroke="#444" marker-end="url(#ag)"/>
+  <circle cx="170" cy="160" r="20" fill="#fff" stroke="#444"/>
+  <!-- equals -->
+  <line x1="355" y1="152" x2="385" y2="152" stroke="#444"/>
+  <line x1="355" y1="168" x2="385" y2="168" stroke="#444"/>
+  <!-- right: net force and acceleration -->
+  <line x1="450" y1="160" x2="554" y2="121" stroke="#6f9ccc" stroke-width="6" marker-end="url(#aa)"/>
+  <line x1="458" y1="190" x2="530" y2="163" stroke="#444" stroke-width="2.5" stroke-dasharray="6 6" marker-end="url(#ag)"/>
+  <circle cx="450" cy="160" r="20" fill="#fff" stroke="#444"/>
+</g>
+<g font-family="Open Sans, sans-serif" font-size="15" fill="#444">
+  <text x="182" y="258">gravity</text>
+  <text x="262" y="62" text-anchor="end">push</text>
+  <text x="94" y="150" text-anchor="end">air</text>
+  <text x="94" y="168" text-anchor="end">resistance</text>
+  <text x="170" y="290" text-anchor="middle" font-weight="600">Forces acting on the body</text>
+  <text x="500" y="105" text-anchor="middle" font-style="italic" font-size="17"><tspan font-style="normal">Σ</tspan>F = ma</text>
+  <text x="540" y="182" font-style="italic" font-size="17">a</text>
+  <text x="460" y="290" text-anchor="middle" font-weight="600">Net force and acceleration</text>
+</g>
+</svg>
