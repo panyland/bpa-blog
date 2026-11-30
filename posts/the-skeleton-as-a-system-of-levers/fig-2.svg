@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 310" width="560" height="310">
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6f9ccc"/></marker>
+<marker id="tick" viewBox="0 0 2 12" refX="1" refY="6" markerWidth="2" markerHeight="12" markerUnits="userSpaceOnUse"><path d="M1,0 L1,12" stroke="#444" stroke-width="2"/></marker>
+</defs>
+<rect width="560" height="310" fill="#fff"/>
+<g fill="none" stroke="#444" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="170" y1="210" x2="170" y2="40"/>
+<circle cx="170" cy="34" r="8" fill="#fff"/>
+<line x1="170" y1="210" x2="470" y2="210"/>
+<line x1="176" y1="50" x2="206.4" y2="206" stroke="#6f9ccc" stroke-width="9" stroke-opacity="0.45"/>
+<line x1="206.4" y1="204" x2="200.4" y2="124" stroke="#6f9ccc" stroke-width="5" marker-end="url(#aa)"/>
+<line x1="454" y1="210" x2="486" y2="210" stroke-width="5"/><rect x="444" y="194" width="10" height="32" rx="2" fill="#fff"/><rect x="486" y="194" width="10" height="32" rx="2" fill="#fff"/>
+<line x1="470" y1="230" x2="470" y2="295" marker-end="url(#ag)"/>
+<circle cx="170" cy="210" r="9" fill="#fff"/>
+<g stroke-width="2"><line x1="170" y1="244" x2="206.4" y2="244" marker-start="url(#tick)" marker-end="url(#tick)"/>
+<line x1="170" y1="274" x2="470" y2="274" marker-start="url(#tick)" marker-end="url(#tick)"/></g>
+</g>
+<g font-family="Open Sans, sans-serif" font-size="15" fill="#444">
+<text x="154" y="215" text-anchor="end">elbow</text>
+<text x="154" y="40" text-anchor="end">shoulder</text>
+<text x="192" y="110" fill="#6f9ccc" font-weight="600">biceps</text>
+<text x="212.4" y="140" font-style="italic" font-size="17">F<tspan font-size="12" dy="4">m</tspan></text>
+<text x="482" y="290" font-style="italic" font-size="17">W</text>
+<text x="214.4" y="249">d<tspan font-size="11" dy="4">m</tspan><tspan dy="-4"> ≈ 4 cm</tspan></text>
+<text x="320" y="268" text-anchor="middle">d<tspan font-size="11" dy="4">W</tspan><tspan dy="-4"> ≈ 33 cm</tspan></text>
+<text x="380" y="80" text-anchor="middle" font-style="italic" font-size="16">F<tspan font-size="11" dy="4">m</tspan><tspan dy="-4"> · d</tspan><tspan font-size="11" dy="4">m</tspan><tspan dy="-4"> = W · d</tspan><tspan font-size="11" dy="4">W</tspan></text>
+</g>
+</svg>
