@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 290" width="700" height="290">
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6f9ccc"/></marker>
+</defs>
+<rect width="700" height="290" fill="#fff"/>
+<g fill="none" stroke="#444" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="54.0" y="70" width="32" height="140" rx="8" fill="#fff"/><line x1="70.0" y1="20" x2="70.0" y2="62" stroke="#6f9ccc" stroke-width="4" marker-end="url(#aa)"/><line x1="70.0" y1="260" x2="70.0" y2="218" stroke="#6f9ccc" stroke-width="4" marker-end="url(#aa)"/>
+<rect x="194.0" y="70" width="32" height="140" rx="8" fill="#fff"/><line x1="210.0" y1="64" x2="210.0" y2="22" stroke="#6f9ccc" stroke-width="4" marker-end="url(#aa)"/><line x1="210.0" y1="216" x2="210.0" y2="258" stroke="#6f9ccc" stroke-width="4" marker-end="url(#aa)"/>
+<path d="M334.0,70 Q370.0,140.0 334.0,210 L366.0,210 Q402.0,140.0 366.0,70 Z" fill="#fff"/><line x1="308.0" y1="140.0" x2="348.0" y2="140.0" stroke="#6f9ccc" stroke-width="4" marker-end="url(#aa)"/><line x1="406.0" y1="78" x2="372.0" y2="78" stroke="#6f9ccc" stroke-width="4" marker-end="url(#aa)"/><line x1="406.0" y1="202" x2="372.0" y2="202" stroke="#6f9ccc" stroke-width="4" marker-end="url(#aa)"/>
+<rect x="474.0" y="70" width="32" height="140" rx="8" fill="#fff"/><path d="M474.0,92 C486.0,110 494.0,170 506.0,188" stroke="#999" stroke-width="2" stroke-dasharray="5 4"/><path d="M460.0,52 A30,10 0 1 0 520.0,52" stroke="#6f9ccc" stroke-width="4" marker-end="url(#aa)"/><path d="M520.0,228 A30,10 0 1 0 460.0,228" stroke="#6f9ccc" stroke-width="4" marker-end="url(#aa)"/>
+<path d="M600.0,70 L632.0,70 L660.0,210 L628.0,210 Z" fill="#fff"/><rect x="614.0" y="70" width="32" height="140" rx="8" stroke="#bbb" stroke-width="2" stroke-dasharray="5 5"/><line x1="666.0" y1="56" x2="600.0" y2="56" stroke="#6f9ccc" stroke-width="4" marker-end="url(#aa)"/><line x1="594.0" y1="224" x2="660.0" y2="224" stroke="#6f9ccc" stroke-width="4" marker-end="url(#aa)"/>
+</g>
+<g font-family="Open Sans, sans-serif" font-size="15" fill="#444">
+<text x="70" y="276" text-anchor="middle" font-weight="600">compression</text>
+<text x="210" y="276" text-anchor="middle" font-weight="600">tension</text>
+<text x="350" y="276" text-anchor="middle" font-weight="600">bending</text>
+<text x="490" y="276" text-anchor="middle" font-weight="600">torsion</text>
+<text x="630" y="276" text-anchor="middle" font-weight="600">shear</text>
+<text x="344" y="168.0" text-anchor="end" font-size="12" fill="#888">compression</text><text x="392" y="145.0" font-size="12" fill="#888">tension</text>
+</g>
+</svg>

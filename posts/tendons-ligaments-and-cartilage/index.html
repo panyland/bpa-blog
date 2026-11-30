@@ -18,16 +18,55 @@
   <div class="navigointi"><a class="back-link" href="../../index.html">&#8592; Blog</a></div>
 
   <div class="blogiteksti">
-    <!-- Heading -->
     <h1>Tendons, ligaments and cartilage</h1>
     <p>Part 1 · How the body is built to move</p>
-    <!-- Outline -->
-    <ul class="aiheet">
-      <li>Structure and function of connective tissues</li>
-      <li>Mechanical properties: stiffness and elasticity</li>
-      <li>How these tissues adapt to loading</li>
-      <li>Common injuries and slow healing</li>
-    </ul>
+
+    <p>Bones and muscles get most of the attention, but neither could do much without the tissues that connect them. Tendons transfer the force of the muscles to the bones, ligaments hold the bones together at the joints, and cartilage covers the joint surfaces so that the bones can glide against each other. All three are dense connective tissues. They are built mostly from collagen and water, they contain relatively few cells and they have a poor blood supply, if any. As we will see, these features explain both why they are so good at what they do and why they adapt and heal so slowly.</p>
+
+    <h2>Structure and function</h2>
+
+    <p>Tendons are made mostly of type I collagen, the same protein that gives bone its toughness. The collagen is organised hierarchically: collagen molecules form fibrils, fibrils form fibres, and fibres are bundled into fascicles that together make up the tendon. Nearly all of these fibres run parallel to the line of pull of the muscle, which makes tendons extremely strong in tension. At rest the fibres are not straight but have a wavy pattern called <strong>crimp</strong>, which will become important when we look at the mechanical properties. The cells of the tendon, the tenocytes, sit in rows between the fibres and maintain the collagen matrix, but there are few of them and the blood supply is limited.</p>
+
+    <p>Ligaments are built in much the same way, but their fibres are less strictly parallel, because a ligament has to resist loads from several directions as the joint moves. Their main job is to guide and limit joint motion, such as the cruciate ligaments preventing the tibia from sliding forwards or backwards under the femur. Ligaments also contain mechanoreceptors and send information about joint position and loading to the nervous system, so they are not just passive straps.</p>
+
+    <p><strong>Articular cartilage</strong> is a different kind of tissue. It covers the ends of the bones in synovial joints as a layer a few millimetres thick. Its matrix consists of a network of type II collagen filled with large proteoglycan molecules that attract and bind water, so that 70 to 80 percent of cartilage is water. When the joint is loaded, this water is pressurised and carries most of the load, and as the fluid is slowly squeezed out it also lubricates the joint surface. The result is a surface with lower friction than ice on ice. Cartilage has no blood vessels or nerves, and its cells, the chondrocytes, get their nutrients by diffusion from the synovial fluid. This exchange is driven by the repeated compression and release of the tissue, which means that cartilage actually needs movement and loading to stay healthy. In some joints there is also <strong>fibrocartilage</strong>, a tougher mix of the two tissue types, which forms structures such as the menisci of the knee and the intervertebral discs.</p>
+
+    <h2>Stiffness and elasticity</h2>
+
+    <p>In the previous post we defined stress and strain. When a tendon or a ligament is stretched, its stress-strain curve has a characteristic shape. At small strains, up to about 2 percent, the curve is flat and curved upwards. This is called the <strong>toe region</strong>, and it is where the crimp of the collagen fibres straightens out, so little force is needed to stretch the tissue. After that the fibres are straight and the curve becomes linear. The slope of this linear region is the <strong>elastic modulus</strong>, also called <strong>Young's modulus</strong>, which describes the stiffness of the material itself. For a whole tendon, the stiffness also depends on its dimensions, as a thick and short tendon is stiffer than a thin and long one made of the same material:</p>
+
+    <p class="kaava-lohko"><math display="block"><mi>E</mi><mo>=</mo><mfrac><mi>σ</mi><mi>ε</mi></mfrac><mo>,</mo><mspace width="2.5em"/><mi>k</mi><mo>=</mo><mfrac><mrow><mi>E</mi><mi>A</mi></mrow><msub><mi>L</mi><mn>0</mn></msub></mfrac></math></p>
+
+    <p>Here <i>A</i> is the cross-sectional area and <i>L</i><sub>0</sub> the resting length of the tendon. The elastic modulus of tendon is around 1 to 2 GPa, roughly a tenth of that of bone. Beyond strains of about 4 to 5 percent, individual fibres start to fail, and somewhere around 8 to 10 percent the whole tendon ruptures. In normal movement tendons work well below this, mostly within the toe and linear regions.</p>
+
+    <p>Within that range a tendon behaves very much like a spring. When it is stretched, it stores elastic energy, which equals the work done to stretch it and therefore the area under the force-elongation curve:</p>
+
+    <p class="kaava-lohko"><math display="block"><mi>W</mi><mo>=</mo><mo>∫</mo><mi>F</mi><mspace width="0.2em"/><mi>d</mi><mi>L</mi></math></p>
+
+    <p>When the tendon recoils, most of this energy is returned. If we plot both the loading and the unloading curves, the unloading curve lies slightly below the loading curve, and the area between them is the energy lost as heat. This is called <strong>hysteresis</strong>, and for tendons it is only around 10 percent, so about 90 percent of the stored energy is given back. Tendons are also <strong>viscoelastic</strong>, which means that their behaviour depends on time. They are stiffer when they are loaded quickly, and under a constant load they slowly continue to elongate, which is called <strong>creep</strong>.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-1.svg" alt="Left: the stress-strain curve of a tendon. The toe region comes from the straightening of the collagen crimp, and the slope of the linear region is the elastic modulus. Right: during loading and unloading most of the stored energy is returned, and only the small area between the curves is lost as heat.">
+      <figcaption>Left: the stress-strain curve of a tendon. The toe region comes from the straightening of the collagen crimp, and the slope of the linear region is the elastic modulus. Right: during loading and unloading most of the stored energy is returned, and only the small area between the curves is lost as heat.</figcaption>
+    </figure>
+
+    <p>This spring-like behaviour is used all the time in sport. In running, the Achilles tendon is stretched as the body lands and moves over the foot, and it recoils during push-off, returning a substantial part of the energy that would otherwise have to be produced by the muscles. The same happens in the countermovement jump we looked at earlier: the tendons are stretched during the braking phase and the stored energy helps to push the body up in the propulsion phase. Interestingly, a compliant tendon also lets the muscle fibres work more favourably. While the tendon takes care of most of the lengthening and shortening of the whole muscle-tendon unit, the fibres can stay at a fairly constant length and contract slowly, which, as we saw in the levers post, is where they produce the most force.</p>
+
+    <h2>Adaptation to loading</h2>
+
+    <p>Tendons, ligaments and cartilage adapt to loading too, but much more slowly than muscle. After a hard training session, tendon collagen synthesis increases for a few days. At first the breakdown of collagen increases as well, so for the first day or so the net balance can even be negative, and only after that does synthesis come out ahead. Over months of training, especially with heavy and slow loading, tendons become stiffer, mainly because the material itself improves, and with longer training also somewhat thicker. Interestingly, it seems that the core of an adult tendon is hardly renewed at all after adolescence, and most of the turnover happens closer to the surface of the tendon. Ligaments respond in a similar way, and both lose stiffness and strength quickly when they are immobilised and take a long time to recover.</p>
+
+    <p>The slow adaptation of connective tissues creates a mismatch. Muscle strength can increase noticeably within weeks, while tendons may need months to catch up. Rapid increases in training load, the return from a long break, or the growth spurt of a young athlete can therefore expose tendons to loads they are not yet ready for. Cartilage, in turn, needs regular loading to stay healthy, and it thins when a joint is unloaded for a long time. Contrary to a common belief, moderate recreational running does not seem to wear out the knees. If anything, recreational runners appear to have less knee osteoarthritis than people who do not run.</p>
+
+    <h2>Injuries and slow healing</h2>
+
+    <p>The most common connective tissue problem in athletes is <strong>tendinopathy</strong>, a painful overuse condition that typically affects the Achilles tendon, the patellar tendon (often called jumper's knee) and the tendons of the elbow. It used to be called tendinitis, but it is not primarily an inflammatory condition. Instead the tendon shows a failed healing response, with disorganised collagen, increased water-binding ground substance and new blood vessels growing into it. Rest alone rarely fixes it, and the most effective treatment is progressive loading, which gradually rebuilds the capacity of the tendon. A tendon can also rupture completely. The Achilles tendon is a classic example, typically in middle-aged recreational athletes during an explosive push-off.</p>
+
+    <p>Ligament injuries are usually acute. Ankle sprains, where the lateral ankle ligaments are stretched or torn when the foot rolls inwards, are among the most common injuries in sport. The anterior cruciate ligament (ACL) of the knee is one of the most serious, often torn without contact when an athlete lands or changes direction with the knee collapsing inwards. Unlike the ligaments of the ankle, the ACL lies inside the joint where its blood supply is poor and it is bathed in synovial fluid, so it does not heal by itself and usually has to be reconstructed. Damage to cartilage is also difficult to repair. Since cartilage has no blood supply, its capacity to heal is very limited, and injuries to it, as well as ligament and meniscus injuries that change the loading of the joint, increase the risk of osteoarthritis later in life.</p>
+
+    <p>The slow healing of all these tissues comes back to their structure. Few cells and little blood supply mean that the repair process is slow, and the scar tissue that forms is weaker and less organised than the original tissue for a long time. Healing typically goes through phases of inflammation, proliferation and remodelling, and the last phase can continue for many months or even more than a year. This is why return to sport after a tendon rupture or an ACL reconstruction usually takes from nine months to a year.</p>
+
+    <p>Tendons, ligaments and cartilage are what turn a collection of bones and muscles into a working machine. Tendons transfer force and store elastic energy, ligaments guide the joints, and cartilage lets them move with almost no friction. They are strong and efficient, but they adapt slowly and heal even more slowly, so they need patient and progressive loading. In the next post we finally turn to the engine that drives all of this, as we look at the structure of skeletal muscle and its different fibre types.</p>
   </div>
 
 </body>
