@@ -21,13 +21,55 @@
     <!-- Heading -->
     <h1>How muscle length and speed affect force</h1>
     <p>Part 2 · How muscle makes force</p>
-    <!-- Outline -->
-    <ul class="aiheet">
-      <li>The force–length relationship and sarcomere overlap</li>
-      <li>The force–velocity relationship</li>
-      <li>Power output and optimal contraction speed</li>
-      <li>Eccentric versus concentric contractions</li>
-    </ul>
+    <p>In the previous post we saw how myosin heads pull on actin, one small stroke at a time, and that the force of a muscle fibre depends on how many cross-bridges are attached at the same moment. That number is not fixed. It depends on how long the muscle is when it is activated and how fast it is shortening or lengthening. This is why the strength of a muscle is not a single number: the same muscle can be strong in one position and weak in another, and strong in a slow lift but weak in a fast throw. In this post we go through the two basic relationships that describe this, the force–length and the force–velocity relationship, and see what they mean for power and for lengthening contractions.</p>
+
+    <h2>The force–length relationship and sarcomere overlap</h2>
+
+    <p>The <strong>force–length relationship</strong> describes how the maximal isometric force of a muscle depends on its length. It is easiest to understand at the level of a single sarcomere, which we met in the post on <a href="../skeletal-muscle-structure-and-fibre-types/index.html">skeletal muscle structure and fibre types</a>. Force can only be produced where the myosin heads on the thick filament reach the actin of the thin filament, so the force depends on how much the filaments overlap.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-1.svg" alt="The force–length relationship of a sarcomere. Active force is highest at the optimal length, where all myosin heads reach actin. At short lengths the thin filaments overlap each other and the thick filaments hit the Z-discs, and at long lengths the filament overlap decreases. Passive force from titin and connective tissue rises steeply when the sarcomere is stretched beyond its optimal length.">
+      <figcaption>The force–length relationship of a sarcomere. Active force is highest at the optimal length, where all myosin heads reach actin. At short lengths the thin filaments overlap each other and the thick filaments hit the Z-discs, and at long lengths the filament overlap decreases. Passive force from titin and connective tissue rises steeply when the sarcomere is stretched beyond its optimal length.</figcaption>
+    </figure>
+
+    <p>At the <strong>optimal length</strong>, roughly 2.6 to 2.8 µm in human muscle, every myosin head is within reach of actin and the force is at its maximum. If the sarcomere is stretched beyond this, on the descending limb of the curve, the filaments overlap less, fewer cross-bridges can form and the force falls, reaching zero when the filaments no longer overlap at all. If the sarcomere is shortened below the optimal length, on the ascending limb, force falls as well, but for different reasons. The thin filaments from the two ends start to overlap each other and get in the way, and at very short lengths the thick filaments are pushed against the Z-discs. Activation also becomes less effective at short lengths, since the calcium sensitivity of the filaments decreases.</p>
+
+    <p>When a muscle is stretched, it also resists the stretch passively, even when it is not activated at all. This <strong>passive force</strong> comes mainly from titin, the molecular spring of the sarcomere, and from the connective tissue around the fibres. It is negligible at short lengths but rises steeply when the muscle is stretched beyond its optimal length, so the total force of the muscle is the sum of the active force from the cross-bridges and the passive force from the elastic structures.</p>
+
+    <p>In the body, we do not measure the force of single sarcomeres but the torque around a joint. The torque–angle curve of a joint follows the force–length relationship of the muscles, but it is also shaped by how the moment arms change with joint angle, as we saw in the post on <a href="../the-skeleton-as-a-system-of-levers/index.html">the skeleton as a system of levers</a>. Different muscles also work on different parts of their force–length curve. Most operate mainly on the ascending limb and the plateau, while some, like the hamstrings in a long stride, can reach the descending limb. Interestingly, the force–length relationship is not fixed either. Training at long muscle lengths, for example with deep squats, seems to shift the optimal length towards longer lengths and gives larger strength gains in stretched positions than training at short lengths. Simply put, a muscle tends to get strong where it is trained.</p>
+
+    <h2>The force–velocity relationship</h2>
+
+    <p>The other key relationship is between force and the speed of contraction. Anyone who has thrown a light and a heavy ball knows the basic idea: a heavy load can only be moved slowly, and a light load can be moved fast. The <strong>force–velocity relationship</strong> describes this for a fully activated muscle. When the muscle shortens, in a <strong>concentric contraction</strong>, the force decreases as the shortening velocity increases. The curve is a hyperbola that is usually described with the Hill equation:</p>
+
+    <p class="kaava-lohko"><math display="block"><mrow><mo>(</mo><mi>F</mi><mo>+</mo><mi>a</mi><mo>)</mo></mrow><mrow><mo>(</mo><mi>v</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow><mo>=</mo><mrow><mo>(</mo><msub><mi>F</mi><mn>0</mn></msub><mo>+</mo><mi>a</mi><mo>)</mo></mrow><mi>b</mi></math></p>
+
+    <p>Here F is the force, v the shortening velocity, F<sub>0</sub> the maximal isometric force, and a and b are constants that set the curvature of the curve. At zero velocity the muscle produces its isometric force F<sub>0</sub>, and at the <strong>maximal shortening velocity</strong> the force drops to zero. The reason for the drop is again found in the cross-bridges. The faster the filaments slide past each other, the shorter time each myosin head stays attached in the force-producing state, and some heads are even dragged along in a position where they resist the movement. Fewer heads pull at any moment, and the force falls.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-2.svg" alt="The force–velocity relationship of a fully activated muscle. Force falls as shortening velocity increases and rises above the isometric force when the muscle is lengthened. Power, the product of force and velocity, peaks at roughly one third of the maximal shortening velocity.">
+      <figcaption>The force–velocity relationship of a fully activated muscle. Force falls as shortening velocity increases and rises above the isometric force when the muscle is lengthened. Power, the product of force and velocity, peaks at roughly one third of the maximal shortening velocity.</figcaption>
+    </figure>
+
+    <p>The maximal shortening velocity depends on how fast the myosin heads can cycle, which is set by the myosin type. Fast type II fibres can shorten several times faster than slow type I fibres, while their maximal isometric force per cross-sectional area is fairly similar. In practice, this means that fibre type composition matters little for a slow maximal lift but a lot for sprinting, jumping and throwing, where the muscles must produce force at high speeds.</p>
+
+    <h2>Power output and optimal contraction speed</h2>
+
+    <p>In most sports, what matters is not force or velocity alone but <strong>power</strong>, the product of the two:</p>
+
+    <p class="kaava-lohko"><math display="block"><mi>P</mi><mo>=</mo><mi>F</mi><mi>v</mi></math></p>
+
+    <p>Power is zero in an isometric contraction, since nothing moves, and zero again at maximal velocity, since there is no force. Somewhere in between it reaches a peak. Because of the curved shape of the force–velocity relationship, the peak is found at roughly one third of the maximal shortening velocity, where the muscle still produces about one third of its isometric force. A muscle therefore has an optimal contraction speed for power, and moving faster or slower than this lowers the power output.</p>
+
+    <p>This has clear practical consequences. In power training, the loads that give the highest power output in a movement are often moderate, depending on the exercise somewhere between body weight and about half of the maximal load. Cycling is a nice example of how technology lets athletes use the optimal speed. By choosing the gear, a cyclist can keep the cadence, and with it the shortening velocity of the muscles, close to the optimum while the speed of the bike changes. Track sprinters, whose muscles are rich in fast fibres, produce their peak power at high cadences of around 120 to 130 rpm, while the most economical cadence for a long ride is considerably lower. Note that power and efficiency do not peak at the same speed: muscles convert chemical energy into work most efficiently at a lower shortening velocity than the one that maximises power.</p>
+
+    <h2>Eccentric versus concentric contractions</h2>
+
+    <p>So far we have looked at shortening muscles, but muscles very often work while being lengthened by an external force. This is an <strong>eccentric contraction</strong>, and it happens every time we lower a weight, land from a jump, run downhill or brake a movement. On the eccentric side of the force–velocity curve, the force does not drop but rises above the isometric force. In isolated muscle, the force during lengthening can reach 1.5 to 2 times the isometric force. In voluntary contractions in humans, the difference is smaller, partly because the nervous system seems to limit activation during maximal eccentric efforts, but we are still clearly stronger when lowering a weight than when lifting it.</p>
+
+    <p>Part of the explanation is that attached cross-bridges are stretched and pulled off actin by force instead of completing their cycle, which allows each head to resist more force than it can actively produce. Titin also seems to contribute, becoming stiffer when the muscle is activated. A consequence of this is that eccentric contractions are metabolically cheap. Producing the same force while lengthening requires fewer active fibres and much less ATP than while shortening, which is why walking downstairs is so much easier than walking up. On the other hand, the high forces on fewer fibres make eccentric work the main cause of muscle damage and delayed onset muscle soreness, as anyone who has run a hilly race or tried Nordic hamstring curls for the first time knows. The muscle adapts quickly, though, and the same exercise causes much less soreness the second time.</p>
+
+    <p>The force a muscle can produce therefore depends on both its length and its velocity. A muscle is strongest near its optimal length, it gets weaker the faster it shortens, it is strongest of all when it is being lengthened, and it produces the most power at a moderate speed. These relationships explain a lot about how movements in sport are built. In most fast movements, like jumping and running, muscles do not simply shorten but are first stretched and then shorten immediately afterwards. In the next post we look at this stretch-shortening cycle and why it makes movements more powerful and economical.</p>
   </div>
 
 </body>

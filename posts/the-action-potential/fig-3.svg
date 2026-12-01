@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 400" width="770" height="400">
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c46f6f"/></marker>
+</defs>
+<rect width="770" height="400" fill="#fff"/>
+<path d="M20,215 L170,215 L182,215 L182,253 L190,253 L190,215 L218,215 L218,253 L226,253 L226,215 L254,215 L254,253 L262,253 L262,215 L290,215 L290,253 L298,253 L298,215 L326,215 L326,253 L334,253 L334,215 L362,215 L362,253 L370,253 L370,215 L398,215 L398,253 L406,253 L406,215 L434,215 L434,253 L442,253 L442,215 L600,215 L600,375 L20,375 Z" fill="#f4f4f4" stroke="none"/>
+<path d="M20,215 L170,215 L182,215 L182,253 L190,253 L190,215 L218,215 L218,253 L226,253 L226,215 L254,215 L254,253 L262,253 L262,215 L290,215 L290,253 L298,253 L298,215 L326,215 L326,253 L334,253 L334,215 L362,215 L362,253 L370,253 L370,215 L398,215 L398,253 L406,253 L406,215 L434,215 L434,253 L442,253 L442,215 L600,215" fill="none" stroke="#444" stroke-width="3" stroke-linejoin="round"/>
+<line x1="20" y1="375" x2="600" y2="375" stroke="#444" stroke-width="3"/>
+<rect x="154" y="206" width="8" height="12" rx="2" fill="#c46f6f"/>
+<rect x="190" y="206" width="8" height="12" rx="2" fill="#c46f6f"/>
+<rect x="226" y="206" width="8" height="12" rx="2" fill="#c46f6f"/>
+<rect x="262" y="206" width="8" height="12" rx="2" fill="#c46f6f"/>
+<rect x="298" y="206" width="8" height="12" rx="2" fill="#c46f6f"/>
+<rect x="334" y="206" width="8" height="12" rx="2" fill="#c46f6f"/>
+<rect x="370" y="206" width="8" height="12" rx="2" fill="#c46f6f"/>
+<rect x="406" y="206" width="8" height="12" rx="2" fill="#c46f6f"/>
+<rect x="442" y="206" width="8" height="12" rx="2" fill="#c46f6f"/>
+<line x1="250" y1="310" x2="60" y2="310" stroke="#c46f6f" stroke-width="5" stroke-linecap="round" marker-end="url(#aa)"/>
+<line x1="370" y1="310" x2="560" y2="310" stroke="#c46f6f" stroke-width="5" stroke-linecap="round" marker-end="url(#aa)"/>
+<text x="310" y="315" font-family="Open Sans, sans-serif" font-size="14" font-weight="600" fill="#c46f6f" text-anchor="middle">muscle AP</text>
+<line x1="230" y1="213" x2="230" y2="245" stroke="#444" stroke-width="2.5" stroke-linecap="round" marker-end="url(#ag)"/>
+<line x1="374" y1="213" x2="374" y2="245" stroke="#444" stroke-width="2.5" stroke-linecap="round" marker-end="url(#ag)"/>
+<text x="214" y="245" font-family="Open Sans, sans-serif" font-size="13" fill="#444" text-anchor="end">Na⁺</text>
+<path d="M290,20 L290,70 C290,85 270,85 230,88 C170,92 150,110 150,145 C150,175 170,190 200,190 L420,190 C450,190 470,175 470,145 C470,110 450,92 390,88 C350,85 330,85 330,70 L330,20" fill="#fff" stroke="#444" stroke-width="3" stroke-linejoin="round"/>
+<line x1="352" y1="10" x2="352" y2="70" stroke="#c46f6f" stroke-width="4" stroke-linecap="round" marker-end="url(#aa)"/>
+<text x="362" y="30" font-family="Open Sans, sans-serif" font-size="14" fill="#c46f6f">nerve action potential</text>
+<text x="362" y="48" font-family="Open Sans, sans-serif" font-size="13" fill="#888">motor neuron</text>
+<circle cx="200" cy="125" r="12" fill="#fff" stroke="#444" stroke-width="2"/>
+<circle cx="196" cy="122" r="2" fill="#c46f6f"/>
+<circle cx="204" cy="123" r="2" fill="#c46f6f"/>
+<circle cx="200" cy="129" r="2" fill="#c46f6f"/>
+<circle cx="240" cy="110" r="12" fill="#fff" stroke="#444" stroke-width="2"/>
+<circle cx="236" cy="107" r="2" fill="#c46f6f"/>
+<circle cx="244" cy="108" r="2" fill="#c46f6f"/>
+<circle cx="240" cy="114" r="2" fill="#c46f6f"/>
+<circle cx="285" cy="128" r="12" fill="#fff" stroke="#444" stroke-width="2"/>
+<circle cx="281" cy="125" r="2" fill="#c46f6f"/>
+<circle cx="289" cy="126" r="2" fill="#c46f6f"/>
+<circle cx="285" cy="132" r="2" fill="#c46f6f"/>
+<circle cx="330" cy="112" r="12" fill="#fff" stroke="#444" stroke-width="2"/>
+<circle cx="326" cy="109" r="2" fill="#c46f6f"/>
+<circle cx="334" cy="110" r="2" fill="#c46f6f"/>
+<circle cx="330" cy="116" r="2" fill="#c46f6f"/>
+<circle cx="375" cy="130" r="12" fill="#fff" stroke="#444" stroke-width="2"/>
+<circle cx="371" cy="127" r="2" fill="#c46f6f"/>
+<circle cx="379" cy="128" r="2" fill="#c46f6f"/>
+<circle cx="375" cy="134" r="2" fill="#c46f6f"/>
+<circle cx="420" cy="118" r="12" fill="#fff" stroke="#444" stroke-width="2"/>
+<circle cx="416" cy="115" r="2" fill="#c46f6f"/>
+<circle cx="424" cy="116" r="2" fill="#c46f6f"/>
+<circle cx="420" cy="122" r="2" fill="#c46f6f"/>
+<circle cx="255" cy="155" r="12" fill="#fff" stroke="#444" stroke-width="2"/>
+<circle cx="251" cy="152" r="2" fill="#c46f6f"/>
+<circle cx="259" cy="153" r="2" fill="#c46f6f"/>
+<circle cx="255" cy="159" r="2" fill="#c46f6f"/>
+<circle cx="400" cy="158" r="12" fill="#fff" stroke="#444" stroke-width="2"/>
+<circle cx="396" cy="155" r="2" fill="#c46f6f"/>
+<circle cx="404" cy="156" r="2" fill="#c46f6f"/>
+<circle cx="400" cy="162" r="2" fill="#c46f6f"/>
+<path d="M203,182 A12,12 0 0 1 227,182" fill="none" stroke="#444" stroke-width="2"/>
+<path d="M308,182 A12,12 0 0 1 332,182" fill="none" stroke="#444" stroke-width="2"/>
+<path d="M423,182 A12,12 0 0 1 447,182" fill="none" stroke="#444" stroke-width="2"/>
+<circle cx="236.6" cy="201.5" r="2.2" fill="#c46f6f"/>
+<circle cx="273.6" cy="202.2" r="2.2" fill="#c46f6f"/>
+<circle cx="345.2" cy="195.8" r="2.2" fill="#c46f6f"/>
+<circle cx="173.7" cy="205.0" r="2.2" fill="#c46f6f"/>
+<circle cx="242.6" cy="197.8" r="2.2" fill="#c46f6f"/>
+<circle cx="448.8" cy="200.6" r="2.2" fill="#c46f6f"/>
+<circle cx="404.2" cy="200.7" r="2.2" fill="#c46f6f"/>
+<circle cx="348.9" cy="196.8" r="2.2" fill="#c46f6f"/>
+<circle cx="347.8" cy="205.4" r="2.2" fill="#c46f6f"/>
+<circle cx="316.5" cy="203.9" r="2.2" fill="#c46f6f"/>
+<circle cx="358.0" cy="195.8" r="2.2" fill="#c46f6f"/>
+<circle cx="382.3" cy="202.1" r="2.2" fill="#c46f6f"/>
+<circle cx="254.4" cy="195.4" r="2.2" fill="#c46f6f"/>
+<circle cx="412.3" cy="200.7" r="2.2" fill="#c46f6f"/>
+<circle cx="371.3" cy="205.5" r="2.2" fill="#c46f6f"/>
+<circle cx="370.0" cy="206.1" r="2.2" fill="#c46f6f"/>
+<circle cx="280.6" cy="204.6" r="2.2" fill="#c46f6f"/>
+<circle cx="294.5" cy="206.2" r="2.2" fill="#c46f6f"/>
+<circle cx="416.1" cy="196.2" r="2.2" fill="#c46f6f"/>
+<circle cx="208.1" cy="197.6" r="2.2" fill="#c46f6f"/>
+<circle cx="440.3" cy="200.2" r="2.2" fill="#c46f6f"/>
+<circle cx="345.5" cy="198.6" r="2.2" fill="#c46f6f"/>
+<circle cx="312.0" cy="199.6" r="2.2" fill="#c46f6f"/>
+<circle cx="268.3" cy="202.0" r="2.2" fill="#c46f6f"/>
+<circle cx="333.6" cy="205.9" r="2.2" fill="#c46f6f"/>
+<circle cx="361.0" cy="206.1" r="2.2" fill="#c46f6f"/>
+<line x1="120" y1="175" x2="168" y2="160" stroke="#444" stroke-width="2.5" stroke-linecap="round" marker-end="url(#ag)"/>
+<text x="112" y="182" font-family="Open Sans, sans-serif" font-size="13" fill="#444" text-anchor="end">Ca²⁺</text>
+<line x1="432" y1="118" x2="590" y2="115" stroke="#999" stroke-width="1.5"/>
+<text x="596" y="120" font-family="Open Sans, sans-serif" font-size="14" fill="#444" text-anchor="start">acetylcholine vesicles</text>
+<line x1="452" y1="201" x2="590" y2="200" stroke="#999" stroke-width="1.5"/>
+<text x="596" y="205" font-family="Open Sans, sans-serif" font-size="14" fill="#444" text-anchor="start">synaptic cleft</text>
+<line x1="450" y1="213" x2="590" y2="240" stroke="#999" stroke-width="1.5"/>
+<text x="596" y="245" font-family="Open Sans, sans-serif" font-size="14" fill="#444" text-anchor="start">ACh receptors</text>
+<line x1="462" y1="105" x2="590" y2="72" stroke="#999" stroke-width="1.5"/>
+<text x="596" y="77" font-family="Open Sans, sans-serif" font-size="14" fill="#444" text-anchor="start">nerve terminal</text>
+<text x="30" y="395" font-family="Open Sans, sans-serif" font-size="15" font-style="italic" fill="#888">muscle fibre</text>
+</svg>

@@ -21,13 +21,51 @@
     <!-- Heading -->
     <h1>Muscle architecture and ultrasound imaging</h1>
     <p>Part 2 · How muscle makes force</p>
-    <!-- Outline -->
-    <ul class="aiheet">
-      <li>Fascicle length, pennation angle and cross-sectional area</li>
-      <li>How architecture affects force and speed</li>
-      <li>Measuring muscle with ultrasound</li>
-      <li>How architecture changes with training</li>
-    </ul>
+    <p>So far in this part of the series we have looked at muscle at the level of sarcomeres and fibres. But two muscles with exactly the same fibres can still behave very differently, depending on how those fibres are arranged. The arrangement of fibres within a muscle is called <strong>muscle architecture</strong>, and it is one of the strongest determinants of how much force a muscle can produce and how fast it can shorten. In this post we go through the main architectural parameters, how they affect muscle function, and how they can be measured in living people with ultrasound.</p>
+
+    <h2>Fascicle length, pennation angle and cross-sectional area</h2>
+
+    <p>As we saw in the post on <a href="../skeletal-muscle-structure-and-fibre-types/index.html">skeletal muscle structure and fibre types</a>, muscle fibres are grouped into bundles called fascicles. In some muscles, like the biceps brachii or the sartorius, the fascicles run roughly along the line of pull of the muscle. These are called parallel or fusiform muscles. In most muscles, however, the fascicles run at an angle and attach to sheets of tendon-like connective tissue called <strong>aponeuroses</strong>. These are called <strong>pennate muscles</strong>, from the Latin word for feather, and they can be unipennate, bipennate or multipennate depending on how many directions the fascicles run in. The vastus lateralis, the gastrocnemius and the soleus are typical examples.</p>
+
+    <p>Three parameters describe the architecture of a muscle. <strong>Fascicle length</strong> is the length of the fascicles from one aponeurosis or tendon to the other, and it tells how many sarcomeres there are in series. The <strong>pennation angle</strong> is the angle between the fascicles and the line of pull, typically somewhere between 0 and 30 degrees. The third is the cross-sectional area, and here it matters how it is measured. The <strong>anatomical cross-sectional area</strong> is measured perpendicular to the long axis of the muscle, like a slice across the thigh. In a pennate muscle such a slice cuts the fibres at an angle and misses many of them, so it underestimates how much contractile tissue works in parallel. The <strong>physiological cross-sectional area</strong> is measured perpendicular to the fibres, and it is usually calculated from the muscle volume V and the fascicle length L<sub>f</sub>:</p>
+
+    <p class="kaava-lohko"><math display="block"><mtext>PCSA</mtext><mo>=</mo><mfrac><mi>V</mi><msub><mi>L</mi><mtext>f</mtext></msub></mfrac></math></p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-1.svg" alt="Parallel and pennate muscle architecture. In a parallel muscle the fascicles run along the line of pull, and the anatomical and physiological cross-sectional areas (ACSA and PCSA) are the same. In a pennate muscle the fascicles run at the pennation angle θ between the aponeuroses, so a cut across the muscle (ACSA) misses many of them, while the PCSA is measured perpendicular to the fibres.">
+      <figcaption>Parallel and pennate muscle architecture. In a parallel muscle the fascicles run along the line of pull, and the anatomical and physiological cross-sectional areas (ACSA and PCSA) are the same. In a pennate muscle the fascicles run at the pennation angle θ between the aponeuroses, so a cut across the muscle (ACSA) misses many of them, while the PCSA is measured perpendicular to the fibres.</figcaption>
+    </figure>
+
+    <h2>How architecture affects force and speed</h2>
+
+    <p>The principle is the same as with sarcomeres. Fibres in parallel add up their force, and sarcomeres in series add up their shortening. The maximal force of a muscle is therefore roughly proportional to its physiological cross-sectional area, while its maximal shortening velocity and the range over which it can produce force are roughly proportional to its fascicle length. A muscle with long fascicles is built for speed and range of motion, and a muscle with a large physiological cross-sectional area is built for force.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-2.svg" alt="Why long fascicles shorten faster. Each sarcomere shortens by the same amount Δ in the same time, so a fascicle with twice as many sarcomeres in series shortens twice as much in that time, giving twice the shortening velocity.">
+      <figcaption>Why long fascicles shorten faster. Each sarcomere shortens by the same amount Δ in the same time, so a fascicle with twice as many sarcomeres in series shortens twice as much in that time, giving twice the shortening velocity.</figcaption>
+    </figure>
+
+    <p>Pennation is a clever way to get more force out of the same volume. When the fibres are angled, more of them can be packed along the aponeuroses, which increases the physiological cross-sectional area. The price is that only part of the fibre force acts along the line of pull:</p>
+
+    <p class="kaava-lohko"><math display="block"><msub><mi>F</mi><mtext>tendon</mtext></msub><mo>=</mo><msub><mi>F</mi><mtext>fibres</mtext></msub><mspace width="0.2em"/><mi>cos</mi><mi>θ</mi></math></p>
+
+    <p>Since cos 30° is still about 0.87, the loss is small compared with the gain from packing more fibres, so pennation increases the force of a muscle within the angles found in humans. Pennation also has a less obvious benefit. When a pennate muscle contracts, the fascicles rotate and become more angled, so the muscle as a whole can shorten faster than its individual fibres. This is called the <strong>architectural gear ratio</strong>, and it lets pennate muscles keep some of the speed they would otherwise lose because of their short fascicles.</p>
+
+    <p>The muscles of the body show a clear division of labour. The soleus, with short fascicles and a high pennation angle, is built for large forces over a small range, which suits its role in posture and in the ground contact of running. The hamstrings and the sartorius, with long fascicles, are better suited for fast movements over a large range. Interestingly, architecture also differs between athletes. Sprinters tend to have longer fascicles in the vastus lateralis and the gastrocnemius than distance runners, which fits the need for high shortening velocities.</p>
+
+    <h2>Measuring muscle with ultrasound</h2>
+
+    <p>The architecture of a muscle used to be studied mainly from cadavers, but today it can be measured in living people with ultrasound. In <strong>B-mode ultrasound</strong>, a probe placed on the skin sends short pulses of high-frequency sound into the tissue and listens for the echoes. Echoes arise wherever the sound passes between tissues of different density, and the time it takes for each echo to return tells how deep it came from. The result is a grey-scale image of a slice of the tissue under the probe. In muscle, the connective tissue between the fascicles and the aponeuroses reflects sound strongly and appears bright, while the muscle fibres themselves appear dark.</p>
+
+    <p>From a longitudinal image along the muscle, the pennation angle is measured between a fascicle and the deep aponeurosis, muscle thickness as the distance between the two aponeuroses, and fascicle length along a fascicle from one aponeurosis to the other. Fascicles are often longer than the field of view of the probe, typically 4 to 6 cm, so their length is often estimated by extrapolating the visible part, or measured from a panoramic image built by sliding the probe along the muscle. Panoramic imaging across the thigh can also be used to measure the anatomical cross-sectional area, with results close to those of magnetic resonance imaging. Ultrasound can also record moving images, which makes it possible to follow how fascicles and tendons change length during movement, as we saw in the post on <a href="../the-stretch-shortening-cycle/index.html">the stretch-shortening cycle</a>.</p>
+
+    <p>Ultrasound is cheap, portable and safe, but it requires skill. The probe must be aligned with the fascicles, since an image taken at a slightly wrong angle distorts both the pennation angle and the fascicle length. The position of the probe and the pressure on the skin must be the same in repeated measurements, and the images are usually analysed by hand or semi-automatically, which adds some subjectivity. With careful protocols, though, the measurements are repeatable enough to track changes with training.</p>
+
+    <h2>How architecture changes with training</h2>
+
+    <p>Muscle architecture is not fixed. Strength training increases the cross-sectional area and muscle thickness, and often also the pennation angle, as the growing fibres need more space along the aponeuroses. Fascicle length responds to the type of loading. Eccentric training and training at long muscle lengths, like the Nordic hamstring exercise, tend to increase fascicle length, probably by adding sarcomeres in series, which ties in with the shift of the force–length relationship we discussed in the post on <a href="../how-muscle-length-and-speed-affect-force/index.html">how muscle length and speed affect force</a>. Detraining and ageing work the other way, reducing both muscle size and fascicle length.</p>
+
+    <p>Muscle architecture links the microscopic world of sarcomeres to the force and speed we see at the joints. The same amount of muscle can be arranged for force or for speed, and the arrangement can change with training. In the next post we turn to how the nervous system controls all this muscle, starting from the motor unit and how the force of a muscle is graded.</p>
   </div>
 
 </body>
