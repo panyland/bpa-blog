@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 395" width="780" height="395">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker></defs>
+<rect width="780" height="395" fill="#fff"/>
+<ellipse cx="120" cy="200" rx="85" ry="68" fill="none" stroke="#444" stroke-width="2.5"/>
+<path d="M120,186 C110,160 90,142 78,150 C70,158 90,178 92,194 C80,210 58,226 64,244 C72,258 98,240 120,216 C142,240 168,258 176,244 C182,226 160,210 148,194 C150,178 170,158 162,150 C150,142 130,160 120,186 z" fill="#eee" stroke="#999" stroke-width="1.5"/>
+<circle cx="120" cy="202" r="3" fill="#999"/>
+<rect x="350" y="56" width="400" height="301" rx="22" fill="none" stroke="#999" stroke-width="1.5"/>
+<line x1="366" y1="70" x2="734" y2="70" stroke="#444" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="83" x2="734" y2="83" stroke="#d6d6d6" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="96" x2="734" y2="96" stroke="#444" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="109" x2="734" y2="109" stroke="#8a73b8" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="122" x2="734" y2="122" stroke="#d6d6d6" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="135" x2="734" y2="135" stroke="#444" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="148" x2="734" y2="148" stroke="#d6d6d6" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="161" x2="734" y2="161" stroke="#444" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="174" x2="734" y2="174" stroke="#d6d6d6" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="187" x2="734" y2="187" stroke="#444" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="200" x2="734" y2="200" stroke="#d6d6d6" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="213" x2="734" y2="213" stroke="#8a73b8" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="226" x2="734" y2="226" stroke="#d6d6d6" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="239" x2="734" y2="239" stroke="#444" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="252" x2="734" y2="252" stroke="#d6d6d6" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="265" x2="734" y2="265" stroke="#444" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="278" x2="734" y2="278" stroke="#d6d6d6" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="291" x2="734" y2="291" stroke="#444" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="304" x2="734" y2="304" stroke="#8a73b8" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="317" x2="734" y2="317" stroke="#d6d6d6" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="330" x2="734" y2="330" stroke="#444" stroke-width="5" stroke-linecap="round"/>
+<line x1="366" y1="343" x2="734" y2="343" stroke="#444" stroke-width="5" stroke-linecap="round"/>
+<path d="M170,244 C230,274 210,250 330,250" fill="none" stroke="#444" stroke-width="2.5"/>
+<path d="M330,250 C370,250 458.07434033470264,70 508.07434033470264,70" fill="none" stroke="#444" stroke-width="1.8"/>
+<ellipse cx="508.1" cy="70" rx="5" ry="4" fill="#444" stroke="#fff" stroke-width="1"/>
+<path d="M330,250 C370,250 507.0766760473523,96 557.0766760473523,96" fill="none" stroke="#444" stroke-width="1.8"/>
+<ellipse cx="557.1" cy="96" rx="5" ry="4" fill="#444" stroke="#fff" stroke-width="1"/>
+<path d="M330,250 C370,250 479.19282664769264,135 529.1928266476926,135" fill="none" stroke="#444" stroke-width="1.8"/>
+<ellipse cx="529.2" cy="135" rx="5" ry="4" fill="#444" stroke="#fff" stroke-width="1"/>
+<path d="M330,250 C370,250 516.6272061753912,161 566.6272061753912,161" fill="none" stroke="#444" stroke-width="1.8"/>
+<ellipse cx="566.6" cy="161" rx="5" ry="4" fill="#444" stroke="#fff" stroke-width="1"/>
+<path d="M330,250 C370,250 520.1152486572887,187 570.1152486572887,187" fill="none" stroke="#444" stroke-width="1.8"/>
+<ellipse cx="570.1" cy="187" rx="5" ry="4" fill="#444" stroke="#fff" stroke-width="1"/>
+<path d="M330,250 C370,250 430.48461747837007,239 480.48461747837007,239" fill="none" stroke="#444" stroke-width="1.8"/>
+<ellipse cx="480.5" cy="239" rx="5" ry="4" fill="#444" stroke="#fff" stroke-width="1"/>
+<path d="M330,250 C370,250 422.10687864877985,265 472.10687864877985,265" fill="none" stroke="#444" stroke-width="1.8"/>
+<ellipse cx="472.1" cy="265" rx="5" ry="4" fill="#444" stroke="#fff" stroke-width="1"/>
+<path d="M330,250 C370,250 553.9950531354336,291 603.9950531354336,291" fill="none" stroke="#444" stroke-width="1.8"/>
+<ellipse cx="604.0" cy="291" rx="5" ry="4" fill="#444" stroke="#fff" stroke-width="1"/>
+<path d="M330,250 C370,250 461.4966422924812,330 511.4966422924812,330" fill="none" stroke="#444" stroke-width="1.8"/>
+<ellipse cx="511.5" cy="330" rx="5" ry="4" fill="#444" stroke="#fff" stroke-width="1"/>
+<path d="M330,250 C370,250 457.4929537674714,343 507.4929537674714,343" fill="none" stroke="#444" stroke-width="1.8"/>
+<ellipse cx="507.5" cy="343" rx="5" ry="4" fill="#444" stroke="#fff" stroke-width="1"/>
+<circle cx="170" cy="244" r="9" fill="#444" stroke="#fff" stroke-width="1.5"/>
+<path d="M156,230 C216,260 210,205 330,205" fill="none" stroke="#8a73b8" stroke-width="2.5"/>
+<path d="M330,205 C370,205 579.303173681674,109 629.303173681674,109" fill="none" stroke="#8a73b8" stroke-width="1.8"/>
+<ellipse cx="629.3" cy="109" rx="5" ry="4" fill="#8a73b8" stroke="#fff" stroke-width="1"/>
+<path d="M330,205 C370,205 495.24216120359165,213 545.2421612035916,213" fill="none" stroke="#8a73b8" stroke-width="1.8"/>
+<ellipse cx="545.2" cy="213" rx="5" ry="4" fill="#8a73b8" stroke="#fff" stroke-width="1"/>
+<path d="M330,205 C370,205 553.8338322039021,304 603.8338322039021,304" fill="none" stroke="#8a73b8" stroke-width="1.8"/>
+<ellipse cx="603.8" cy="304" rx="5" ry="4" fill="#8a73b8" stroke="#fff" stroke-width="1"/>
+<circle cx="156" cy="230" r="5" fill="#8a73b8" stroke="#fff" stroke-width="1.5"/>
+<g font-family="Open Sans, sans-serif" font-size="14" fill="#444"><text x="120" y="118" text-anchor="middle" font-weight="600">Spinal cord</text><text x="120" y="292" text-anchor="middle" font-size="13">motor neurons in the ventral horn</text><text x="550.0" y="46" text-anchor="middle" font-weight="600">Muscle</text><text x="740" y="383" text-anchor="end" font-size="13" fill="#888">grey fibres belong to other motor units</text></g><g font-family="Open Sans, sans-serif" font-size="13" font-weight="600"><text x="20" y="320" fill="#8a73b8">small motor unit: 3 fibres</text><text x="20" y="340" fill="#444">large motor unit: 10 fibres</text></g>
+</svg>

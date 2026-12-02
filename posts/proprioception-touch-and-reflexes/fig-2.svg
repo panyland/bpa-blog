@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 470" width="780" height="470">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker><marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a73b8"/></marker></defs>
+<rect width="780" height="470" fill="#fff"/>
+<ellipse cx="150" cy="140" rx="85.0" ry="68.0" fill="#fff" stroke="#444" stroke-width="2.5"/><path d="M150.0,126.0 C140.0,100.0 120.0,82.0 108.0,90.0 C100.0,98.0 120.0,118.0 122.0,134.0 C110.0,150.0 88.0,166.0 94.0,184.0 C102.0,198.0 128.0,180.0 150.0,156.0 C172.0,180.0 198.0,198.0 206.0,184.0 C212.0,166.0 190.0,150.0 178.0,134.0 C180.0,118.0 200.0,98.0 192.0,90.0 C180.0,82.0 160.0,100.0 150.0,126.0 z" fill="#eee" stroke="#999" stroke-width="1.5"/>
+<line x1="300" y1="330" x2="590" y2="330" stroke="#bbb" stroke-width="12" stroke-linecap="round"/>
+<line x1="590" y1="330" x2="620" y2="455" stroke="#bbb" stroke-width="11" stroke-linecap="round"/>
+<path d="M320,314 C380,262 500,262 565,306 C500,318 380,320 320,314 z" fill="#fff" stroke="#444" stroke-width="2.5"/>
+<path d="M320,348 C390,392 500,392 570,352 C500,342 390,340 320,348 z" fill="#fff" stroke="#444" stroke-width="2.5"/>
+<path d="M565,306 C585,310 600,318 604,330 C606,342 606,352 604,362" fill="none" stroke="#999" stroke-width="4"/>
+<ellipse cx="604" cy="330" rx="7" ry="11" fill="#ddd" stroke="#999" stroke-width="1.5"/>
+<line x1="618" y1="350" x2="700" y2="300" stroke="#444" stroke-width="3" stroke-linecap="round"/>
+<rect x="606" y="338" width="22" height="16" rx="4" transform="rotate(-31 617 346)" fill="#444"/>
+<ellipse cx="440" cy="288" rx="18" ry="5" fill="#fff" stroke="#8a73b8" stroke-width="2"/>
+<path d="M440,283 C440,180 280,40 220,70 C200,78 188,100 180,158" fill="none" stroke="#8a73b8" stroke-width="3" marker-end="url(#aa)"/>
+<line x1="180" y1="158" x2="161" y2="154" stroke="#8a73b8" stroke-width="2"/>
+<path d="M186,170 C260,200 380,220 400,282" fill="none" stroke="#444" stroke-width="3" marker-end="url(#ag)"/>
+<line x1="156" y1="154" x2="164" y2="178" stroke="#444" stroke-width="2"/>
+<line x1="158" y1="176" x2="170" y2="180" stroke="#444" stroke-width="2.5"/>
+<path d="M164,184 C150,290 330,390 420,378" fill="none" stroke="#999" stroke-width="2.5" stroke-dasharray="6 5"/>
+<circle cx="156" cy="154" r="5" fill="#fff" stroke="#444" stroke-width="2"/>
+<circle cx="186" cy="170" r="7" fill="#444"/>
+<circle cx="164" cy="184" r="6" fill="#999"/>
+<path d="M640,450 C680,430 700,400 708,370" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ag)"/>
+<text x="150.0" y="58.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="600">Spinal cord</text><text x="290.0" y="70.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#8a73b8" font-weight="600">Ia afferent</text><text x="290.0" y="86.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#8a73b8">from spindle</text><text x="20.0" y="232.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#444">● α motor neurons</text><text x="20.0" y="248.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#444">○ inhibitory interneuron</text><text x="300.0" y="185.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#444">α motor axon</text><text x="416.0" y="293.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="12" fill="#8a73b8">spindle</text><text x="470.0" y="254.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="600">Quadriceps contracts</text><text x="450.0" y="412.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="600">Hamstrings</text><text x="450.0" y="428.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#888">inhibited (reciprocal inhibition)</text><text x="704.0" y="296.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#444">tap</text><text x="775.0" y="352.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="13" fill="#444">knee extends</text>
+</svg>

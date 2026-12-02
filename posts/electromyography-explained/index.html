@@ -21,13 +21,85 @@
     <!-- Heading -->
     <h1>Electromyography explained</h1>
     <p>Part 3 · Neural control of movement</p>
-    <!-- Outline -->
-    <ul class="aiheet">
-      <li>Where the electromyographic signal comes from</li>
-      <li>Surface and intramuscular recordings</li>
-      <li>Processing and normalising the signal</li>
-      <li>What it can and cannot tell us</li>
-    </ul>
+    <p>In the previous post we saw how the nervous system grades the force of a muscle by recruiting motor units and adjusting how fast they fire. All of this happens out of sight, but it leaves an electrical trace. Every time a motor unit fires, an action potential spreads along its muscle fibres, and the resulting currents can be picked up by electrodes on the skin or inside the muscle. Recording this activity is called <strong>electromyography</strong>, or EMG, and it is one of the most widely used methods in biomechanics and exercise science. It is also one of the most easily misinterpreted. In this post we go through where the signal comes from, how it is recorded, what its frequency content reveals, how it is processed, and what it can and cannot tell us.</p>
+
+    <h2>Where the electromyographic signal comes from</h2>
+
+    <p>As we saw in the post on <a href="../from-nerve-signal-to-muscle-contraction/index.html">the nerve signal and muscle contraction</a>, an action potential in a motor neuron triggers an action potential in each of its muscle fibres at the neuromuscular junction. From there the action potential travels along the fibre in both directions towards the tendons, at a speed of about 3 to 5 m/s, which is called the <strong>muscle fibre conduction velocity</strong>. The region of the muscle where the neuromuscular junctions lie is called the <strong>innervation zone</strong>, and it is usually located around the middle of the fibres.</p>
+
+    <p>The depolarised region of the fibre membrane acts as a small moving source of current. Since muscle is surrounded by tissue and fluid that conduct electricity, these currents spread through the tissue, which acts as a so-called volume conductor, and create small potential differences that can be measured some distance away. The fibres of one motor unit fire at almost the same time, so an electrode sees the sum of their action potentials as a single waveform, called the <strong>motor unit action potential</strong> or MUAP. Its shape and size depend on how many fibres the unit has, how close they are to the electrode, and how synchronously they fire.</p>
+
+    <p>During a contraction, each active motor unit fires repeatedly, producing a train of MUAPs. The EMG signal is the sum of all these trains from all the active motor units within the pickup area of the electrode. At very low forces individual MUAPs can still be seen, but as more motor units are recruited and they fire faster, the waveforms overlap into an irregular, noise-like signal called the <strong>interference pattern</strong>. Its amplitude ranges from a few microvolts to a few millivolts, and most of its power lies between about 20 and 250 Hz. Because both recruitment and rate coding add more MUAPs to the signal, the amplitude of the EMG increases with the neural drive to the muscle. This is the basic reason EMG is used as a measure of muscle activation.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-1.svg" alt="Motor unit action potential trains of three motor units, and the EMG signal recorded as the sum of all active units in the pickup area. Larger motor units produce larger action potentials. With many units firing, the individual waveforms overlap into the noise-like interference pattern.">
+      <figcaption>Motor unit action potential trains of three motor units, and the EMG signal recorded as the sum of all active units in the pickup area. Larger motor units produce larger action potentials. With many units firing, the individual waveforms overlap into the noise-like interference pattern.</figcaption>
+    </figure>
+
+    <h2>Surface and intramuscular recordings</h2>
+
+    <p>The most common way to record EMG is with <strong>surface electrodes</strong> on the skin over the muscle. Typically two electrodes are placed about 2 cm apart along the direction of the fibres, and the signal is recorded as the difference between them with a differential amplifier, with a third reference electrode over a bony area. Noise from outside, like the 50 Hz hum from mains electricity, reaches both electrodes almost equally and cancels out, while the muscle signal, which differs between the two electrodes, is amplified. The pair is best placed between the innervation zone and the tendon, on skin that has been shaved and cleaned to keep the contact good. Surface EMG is non-invasive and works well in dynamic movements like running, jumping or lifting. Its limitation is that it sees a large volume of superficial muscle at once. Deep muscles are out of reach, the subcutaneous fat weakens and smooths the signal, and the electrodes may also pick up activity from nearby muscles, which is called <strong>crosstalk</strong>.</p>
+
+    <p><strong>Intramuscular EMG</strong> is recorded with fine wires or needles inserted into the muscle. The pickup volume is small, so individual motor unit action potentials can be followed even at fairly high forces, and deep muscles like the psoas can be measured. The price is that it is invasive and represents only a small part of the muscle. In between, <strong>high-density surface EMG</strong> uses a grid of dozens of small electrodes on the skin, and the signals can be separated mathematically into the firing patterns of individual motor units, which makes it possible to study recruitment and rate coding non-invasively.</p>
+
+    <h2>The frequency content of the signal</h2>
+
+    <p>When talking about EMG, two very different frequencies are easily mixed up. One is the firing rate of the motor units, which as we saw in the <a href="../motor-units-and-how-force-is-graded/index.html">previous post</a> ranges from about 5 to 40 Hz in most contractions. The other is the frequency content of the recorded signal itself, which tells how fast the voltage changes, and which lies mostly between 20 and 250 Hz. The second is not determined by how often the motor units fire, but by the shape of each motor unit action potential, and that shape depends largely on how fast the action potential travels along the fibres.</p>
+
+    <p>The bipolar electrode pair makes this easy to see. When an action potential travelling along a fibre approaches the first electrode, the potential under that electrode rises while the second electrode still sees almost nothing, so the difference between them is positive. When the action potential is halfway between the electrodes, both see the same potential and the difference is zero. When it passes under the second electrode, the difference becomes negative. A single action potential passing the electrodes therefore produces a positive and a negative phase, separated in time by</p>
+
+    <p class="kaava-lohko"><math display="block"><mi>Δ</mi><mi>t</mi><mo>=</mo><mfrac><mi>d</mi><mtext>CV</mtext></mfrac></math></p>
+
+    <p>where d is the distance between the electrodes and CV the conduction velocity. With electrodes 20 mm apart and a conduction velocity of 4 m/s, this is 5 ms, which corresponds to a frequency of roughly 100 Hz. If the conduction velocity slows down, the same action potential takes longer to pass the electrodes, the whole waveform is stretched in time, and its frequency content shifts lower.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-2.svg" alt="A muscle fibre action potential travelling under a bipolar electrode pair. When the action potential is under E1 (1) the differential signal E1 − E2 is positive, between the electrodes (2) it is zero, and under E2 (3) it is negative. The phases are separated by Δt = d / CV. With slower conduction (dashed) the same action potential produces a longer waveform with lower frequency content.">
+      <figcaption>A muscle fibre action potential travelling under a bipolar electrode pair. When the action potential is under E1 (1) the differential signal E1 − E2 is positive, between the electrodes (2) it is zero, and under E2 (3) it is negative. The phases are separated by Δt = d / CV. With slower conduction (dashed) the same action potential produces a longer waveform with lower frequency content.</figcaption>
+    </figure>
+
+    <p>The frequency content of the whole EMG signal is described by its <strong>power spectrum</strong>, which is calculated with the Fourier transform and shows how the power of the signal is distributed across frequencies. The spectrum is usually summarised by its mean or median frequency. The <strong>median frequency</strong> f<sub>med</sub> divides the spectrum P(f) into two halves of equal power:</p>
+
+    <p class="kaava-lohko"><math display="block"><msubsup><mo>∫</mo><mn>0</mn><msub><mi>f</mi><mtext>med</mtext></msub></msubsup><mi>P</mi><mo stretchy="false">(</mo><mi>f</mi><mo stretchy="false">)</mo><mspace width="0.2em"/><mi>d</mi><mi>f</mi><mo>=</mo><msubsup><mo>∫</mo><msub><mi>f</mi><mtext>med</mtext></msub><mi>∞</mi></msubsup><mi>P</mi><mo stretchy="false">(</mo><mi>f</mi><mo stretchy="false">)</mo><mspace width="0.2em"/><mi>d</mi><mi>f</mi></math></p>
+
+    <p>In a rested muscle the median frequency of surface EMG is typically somewhere around 60 to 120 Hz. The firing rates of the motor units appear only as a small component at the low end of the spectrum, and they are visible mainly at low forces, when only a few motor units are active.</p>
+
+    <h2>The spectrum and muscle fatigue</h2>
+
+    <p>The link between conduction velocity and frequency is what makes the spectrum useful for studying <strong>fatigue</strong>. During a sustained contraction, metabolites such as hydrogen and potassium ions accumulate around the fibres, the excitability of the membrane decreases, and the action potentials travel more slowly. The motor unit action potentials become longer, and the whole spectrum is compressed towards lower frequencies. The median frequency can fall by a fifth or more within a minute of a hard isometric contraction, and the rate of this decline is used as an index of how quickly a muscle fatigues, for example in endurance tests of the back muscles.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-3.svg" alt="Power spectrum of surface EMG in a rested and a fatigued muscle (schematic). Slower conduction stretches the motor unit action potentials and compresses the spectrum towards lower frequencies, so the median frequency decreases. The firing rates of motor units lie at the low end of the spectrum.">
+      <figcaption>Power spectrum of surface EMG in a rested and a fatigued muscle (schematic). Slower conduction stretches the motor unit action potentials and compresses the spectrum towards lower frequencies, so the median frequency decreases. The firing rates of motor units lie at the low end of the spectrum.</figcaption>
+    </figure>
+
+    <p>At the same time, the amplitude of the EMG typically increases during a sustained submaximal contraction. As the active fibres fatigue and produce less force, more motor units must be recruited and the firing rates increased to keep the force constant, and the slower, longer action potentials also add up to a larger amplitude. An increasing amplitude together with a decreasing median frequency is therefore a typical sign of fatigue, while an increase in amplitude together with an increase in frequency suggests that the muscle is simply working harder.</p>
+
+    <p>Note that the median frequency is an indirect measure of conduction velocity, not a pure one. The spectrum also depends on the electrode spacing, on the thickness of the tissue between the muscle and the electrodes, which filters out high frequencies, and on the mix of active motor units, since fast motor units have larger fibres that conduct faster. Changes in how synchronously the motor units fire also shift the spectrum. In addition, the spectrum is easiest to interpret in steady isometric contractions. In dynamic movements, the muscle length, force and the position of the fibres under the electrodes change constantly, and more advanced time-frequency methods are needed.</p>
+
+    <h2>Processing and normalising the signal</h2>
+
+    <p>For most purposes, though, it is the amplitude of the EMG that is of interest, and the raw signal needs some processing first. It is sampled at least at 1000 Hz and band-pass filtered, typically between about 20 and 450 Hz, which keeps the frequencies of the muscle signal and removes slow movement artefacts and high-frequency noise. Since the raw signal oscillates around zero, its amplitude is estimated either by <strong>rectification</strong>, turning all negative values positive, followed by smoothing with a low-pass filter of a few hertz, or by a moving root mean square over a window of typically 50 to 250 ms:</p>
+
+    <p class="kaava-lohko"><math display="block"><mtext>RMS</mtext><mo>=</mo><msqrt><mrow><mfrac><mn>1</mn><mi>T</mi></mfrac><msubsup><mo>∫</mo><mi>t</mi><mrow><mi>t</mi><mo>+</mo><mi>T</mi></mrow></msubsup><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="false">(</mo><mi>τ</mi><mo stretchy="false">)</mo><mspace width="0.2em"/><mi>d</mi><mi>τ</mi></mrow></msqrt></math></p>
+
+    <p>Both give a smooth curve called the <strong>linear envelope</strong>, which follows the activity of the muscle over time and shows when it switches on and off.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-4.svg" alt="Processing of one burst of muscle activity. The raw EMG is full-wave rectified and then low-pass filtered into the linear envelope. The onset of activity is defined as the moment the envelope crosses a threshold above the resting level.">
+      <figcaption>Processing of one burst of muscle activity. The raw EMG is full-wave rectified and then low-pass filtered into the linear envelope. The onset of activity is defined as the moment the envelope crosses a threshold above the resting level.</figcaption>
+    </figure>
+
+    <p>The amplitude of the envelope in microvolts still says little on its own, since it depends on the placement of the electrodes, the skin, the thickness of the fat layer and many other factors that differ between people, muscles and even days. To make comparisons possible, the EMG is usually <strong>normalised</strong>. The most common reference is a maximal voluntary contraction, recorded with the same electrodes, so that the activity is expressed as a percentage of the maximum, or %MVC. In people who cannot produce a reliable maximal contraction, such as patients, or in fast dynamic movements, the signal can instead be normalised to the peak or mean activity during the task itself. Note that with this approach the amplitude can no longer be compared between people, only the shape and timing of the activity.</p>
+
+    <h2>What it can and cannot tell us</h2>
+
+    <p>EMG is at its best in telling when muscles are active. It shows the timing and coordination of muscles during a movement, like how the hamstrings work hard at the end of the swing phase in sprinting to decelerate the lower leg, or how the order of activation changes with fatigue or injury. It can also show relative changes in activation within the same recording, for example how the activity of the quadriceps increases with the load in a squat, or how the activation after a training period compares with that before it, as long as the electrodes are placed carefully in the same position.</p>
+
+    <p>What EMG cannot do is measure force directly. The relationship between EMG amplitude and force is roughly linear in some muscles and clearly curvilinear in others, and it depends on the type of contraction. In eccentric contractions, for example, the same force is produced with less EMG activity than in concentric contractions. Muscle length, fatigue and the speed of movement all change the relationship as well. In addition, the positive and negative phases of overlapping MUAPs partly cancel each other, so the amplitude of the surface EMG increases less than the actual neural drive. This is called amplitude cancellation.</p>
+
+    <p>For the same reasons, a higher EMG in one exercise than in another does not necessarily mean that it is a better exercise for strength or muscle growth. EMG tells how strongly a muscle is activated at a given moment, but not how much tension it bears over its whole range of motion or how it will adapt to training. Comparisons between different muscles, people or recording sessions should also be made with care, since even normalised values are affected by electrode placement and crosstalk.</p>
+
+    <p>Simply put, EMG is a window into the electrical activity of the motor units, and it tells us much about the timing and relative level of muscle activation, but less about force. Used with an understanding of where the signal comes from and how it is processed, it is a powerful tool. So far in this part of the series we have looked at the output of the nervous system to the muscles. In the next post we turn to the other direction, and look at how the body senses its own movement through proprioception, touch and reflexes.</p>
   </div>
 
 </body>

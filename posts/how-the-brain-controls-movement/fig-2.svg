@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 480" width="780" height="480">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker><marker id="agr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888"/></marker><marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a73b8"/></marker></defs>
+<rect width="780" height="480" fill="#fff"/>
+<rect x="40" y="30" width="660" height="64" rx="12" fill="#fff" stroke="#444" stroke-width="2.2"/>
+<text x="52.0" y="22.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="600">Cerebral cortex</text>
+<rect x="56" y="44" width="200" height="36" rx="8" fill="#8a73b8" fill-opacity="0.75"/><text x="156.0" y="67.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#fff" font-weight="600">primary motor cortex</text>
+<polyline points="294,62 262,62" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ag)"/>
+<rect x="296" y="44" width="200" height="36" rx="8" fill="#cfc4e6" fill-opacity="0.55"/><text x="396.0" y="67.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#444">premotor areas: plan</text>
+<rect x="512" y="44" width="172" height="36" rx="8" fill="#e6e6e6"/><text x="598.0" y="67.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#444">somatosensory cortex</text>
+<rect x="130" y="160" width="160" height="46" rx="10" fill="#fff" stroke="#8a73b8" stroke-width="2.2"/><text x="210.0" y="188.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#8a73b8" font-weight="600">Basal ganglia</text>
+<rect x="330" y="160" width="120" height="46" rx="10" fill="#fff" stroke="#777" stroke-width="2.2"/><text x="390.0" y="188.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#777" font-weight="600">Thalamus</text>
+<rect x="490" y="160" width="160" height="46" rx="10" fill="#fff" stroke="#444" stroke-width="2.2"/><text x="570.0" y="188.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="600">Cerebellum</text>
+<text x="210.0" y="226.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#888">selects and gates</text><text x="210.0" y="241.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#888">movements</text>
+<text x="570.0" y="226.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#888">compares intended and</text><text x="570.0" y="241.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#888">actual movement</text>
+<polyline points="180,94 180,156" fill="none" stroke="#8a73b8" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ag)"/>
+<polyline points="290,176 326,176" fill="none" stroke="#8a73b8" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ag)"/>
+<polyline points="372,160 372,98" fill="none" stroke="#777" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ag)"/>
+<polyline points="560,94 560,156" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ag)"/>
+<text x="566.0" y="128.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#888">copy of the command</text><text x="566.0" y="143.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#888">(via the pons)</text>
+<polyline points="490,190 454,190" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ag)"/>
+<polyline points="410,160 410,98" fill="none" stroke="#777" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ag)"/>
+<polyline points="92,94 92,316" fill="none" stroke="#8a73b8" stroke-width="4" stroke-linejoin="round" marker-end="url(#aa)"/>
+<text x="80" y="210" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" font-weight="600" fill="#8a73b8" transform="rotate(-90 80 210)">corticospinal tract</text>
+<rect x="40" y="320" width="260" height="50" rx="10" fill="#fff" stroke="#444" stroke-width="2.2"/><text x="170.0" y="342.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="600">Spinal cord</text><text x="170.0" y="359.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#888">motor neurons, interneurons, reflexes</text>
+<rect x="40" y="420" width="260" height="46" rx="10" fill="#fff" stroke="#444" stroke-width="2.2"/><text x="170.0" y="448.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="600">Muscle</text>
+<polyline points="150,370 150,416" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ag)"/>
+<polyline points="220,420 220,374" fill="none" stroke="#888" stroke-width="2" stroke-linejoin="round" marker-end="url(#agr)"/>
+<text x="142.0" y="398.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="12" fill="#444">α motor neurons</text><text x="228.0" y="398.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#888">reflex input</text>
+<polyline points="300,443 720,443 720,120" fill="none" stroke="#888" stroke-width="2.2"/>
+<polyline points="720,120 720,100 690,100 690,98" fill="none" stroke="#888" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#agr)"/>
+<polyline points="720,183 654,183" fill="none" stroke="#888" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#agr)"/>
+<text x="738" y="300" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#888" transform="rotate(-90 738 300)">sensory feedback</text>
+<text x="510.0" y="436.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#888">from muscle spindles, tendon organs, joints and skin</text>
+</svg>
