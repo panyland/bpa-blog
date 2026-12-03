@@ -21,13 +21,60 @@
     <!-- Heading -->
     <h1>Heart rate variability</h1>
     <p>Part 5 · Heart, lungs and blood</p>
-    <!-- Outline -->
-    <ul class="aiheet">
-      <li>What causes beat-to-beat variation</li>
-      <li>Time- and frequency-domain measures</li>
-      <li>Recording methods and their accuracy</li>
-      <li>Using it to monitor recovery and training</li>
-    </ul>
+    <p>In the previous post we saw that the heart rate can be read from the ECG as the time between two successive R waves. If we measure these RR intervals beat by beat, we notice that even at rest they are never exactly the same. At a heart rate of 60 beats per minute, one interval might be 1.05 seconds and the next 0.95 seconds. These small fluctuations are called <strong>heart rate variability</strong>, or HRV. They are not measurement noise but a direct window into how the autonomic nervous system controls the heart. In this post we look at where the variation comes from, how it is measured and how it can be used to follow recovery and training.</p>
+
+    <h2>What causes beat-to-beat variation</h2>
+
+    <p>As we saw in the post on <a href="../regulating-heart-rate-and-blood-pressure/index.html">regulating heart rate and blood pressure</a>, the sinoatrial node would fire about 100 times per minute on its own, and at rest it is held back by the parasympathetic nerves. The key point is that the parasympathetic effect is fast. Acetylcholine acts on the pacemaker cells within a fraction of a second and is removed just as quickly, so the vagus nerve can lengthen or shorten a single beat. The sympathetic effect builds up and fades over several seconds, so it is too slow to cause much variation from one beat to the next.</p>
+
+    <p>The most visible source of variation is breathing. When we inhale, the vagal activity to the heart is briefly reduced and the heart rate rises, and when we exhale, it returns and the heart rate falls. This <strong>respiratory sinus arrhythmia</strong> is the same phenomenon we met as a normal finding in the athlete's ECG, and it is easy to see in yourself by breathing slowly and deeply while watching a heart rate monitor. A second, slower rhythm comes from the baroreflex, which constantly corrects small changes in the blood pressure and causes waves in the heart rate about every ten seconds. On top of these come slower influences such as the regulation of body temperature, hormones and changes in posture.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-1.svg" alt="An ECG strip with each RR interval marked in milliseconds, and below it the same intervals plotted against time, rising and falling with breathing.">
+      <figcaption>RR intervals at rest. Each interval between two R waves is measured in milliseconds and plotted beat by beat. The intervals shorten during inhalation (shaded) and lengthen during exhalation, which is the respiratory sinus arrhythmia. Simulated data at an average heart rate of 60 beats per minute.</figcaption>
+    </figure>
+
+    <p>Simply put, the more the vagus nerve is in control, the more the heart rate can vary from beat to beat. This is why HRV is high when we are rested and relaxed, and why it falls during exercise, mental stress, illness and after a poor night's sleep. Note that HRV and heart rate are closely linked: a slower heart rate leaves more room for variation, so the two usually change in opposite directions.</p>
+
+    <h2>Time- and frequency-domain measures</h2>
+
+    <p>Before any measure is calculated, the RR intervals are cleaned of artefacts and of extra beats that do not start in the sinoatrial node. The cleaned intervals are often called NN intervals, for normal to normal. The simplest measure is <strong>SDNN</strong>, the standard deviation of all the NN intervals in the recording. It reflects all sources of variation, both fast and slow, and depends strongly on how long the recording is.</p>
+
+    <p>For following the parasympathetic activity, the most widely used measure is <strong>RMSSD</strong>, the root mean square of the successive differences between intervals:</p>
+
+    <p class="kaava-lohko"><math display="block"><mi>RMSSD</mi><mo>=</mo><msqrt><mrow><mfrac><mn>1</mn><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></munderover><msup><mrow><mo stretchy="false">(</mo><msub><mi>RR</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>−</mo><msub><mi>RR</mi><mi>i</mi></msub><mo stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow></msqrt></math></p>
+
+    <p>Since it only looks at the difference between neighbouring beats, slow trends in the heart rate cancel out, and what is left is mostly the fast, vagally driven variation. It is also fairly reliable even in short recordings of one to five minutes, which is why most HRV apps and watches report it, often as its natural logarithm. A related measure is pNN50, the percentage of successive intervals that differ by more than 50 milliseconds. The same information can be seen in a <strong>Poincaré plot</strong>, where each interval is plotted against the next one. The points form a cloud along the diagonal, and its width, SD1, reflects the beat-to-beat variation and is in fact directly proportional to RMSSD, while its length, SD2, reflects the slower variation.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-2.svg" alt="Poincaré plot: a cloud of points of each RR interval against the next, elongated along the diagonal, with an ellipse showing SD1 across and SD2 along the diagonal.">
+      <figcaption>A Poincaré plot of five minutes of RR intervals at rest. Each point is one interval plotted against the next. The width of the cloud across the diagonal, SD1, shows how much successive beats differ, while its length along the diagonal, SD2, shows the slower changes in the heart rate. When the variation decreases, for example during exercise or stress, the cloud shrinks into a tighter shape. Simulated data.</figcaption>
+    </figure>
+
+    <p>The frequency-domain measures split the variation into rhythms of different speed, much like the frequency analysis of the EMG signal. The high-frequency band, 0.15 to 0.4 hertz, corresponds to the breathing rhythm and reflects the parasympathetic activity. The low-frequency band, 0.04 to 0.15 hertz, contains the roughly ten-second baroreflex waves and is influenced by both branches. The ratio between the two has often been interpreted as the balance between the sympathetic and parasympathetic activity, but this interpretation is too simple, since the low-frequency band is far from a pure sympathetic signal. Also, if the breathing rate is slow enough, the breathing rhythm moves into the low-frequency band and the numbers become hard to compare.</p>
+
+    <p>A different approach is to look at the pattern of the variation rather than its size. At rest, the RR intervals are not random: a long interval tends to be followed by other longish intervals, and the series looks similar at different time scales. The <strong>detrended fluctuation analysis</strong> measures how strongly the intervals are correlated in this way. Without going into the mathematics, the series is cut into short windows, the trend inside each window is removed, and the remaining fluctuation is compared across windows of different length. The short-term exponent, <strong>DFA α1</strong>, calculated over windows of about 4 to 16 beats, is about 1 at rest and in easy exercise. As the intensity increases, the correlations break down and α1 falls, towards 0.5, which corresponds to completely uncorrelated, random variation.</p>
+
+    <p>Interestingly, this fall happens around the same intensities as the thresholds we went through in the post on <a href="../anaerobic-metabolism-and-lactate/index.html">anaerobic metabolism and lactate</a>. An α1 of about 0.75 has been found to correspond roughly to the first threshold, and a value of about 0.5 to the second threshold. Unlike the size of the variation, which almost disappears at moderate intensities, α1 keeps changing over the whole range, which makes it usable during exercise. This means that an incremental test with only a chest strap can give an estimate of both thresholds, without blood samples or gas analysis. The agreement varies between individuals and depends on clean data, so it is an estimate rather than a replacement for a laboratory test. We will come back to it in the part on testing performance.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-3.svg" alt="DFA alpha1 against exercise intensity, falling from about 1 to below 0.5, with the first threshold at 0.75 and the second at 0.5 marked.">
+      <figcaption>DFA α1 in an incremental test, shown schematically. At low intensities α1 is about 1, and as the intensity increases, it falls towards the value of random variation. The intensity where it crosses 0.75 gives an estimate of the first threshold, and the crossing of 0.5 an estimate of the second.</figcaption>
+    </figure>
+
+    <h2>Recording methods and their accuracy</h2>
+
+    <p>The most accurate way to measure HRV is the ECG, since the sharp R wave gives the timing of each beat to within a millisecond or two. A chest strap heart rate monitor works on the same principle and, as long as it records the individual RR intervals, it is accurate enough for HRV both at rest and during exercise. For DFA α1 during exercise, a chest strap is in practice needed, since even a few missed or extra beats per minute can distort the result.</p>
+
+    <p>Optical sensors in watches and rings detect the pulse wave in the blood vessels of the skin, and the timing of the pulse is less sharp than the R wave. The pulse also arrives at the wrist with a delay that varies slightly from beat to beat. At rest and especially during sleep, when the body is still, optical devices give RMSSD values that agree reasonably well with the ECG. During exercise, movement and changes in contact make the beat-to-beat timing too unreliable for HRV. Whatever the device, the values are only comparable when they are measured in the same way, since the position, the time of day, breathing and the length of the recording all affect the result.</p>
+
+    <h2>Using it to monitor recovery and training</h2>
+
+    <p>The most common use of HRV in sport is to follow the state of recovery. A typical routine is a short measurement every morning right after waking up, lying or sitting in the same position, or the average value during the night from a wearable. A hard training session, a heavy training block, illness, alcohol, poor sleep and mental stress all tend to lower the RMSSD and raise the resting heart rate, while good recovery brings them back to the individual's normal level.</p>
+
+    <p>The daily value varies a lot even without any real change, so a single low value does not mean much. It is more useful to follow a rolling weekly average and compare it with the individual's own normal range. A clear fall below the normal range, especially when the resting heart rate rises at the same time, suggests that the load is not being absorbed, and in HRV-guided training the hard sessions are then replaced with easy ones until the values recover. Over months, endurance training typically increases the resting HRV. Note, however, that in very well-trained athletes with a low resting heart rate, the vagal control can be so dominant that RMSSD actually decreases, so a fall is not always a bad sign. Comparing values between people is also of little use, since they vary several-fold even between healthy individuals of the same age.</p>
+
+    <p>To sum up, heart rate variability comes mostly from the fast control of the heart by the vagus nerve, and measures like RMSSD reflect how strongly the parasympathetic system is in control at rest. Followed as a trend and against one's own normal range, it is a practical tool for seeing how well training and other stress are being absorbed, while DFA α1 describes the pattern of the variation and can be used during exercise to estimate the thresholds. In the last post of this part, we put together the lungs, the blood and the heart and ask what ultimately limits the maximal oxygen uptake.</p>
   </div>
 
 </body>

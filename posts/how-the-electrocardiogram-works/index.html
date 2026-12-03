@@ -21,13 +21,76 @@
     <!-- Heading -->
     <h1>How the electrocardiogram works</h1>
     <p>Part 5 · Heart, lungs and blood</p>
-    <!-- Outline -->
-    <ul class="aiheet">
-      <li>The heart's electrical conduction system</li>
-      <li>Waves and intervals of the recording</li>
-      <li>Electrode placement and leads</li>
-      <li>Typical changes in athletes</li>
-    </ul>
+    <p>In the previous post we saw that every heartbeat starts in the sinoatrial node, and that the autonomic nerves speed it up or slow it down. From there, an electrical signal spreads through the whole heart in a fixed order, so that the atria contract first and the ventricles a moment later. Since the heart muscle is a large mass of cells that are activated almost at the same time, the electrical currents are strong enough to be measured from the skin. This recording is the <strong>electrocardiogram</strong>, or ECG. In this post we go through how the signal travels through the heart, what the waves of the recording mean, how the electrodes are placed, and what kind of changes are typical in the ECG of an athlete.</p>
+
+    <h2>The heart's electrical conduction system</h2>
+
+    <p>The heart muscle cells are connected to each other end to end through intercalated discs, which contain gap junctions. These are small channels through which ions pass directly from one cell to the next, so an action potential started in one cell quickly spreads to its neighbours. The heart muscle therefore works as one unit, and unlike in skeletal muscle, there are no motor units and no way to activate only part of the muscle. Every beat is all or nothing, and the force is adjusted through the filling of the heart and the sympathetic nerves, as we saw in the previous post.</p>
+
+    <p>The action potential of a ventricular muscle cell also looks quite different from the one we met in the post on the <a href="../the-action-potential/index.html">action potential</a>. The fast upstroke is the same, carried by sodium, but instead of repolarising within a few milliseconds, the membrane stays depolarised for about 250 milliseconds. During this <strong>plateau</strong>, calcium flows in through slow calcium channels, which also triggers the contraction. Because the cell cannot be excited again until it has repolarised, the long plateau gives a long refractory period. This prevents the heart muscle from going into a sustained contraction like a tetanised skeletal muscle, which would stop the pumping.</p>
+
+    <p>The pacemaker cells of the sinoatrial node have no stable resting potential. After each action potential, their membrane potential slowly drifts upwards, mainly because of a slow inward current through channels that open when the cell repolarises. When the threshold is reached, an action potential is fired, and the cycle starts again. The rate of this drift is what the autonomic nerves change: noradrenaline makes the slope steeper and acetylcholine makes it flatter, so the threshold is reached sooner or later.</p>
+
+    <p>From the sinoatrial node, the signal spreads through the walls of both atria at about 1 metre per second. The atria and the ventricles are separated by a ring of connective tissue that does not conduct the signal, and the only way through is the <strong>atrioventricular node</strong> near the centre of the heart. Here the conduction is very slow, and the signal is delayed by about a tenth of a second. This delay is important, since it gives the atria time to contract and push their blood into the ventricles before the ventricles start contracting. After the atrioventricular node, the signal enters the bundle of His, which divides into the left and right bundle branches running down the wall between the ventricles. These end in the <strong>Purkinje fibres</strong>, which conduct at 2 to 4 metres per second and spread the signal over the inner surface of the ventricles. The ventricles are therefore activated almost at once, starting from the tip of the heart, so that the blood is squeezed upwards towards the arteries.</p>
+
+    <p>Interestingly, the other parts of the conduction system can also act as pacemakers, only more slowly. If the signal from the sinoatrial node does not get through, the atrioventricular node takes over at around 40 to 60 beats per minute, and the Purkinje fibres at 20 to 40. Normally, the sinoatrial node is simply the fastest, and it resets the others with every beat before they reach their own threshold.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-1.svg" alt="Schematic heart with the sinoatrial node, the atrioventricular node, the bundle of His, the bundle branches and the Purkinje fibres.">
+      <figcaption>The conduction system of the heart. The signal starts in the sinoatrial node, spreads through the atria and is delayed in the atrioventricular node, the only conducting path through the ring between the atria and the ventricles. The bundle of His, the bundle branches and the fast Purkinje fibres then spread it over the ventricles, starting from the tip of the heart.</figcaption>
+    </figure>
+
+    <h2>Waves and intervals of the recording</h2>
+
+    <p>An electrode on the skin does not see the action potentials of individual cells. What it records is the sum of the currents flowing in the tissue, in the same way as the surface electromyogram we met in the post on <a href="../electromyography-explained/index.html">electromyography</a>. A useful rule is that when a wave of depolarisation travels towards a positive electrode, the recording deflects upwards, and when it travels away, it deflects downwards. When the heart is either fully at rest or fully depolarised, no current flows between its regions, and the line stays flat. This flat baseline is called the isoelectric line.</p>
+
+    <p>A normal heartbeat produces three main waves. The first is the small <strong>P wave</strong>, which is the depolarisation of the atria and lasts about 0.1 seconds. After it, the line is flat for a moment while the signal is delayed in the atrioventricular node. The tall and narrow <strong>QRS complex</strong> is the depolarisation of the ventricles. It is large because the ventricles have much more muscle than the atria, and narrow, under 0.12 seconds, because the Purkinje fibres spread the signal so quickly. The repolarisation of the atria happens at the same time and is hidden inside it. Last comes the <strong>T wave</strong>, which is the repolarisation of the ventricles. Note that the T wave usually points in the same direction as the QRS complex, even though repolarisation is the opposite of depolarisation. This is because the ventricles repolarise in roughly the opposite order to how they were activated, from the outer surface inwards, and two reversals cancel each other out.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-2.svg" alt="ECG trace on grid paper with the P wave, QRS complex and T wave labelled, and the PR, QRS, ST, QT and RR intervals marked.">
+      <figcaption>The waves and intervals of a normal ECG in lead II, at a heart rate of 75 beats per minute. The P wave is the depolarisation of the atria, the QRS complex the depolarisation of the ventricles and the T wave their repolarisation. Schematic, drawn on standard ECG paper.</figcaption>
+    </figure>
+
+    <p>Equally important are the time intervals between the waves. The <strong>PR interval</strong>, from the start of the P wave to the start of the QRS complex, is normally 0.12 to 0.20 seconds and mostly reflects the delay in the atrioventricular node. The ST segment, between the end of the QRS complex and the start of the T wave, corresponds to the plateau of the ventricular action potential, when all of the ventricular muscle is depolarised, and should therefore lie on the isoelectric line. If the blood supply to part of the heart muscle is insufficient, the ST segment shifts up or down, which is why it is closely watched in exercise testing. The <strong>QT interval</strong>, from the start of the QRS complex to the end of the T wave, covers the whole electrical activity of the ventricles.</p>
+
+    <p>The distance between two successive R waves, the peaks of the QRS complexes, is the RR interval. It is the length of one heartbeat and gives the heart rate directly:</p>
+
+    <p class="kaava-lohko"><math display="block"><mi>HR</mi><mo>=</mo><mfrac><mrow><mn>60</mn><mspace width="0.2em"/><mi mathvariant="normal">s</mi><mo>/</mo><mi>min</mi></mrow><mi>RR</mi></mfrac></math></p>
+
+    <p>For example, an RR interval of 0.8 seconds gives 75 beats per minute. When the heart rate increases during exercise, the beats get shorter, but not all parts shorten equally. The QT interval shortens somewhat, while most of the time is saved from the flat part between the T wave and the next P wave, which is the time when the ventricles fill. Because the QT interval depends on the heart rate, it is usually given as a corrected value, most often by dividing it by the square root of the RR interval in seconds:</p>
+
+    <p class="kaava-lohko"><math display="block"><msub><mi>QT</mi><mi mathvariant="normal">c</mi></msub><mo>=</mo><mfrac><mi>QT</mi><msqrt><mi>RR</mi></msqrt></mfrac></math></p>
+
+    <p>A corrected QT clearly above about 0.45 seconds in men and 0.46 to 0.47 seconds in women is considered prolonged, and it can be caused by inherited ion channel disorders or by certain drugs.</p>
+
+    <h2>Electrode placement and leads</h2>
+
+    <p>An ECG lead is the voltage measured between two points, or between one electrode and a reference. Each lead looks at the same electrical activity from a different direction, which is why the waves have a different size and shape in different leads. The classic leads are the three limb leads, measured between electrodes on the right arm, the left arm and the left leg. Lead I is the left arm relative to the right arm, lead II the left leg relative to the right arm, and lead III the left leg relative to the left arm. Together they form a triangle around the heart, known as <strong>Einthoven's triangle</strong>. Since the three voltages go around a closed loop, they are not independent: at every moment, the voltage in lead II is the sum of leads I and III.</p>
+
+    <p class="kaava-lohko"><math display="block"><mi>II</mi><mo>=</mo><mi mathvariant="normal">I</mi><mo>+</mo><mi>III</mi></math></p>
+
+    <p>The same limb electrodes also give three augmented leads, aVR, aVL and aVF, where each electrode is compared with the average of the other two. The six limb leads look at the heart in the vertical, frontal plane, from directions spaced 30 degrees apart. In addition, six chest leads, V1 to V6, are placed in a curve from the right side of the breastbone to the left side of the chest, and they look at the heart in the horizontal plane. With ten electrodes, one of which is a ground on the right leg, we get the standard <strong>12-lead ECG</strong>.</p>
+
+    <p>Since the ventricles have most of the muscle and the left ventricle is the thickest, the average direction of the ventricular depolarisation points downwards and to the left, roughly from the right shoulder towards the left hip. This is the electrical axis of the heart, and it is why the QRS complex is usually largest and points upwards in lead II, which looks along almost the same direction. A shifted axis can be a sign of a thickened ventricle or a conduction problem in one of the bundle branches.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-3.svg" alt="Front view of the torso with the limb electrodes forming Einthoven's triangle, the chest electrodes V1 to V6 over the heart, and the electrical axis.">
+      <figcaption>Electrode placement for the 12-lead ECG. The limb leads I, II and III form Einthoven's triangle, with the arrows pointing to the positive electrode, and the chest electrodes V1 to V6 look at the heart in the horizontal plane. The electrical axis points downwards and to the left, almost along lead II. Here the limb electrodes are drawn on the torso, as in an exercise test.</figcaption>
+    </figure>
+
+    <p>In an exercise test, electrodes on the wrists and ankles would pick up a lot of noise from the moving limbs, so the limb electrodes are moved onto the torso, below the collarbones and on the lower abdomen. The recording is slightly different from the standard one, but it stays readable even during running or cycling. A heart rate monitor with a chest strap is in practice a single-lead ECG with two electrodes on either side of the chest. It only needs to detect the R waves reliably, which makes it accurate enough for measuring the RR intervals, as we will see in the next post. Optical sensors in sports watches are a different thing altogether: they detect the pulse wave in the blood vessels of the wrist with light and do not record any electrical activity. Some watches can also record a single-lead ECG when the finger of the other hand touches the watch, which corresponds to lead I.</p>
+
+    <h2>Typical changes in athletes</h2>
+
+    <p>Regular endurance training changes the heart, and many of these changes show up in the ECG. Simply put, most of them come from two things: the stronger parasympathetic tone at rest, and the larger heart. It is important to know these normal training-related changes, since some of them would be a reason for concern in an untrained person.</p>
+
+    <p>The most common finding is <strong>sinus bradycardia</strong>, a resting heart rate below 60 beats per minute, which in endurance athletes can be below 40 and even lower during sleep. The rhythm also often varies clearly with breathing, speeding up during inhalation and slowing down during exhalation. This sinus arrhythmia is completely normal and is the basis of heart rate variability. The strong vagal tone also slows the conduction in the atrioventricular node, so the PR interval can be longer than 0.20 seconds, and sometimes a single beat does not get through to the ventricles at all. In the ECG, this shows as a P wave without a QRS complex after it. In an athlete, these conduction delays disappear when they start to exercise and the parasympathetic brake is released, which is a good sign that they are caused by the nerves and not by disease.</p>
+
+    <p>The larger and thicker ventricles produce larger QRS complexes, and athletes often meet the voltage criteria for a thickened left ventricle even though the heart is perfectly healthy. A slight delay in the right bundle branch, seen as a widened and notched QRS complex in lead V1, is also common. Another typical finding is <strong>early repolarisation</strong>, where the ST segment starts slightly above the isoelectric line, especially in young male athletes. In young athletes, inverted T waves in the first chest leads can also be a normal finding.</p>
+
+    <p>On the other hand, some findings are not explained by training and should always be examined further. These include inverted T waves in the leads that look at the side and the bottom of the left ventricle, a depressed ST segment, a clearly widened QRS complex from a block in the left bundle branch, a prolonged QT interval and signs of an extra conduction pathway between the atria and the ventricles. They can point to the rare inherited heart diseases that are the most common causes of sudden cardiac death in young athletes. This is the reason why many sports organisations use the ECG in screening athletes before competition. The ECG cannot detect every problem, and interpreting it correctly in athletes requires specific knowledge, but it is a cheap way to find many of these conditions before they cause harm.</p>
+
+    <p>To sum up, the ECG records the electrical activation of the heart as it moves from the sinoatrial node through the atria, is delayed in the atrioventricular node and spreads through the ventricles. Each wave and interval corresponds to a step in this sequence, and the twelve leads show it from different directions. The key point is that the ECG tells us about the timing and direction of the electrical activity, not directly about how well the heart pumps. In athletes, a slow heart rate, conduction delays and large QRS complexes are usually signs of a strong vagal tone and a well-trained heart. In the next post we focus on just one detail of the recording, the small variations in the RR interval from one beat to the next, and what this heart rate variability can tell us about recovery and training.</p>
   </div>
 
 </body>
