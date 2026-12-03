@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 400" width="740" height="400">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker><marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b8648a"/></marker></defs>
+<rect width="740" height="400" fill="#fff"/>
+<rect x="250" y="20" width="220" height="72" rx="12" fill="#fafafa" stroke="#444" stroke-width="2"/><text x="360.0" y="46.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">Cardiovascular centre</text><text x="360.0" y="65.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">in the brainstem</text>
+<rect x="500" y="160" width="220" height="88" rx="12" fill="#fafafa" stroke="#444" stroke-width="2"/><text x="610.0" y="186.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">Heart and vessels</text><text x="610.0" y="205.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">heart rate and force,</text><text x="610.0" y="220.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">diameter of arterioles</text><text x="610.0" y="235.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">and veins</text>
+<rect x="250" y="318" width="220" height="66" rx="12" fill="#f3d7e3" stroke="#b8648a" stroke-width="2"/><text x="360.0" y="356.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#b8648a" font-weight="700">Blood pressure</text>
+<rect x="20" y="160" width="210" height="88" rx="12" fill="#fafafa" stroke="#444" stroke-width="2"/><text x="125.0" y="186.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">Baroreceptors</text><text x="125.0" y="205.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">in the carotid sinus</text><text x="125.0" y="220.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">and the aortic arch</text>
+<path d="M476,56 C580,56 610,90 610,152" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ag)"/>
+<text x="600.0" y="30.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="600">parasympathetic and</text>
+<text x="600.0" y="44.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="600">sympathetic nerves</text>
+<path d="M610,254 C610,320 560,350 478,351" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ag)"/>
+<text x="622.0" y="316.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="600">cardiac output</text>
+<text x="622.0" y="331.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="600">× resistance</text>
+<path d="M244,351 C160,350 125,320 125,256" fill="none" stroke="#b8648a" stroke-width="2.2" marker-end="url(#aa)"/>
+<text x="112.0" y="316.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="12" fill="#b8648a" font-weight="600">stretch of the</text>
+<text x="112.0" y="331.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="12" fill="#b8648a" font-weight="600">vessel wall</text>
+<path d="M125,154 C125,90 160,56 242,56" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ag)"/>
+<text x="112.0" y="82.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="600">nerve</text>
+<text x="112.0" y="97.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="600">signals</text>
+<text x="365.0" y="150.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#b8648a" font-weight="700">If the pressure rises:</text>
+<text x="365.0" y="168.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">more parasympathetic,</text>
+<text x="365.0" y="186.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">less sympathetic activity</text>
+<text x="365.0" y="210.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">→ heart rate falls,</text>
+<text x="365.0" y="228.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">vessels dilate</text>
+<text x="365.0" y="252.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">→ pressure falls back</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker><marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b8648a"/></marker></defs>
+<rect width="600" height="400" fill="#fff"/>
+<clipPath id="tube"><path d="M160,50 L160,335.0 A35.0,35.0 0 0 0 230,335.0 L230,50 z"/></clipPath>
+<g clip-path="url(#tube)">
+<rect x="160" y="88.4" width="70" height="154.9" fill="#f7efd6"/>
+<rect x="160" y="243.3" width="70" height="6" fill="#e8e8e8"/>
+<rect x="160" y="249.3" width="70" height="120.7" fill="#b8648a"/>
+</g>
+<path d="M160,50 L160,335.0 A35.0,35.0 0 0 0 230,335.0 L230,50" fill="none" stroke="#444" stroke-width="2.4"/>
+<line x1="152" y1="50" x2="238" y2="50" stroke="#444" stroke-width="2.4"/>
+<path d="M242,88.4 L248,88.4 L248,243.3 L242,243.3" fill="none" stroke="#444" stroke-width="1.6"/>
+<text x="258.0" y="163.8" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">Plasma ≈ 55 %</text>
+<text x="258.0" y="179.8" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#444">water, proteins, electrolytes</text>
+<path d="M242,249.3 L248,249.3 L248,370.0 L242,370.0" fill="none" stroke="#444" stroke-width="1.6"/>
+<text x="258.0" y="307.6" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">Red cells ≈ 45 %</text>
+<text x="258.0" y="323.6" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#444">the haematocrit</text>
+<line x1="234" y1="246.3" x2="300" y2="246.3" stroke="#999" stroke-width="1"/>
+<text x="306.0" y="250.3" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#777" font-style="italic">white cells and platelets, &lt; 1 %</text>
+</svg>

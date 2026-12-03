@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 385" width="720" height="385">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker><marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b8648a"/></marker></defs>
+<rect width="720" height="385" fill="#fff"/>
+<text x="335.0" y="34.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">Total body water ≈ 60 % of body mass, about 42 l in a 70 kg adult</text>
+<rect x="40" y="90" width="393.3" height="210" fill="#f3d7e3" fill-opacity="0.6"/>
+<rect x="433.3" y="90" width="154.5" height="210" fill="#f2f2f2"/>
+<rect x="587.9" y="90" width="42.1" height="210" fill="#b8648a" fill-opacity="0.8"/>
+<rect x="40" y="90" width="590" height="210" fill="none" stroke="#444" stroke-width="2"/>
+<line x1="433.3" y1="90" x2="433.3" y2="300" stroke="#444" stroke-width="4"/>
+<line x1="587.9" y1="90" x2="587.9" y2="300" stroke="#444" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="236.7" y="168.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="15" fill="#444" font-weight="700">Inside the cells</text>
+<text x="236.7" y="188.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#444">≈ 28 l, two thirds</text>
+<text x="236.7" y="222.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#b8648a" font-weight="700">K⁺ high, Na⁺ low</text>
+<text x="510.6" y="168.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">Between</text>
+<text x="510.6" y="184.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">the cells</text>
+<text x="510.6" y="204.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">≈ 11 l</text>
+<text x="640.0" y="168.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#b8648a" font-weight="700">Plasma</text>
+<text x="640.0" y="186.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#444">≈ 3 l</text>
+<path d="M436.3,84 L436.3,78 L630.0,78 L630.0,84" fill="none" stroke="#444" stroke-width="1.6"/>
+<text x="531.7" y="70.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="600">outside the cells ≈ 14 l: Na⁺ high, K⁺ low</text>
+<text x="433.3" y="322.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="600">cell membrane</text>
+<text x="587.9" y="340.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="600">capillary wall</text>
+<line x1="587.9" y1="302" x2="587.9" y2="327" stroke="#999" stroke-width="1"/>
+<text x="40.0" y="370.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#777" font-style="italic">Water moves freely between the compartments, following the osmolality.</text>
+</svg>

@@ -21,13 +21,79 @@
     <!-- Heading -->
     <h1>Regulating heart rate and blood pressure</h1>
     <p>Part 5 · Heart, lungs and blood</p>
-    <!-- Outline -->
-    <ul class="aiheet">
-      <li>Autonomic control of the heart</li>
-      <li>Cardiac output, stroke volume and heart rate</li>
-      <li>Blood pressure responses to exercise</li>
-      <li>Baroreceptors and short-term regulation</li>
-    </ul>
+    <p>In the previous posts we followed the oxygen from the air into the lungs and saw how the blood carries it. The blood still has to be moved around the body, and the amount moved changes enormously between rest and hard exercise. The heart is actually two pumps side by side: the right side pumps the blood returning from the body through the lungs, and the left side pumps the oxygenated blood out to the body. In this post we go through how the nervous system controls the heart rate, what determines how much blood the heart pumps, how the blood pressure responds to exercise, and how it is kept stable from moment to moment.</p>
+
+    <h2>Autonomic control of the heart</h2>
+
+    <p>The heart beats on its own. A small group of pacemaker cells in the wall of the right atrium, the <strong>sinoatrial node</strong>, depolarises spontaneously and starts every heartbeat. We will look at how the electrical signal spreads through the heart in the next post, on the electrocardiogram. Without any nervous control, the sinoatrial node would fire about 100 times per minute, which is roughly the resting heart rate of a person with a transplanted heart, whose nerves have been cut. The fact that a normal resting heart rate is 60 to 70 beats per minute shows that at rest, the heart is constantly held back.</p>
+
+    <p>This control comes from the two branches of the <strong>autonomic nervous system</strong>. The parasympathetic branch reaches the heart through the vagus nerve, and its transmitter, acetylcholine, slows down the depolarisation of the pacemaker cells and thus the heart rate. Its effect is fast and can change from one beat to the next, which is the basis of the heart rate variability we will look at later in this part. The sympathetic branch releases noradrenaline from its nerve endings, helped by adrenaline from the adrenal glands. It increases the heart rate and also makes each contraction stronger.</p>
+
+    <p>When exercise starts, the heart rate rises within seconds, first mainly by withdrawing the parasympathetic brake, and at higher intensities increasingly through sympathetic activation. The signals come from the same sources as for breathing, which we met in the post on <a href="../lung-function-and-breathing/index.html">lung function</a>: central command from the motor areas of the brain and feedback from the working muscles. The maximal heart rate is mostly determined by age, roughly 220 minus age, though with an individual variation of about 10 beats per minute in either direction. It is not changed much by training. The resting heart rate, on the other hand, falls clearly with endurance training, often to 40 to 50 beats per minute in well-trained athletes, because the heart pumps more blood per beat and the parasympathetic tone is stronger.</p>
+
+    <h2>Cardiac output, stroke volume and heart rate</h2>
+
+    <p>The volume of blood pumped by the left ventricle per minute is the <strong>cardiac output</strong>. It is the product of the heart rate and the <strong>stroke volume</strong>, the volume pumped per beat:</p>
+
+    <p class="kaava-lohko"><math display="block"><mover><mi>Q</mi><mo>˙</mo></mover><mo>=</mo><mi>HR</mi><mo>·</mo><mi>SV</mi></math></p>
+
+    <p>At rest, about 70 beats per minute and 70 ml per beat give roughly 5 litres per minute, which means that the whole blood volume goes around the body once a minute. During maximal exercise, an untrained person can reach around 20 litres per minute, for example 195 beats per minute and 100 ml per beat. Elite endurance athletes can reach 35 to 40 litres per minute. Since their maximal heart rate is not higher, the difference comes almost entirely from the stroke volume, which can be 180 to 200 ml.</p>
+
+    <p>The stroke volume is the difference between the volume of the ventricle when it is full, at the end of filling, and the volume left after the contraction. It can therefore increase in two ways. More blood can return to the heart and fill it more, which stretches the muscle fibres and makes them contract more forcefully. This is the <strong>Frank–Starling mechanism</strong>, and it is the same length–tension relationship we met in the post on <a href="../how-muscle-length-and-speed-affect-force/index.html">muscle length and speed</a>, since the heart muscle at rest works below its optimal length. The other way is a stronger contraction driven by the sympathetic nerves, which empties the ventricle more completely. During exercise, the return of blood is helped by the muscle pump: the contracting muscles squeeze the veins, and valves in the veins make sure the blood moves towards the heart. In untrained people, the stroke volume increases up to about 40 to 50 percent of the maximal oxygen uptake and then levels off, and from there the cardiac output increases mainly through the heart rate. In trained endurance athletes it may keep increasing up to maximal exercise.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-1.svg" alt="Three stacked line charts of heart rate, stroke volume and cardiac output against exercise intensity.">
+      <figcaption>Heart rate, stroke volume and cardiac output from rest to maximal exercise in an untrained person, shown schematically. Heart rate rises roughly linearly with intensity, while stroke volume increases at first and then levels off at moderate intensity. Cardiac output, their product, increases about fourfold.</figcaption>
+    </figure>
+
+    <p>The cardiac output connects directly to the oxygen uptake through the <strong>Fick principle</strong>: the oxygen taken up by the body equals the blood flow multiplied by the oxygen extracted from each litre of it, the arteriovenous oxygen difference from the <a href="../how-blood-carries-oxygen/index.html">previous post</a>:</p>
+
+    <p class="kaava-lohko"><math display="block"><msub><mover><mi>V</mi><mo>˙</mo></mover><msub><mi mathvariant="normal">O</mi><mn>2</mn></msub></msub><mo>=</mo><mover><mi>Q</mi><mo>˙</mo></mover><mo>·</mo><mo stretchy="false">(</mo><msub><mi>C</mi><mi>a</mi></msub><mo>−</mo><msub><mi>C</mi><mi>v</mi></msub><mo stretchy="false">)</mo></math></p>
+
+    <p>For example, 20 litres per minute and an extraction of 150 ml per litre give 3 litres of oxygen per minute. This equation will be central in the last post of this part, on what limits the maximal oxygen uptake.</p>
+
+    <h2>Blood pressure responses to exercise</h2>
+
+    <p>Blood pressure is usually given as two numbers, for example 120/80 mmHg. The first is the <strong>systolic pressure</strong>, the peak pressure in the arteries when the heart contracts, and the second is the <strong>diastolic pressure</strong>, the lowest pressure between beats. The mean arterial pressure is determined by the cardiac output and the resistance of the blood vessels, much like voltage in Ohm's law:</p>
+
+    <p class="kaava-lohko"><math display="block"><mi>MAP</mi><mo>=</mo><mover><mi>Q</mi><mo>˙</mo></mover><mo>·</mo><mi>TPR</mi></math></p>
+
+    <p>where TPR is the total peripheral resistance, the combined resistance of all the blood vessels of the body.</p>
+
+    <p>In dynamic exercise like running or cycling, the cardiac output increases several-fold, but at the same time the resistance falls as the vessels in the working muscles dilate. The result is that the systolic pressure rises with intensity, typically to around 180 to 200 mmHg at maximal exercise, while the diastolic pressure stays about the same or even falls slightly. The mean pressure therefore increases only moderately. Strength training is different. During a heavy lift, the contracting muscles compress their own blood vessels, and holding the breath while straining increases the pressure in the chest. The blood pressure can momentarily rise very high, even above 300/200 mmHg in a heavy leg press. After exercise, the blood pressure often stays slightly below its resting level for several hours, and regular exercise lowers the resting blood pressure, especially in people with high blood pressure.</p>
+
+    <h2>Peripheral control of blood flow</h2>
+
+    <p>Blood flows from high to low pressure. The mean pressure is about 90 to 95 mmHg in the aorta and still nearly as high in the large arteries, but it falls steeply in the small arterioles, to around 30 to 35 mmHg at the start of the capillaries, and is close to zero by the time the blood returns to the right atrium. The flow through any part of the circulation depends on this pressure difference and the resistance of the vessels:</p>
+
+    <p class="kaava-lohko"><math display="block"><mover><mi>Q</mi><mo>˙</mo></mover><mo>=</mo><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>P</mi></mrow><mi>R</mi></mfrac></math></p>
+
+    <p>The resistance of a tube is inversely proportional to the fourth power of its radius, so halving the radius increases the resistance sixteenfold. This is why the <strong>arterioles</strong>, with their walls of smooth muscle, act as the taps of the circulation: by slightly constricting or dilating, they control both the blood pressure and how the flow is divided between the organs. The veins, on the other hand, have low pressure and thin, stretchy walls, and hold around two thirds of the blood volume. They act as a reservoir, and when they constrict, they push more blood towards the heart and help it fill.</p>
+
+    <p>The arterioles are controlled from two directions. Most of them receive a constant flow of signals from the sympathetic nerves, which keeps them partly constricted. Increasing this sympathetic tone constricts them further and reducing it lets them dilate, which is how the brain sets the total resistance and directs blood away from organs like the gut, the kidneys and inactive muscles. At the same time, every tissue adjusts its own blood flow through <strong>local control</strong>. In a working muscle, falling oxygen and rising carbon dioxide, hydrogen ions, potassium and adenosine dilate the arterioles. The increased flow also makes the inner lining of the vessels, the endothelium, release nitric oxide, which dilates the vessels further upstream. More capillaries open up too, which increases the area for exchange and shortens the distance the oxygen has to diffuse. Interestingly, in the working muscle these local signals largely override the sympathetic constriction. This means that the same sympathetic activation that constricts the vessels in inactive tissues has little effect where the blood is needed, a phenomenon known as functional sympatholysis.</p>
+
+    <p>Together, these mechanisms redistribute the blood during exercise. At rest, the muscles receive only about 15 to 20 percent of the cardiac output. During hard exercise, over 80 percent of a much larger cardiac output can go to the working muscles, while the flow to the gut and kidneys falls. In the heat, the skin also needs more blood to get rid of heat, which competes with the muscles. Together with the loss of plasma volume through sweating, this explains the <strong>cardiovascular drift</strong> in long exercise, where the heart rate slowly rises and the stroke volume falls even though the pace stays the same.</p>
+
+
+    <figure>
+      <img class="tekstikuva" src="fig-2.svg" alt="Two stacked bars comparing how the cardiac output is divided between organs at rest and during maximal exercise, with a table of the percentages.">
+      <figcaption>The distribution of the cardiac output at rest (5 l/min) and during maximal exercise (20 l/min), with the bars drawn to scale. During hard exercise, around 85 percent of the much larger cardiac output goes to the working muscles, while the flow to the gut, liver and kidneys falls. Approximate values.</figcaption>
+    </figure>
+
+    <h2>Baroreceptors and short-term regulation</h2>
+
+    <p>The blood pressure is monitored continuously by <strong>baroreceptors</strong>, stretch receptors in the walls of the carotid arteries in the neck and in the arch of the aorta. When the pressure rises, the vessel walls stretch more and the receptors fire faster. The signal goes to the cardiovascular centre in the brainstem, which responds by increasing the parasympathetic and reducing the sympathetic activity. The heart rate falls, the contractions weaken and the vessels dilate, and the pressure returns towards normal. When the pressure falls, the opposite happens. This baroreflex works from one heartbeat to the next and is a classic example of negative feedback.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-3.svg" alt="Loop diagram of the baroreflex: blood pressure, baroreceptors, cardiovascular centre, heart and vessels.">
+      <figcaption>The baroreflex. Baroreceptors in the carotid sinus and the aortic arch sense the stretch of the vessel walls and signal the cardiovascular centre in the brainstem. It adjusts the heart rate, the force of contraction and the diameter of the blood vessels through the parasympathetic and sympathetic nerves, which changes the cardiac output and the resistance and thus the blood pressure.</figcaption>
+    </figure>
+
+    <p>We can see the baroreflex at work every time we stand up. Around half a litre of blood moves down into the veins of the legs, the return to the heart drops and the pressure falls. Within seconds, the baroreflex raises the heart rate and constricts the vessels. If this response is too slow, we feel dizzy. The same can happen after hard exercise if we suddenly stop and stand still: the vessels in the legs are still dilated, the muscle pump stops helping the blood back to the heart, and the pressure can drop enough to cause fainting. This is one good reason to keep moving lightly for a few minutes after a hard effort.</p>
+
+    <p>During exercise, the baroreflex does not try to bring the pressure back to the resting level. Instead, it is reset to work around a higher pressure, partly by the same central command that drives the heart rate up. Over longer periods, from hours to days, the blood pressure is regulated mainly by the kidneys through the blood volume, as we saw in the post on <a href="../how-blood-carries-oxygen/index.html">how blood carries oxygen</a>.</p>
+
+    <p>Simply put, the heart rate is set by the balance between the parasympathetic brake and the sympathetic accelerator, and the cardiac output is the product of the heart rate and the stroke volume. During exercise, the cardiac output can increase four- to eightfold, and the arterioles direct it to the working muscles: the sympathetic nerves constrict the vessels elsewhere, while local signals open them up where the muscles are working. The systolic blood pressure rises with intensity, while the baroreflex keeps the pressure under control from beat to beat. In the next post we look at the electrical activity that drives every heartbeat, and how it is recorded with the electrocardiogram.</p>
   </div>
 
 </body>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker><marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b8648a"/></marker></defs>
+<rect width="720" height="400" fill="#fff"/>
+<path d="M340,10 L340,82 M380,10 L380,82" stroke="#444" stroke-width="2.4"/>
+<path d="M360,14 L360,60" fill="none" stroke="#444" stroke-width="2" marker-end="url(#ag)"/>
+<text x="392.0" y="32.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="600">Air: PO₂ ≈ 160 mmHg</text>
+<ellipse cx="360" cy="175" rx="175" ry="100" fill="#fafafa" stroke="#444" stroke-width="2.4"/>
+<rect x="341" y="70" width="38" height="16" fill="#fafafa"/>
+<text x="360.0" y="120.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">Alveolar air</text>
+<text x="360.0" y="140.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">PO₂ ≈ 100 mmHg</text>
+<text x="360.0" y="156.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">PCO₂ ≈ 40 mmHg</text>
+<rect x="40" y="282" width="640" height="46" rx="23" fill="#f3d7e3" fill-opacity="0.45" stroke="#b8648a" stroke-width="2"/>
+<ellipse cx="70" cy="305.0" rx="15" ry="9" fill="#9a9a9a"/>
+<ellipse cx="114" cy="305.0" rx="15" ry="9" fill="#a18d96"/>
+<ellipse cx="158" cy="305.0" rx="15" ry="9" fill="#a88193"/>
+<ellipse cx="202" cy="305.0" rx="15" ry="9" fill="#af748f"/>
+<ellipse cx="246" cy="305.0" rx="15" ry="9" fill="#b6688b"/>
+<ellipse cx="290" cy="305.0" rx="15" ry="9" fill="#b8648a"/>
+<ellipse cx="334" cy="305.0" rx="15" ry="9" fill="#b8648a"/>
+<ellipse cx="378" cy="305.0" rx="15" ry="9" fill="#b8648a"/>
+<ellipse cx="422" cy="305.0" rx="15" ry="9" fill="#b8648a"/>
+<ellipse cx="466" cy="305.0" rx="15" ry="9" fill="#b8648a"/>
+<ellipse cx="510" cy="305.0" rx="15" ry="9" fill="#b8648a"/>
+<ellipse cx="554" cy="305.0" rx="15" ry="9" fill="#b8648a"/>
+<ellipse cx="598" cy="305.0" rx="15" ry="9" fill="#b8648a"/>
+<ellipse cx="642" cy="305.0" rx="15" ry="9" fill="#b8648a"/>
+<path d="M50,270 L140,270" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#ag)"/>
+<text x="150.0" y="274.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="11" fill="#777" font-style="italic">blood flow</text>
+<path d="M300,215 L300,295.0" fill="none" stroke="#b8648a" stroke-width="3" marker-end="url(#aa)"/>
+<path d="M335,215 L335,295.0" fill="none" stroke="#b8648a" stroke-width="3" marker-end="url(#aa)"/>
+<text x="292.0" y="240.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="14" fill="#b8648a" font-weight="700">O₂</text>
+<path d="M390,293.0 L390,214" fill="none" stroke="#444" stroke-width="3" marker-end="url(#ag)"/>
+<path d="M425,293.0 L425,214" fill="none" stroke="#444" stroke-width="3" marker-end="url(#ag)"/>
+<text x="433.0" y="240.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">CO₂</text>
+<text x="520.0" y="268.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="11" fill="#777" font-style="italic">barrier &lt; 1 µm</text>
+<text x="40.0" y="352.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="700">From the body</text>
+<text x="40.0" y="368.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="11" fill="#444">PO₂ ≈ 40, PCO₂ ≈ 46</text>
+<text x="680.0" y="352.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="12" fill="#b8648a" font-weight="700">To the body</text>
+<text x="680.0" y="368.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="11" fill="#444">PO₂ ≈ 100, PCO₂ ≈ 40</text>
+<path d="M70,380 L260,380" stroke="#444" stroke-width="1.2" marker-end="url(#ag)"/>
+<text x="270.0" y="384.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="11" fill="#777" font-style="italic">equilibrium reached within about a third of the capillary at rest</text>
+</svg>

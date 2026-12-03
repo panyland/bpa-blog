@@ -103,16 +103,6 @@ PARTS = [
   "Elevated oxygen consumption after exercise"]),
 ]),
 ("Heart, lungs and blood", [
- ("How the electrocardiogram works", [
-  "The heart's electrical conduction system",
-  "Waves and intervals of the recording",
-  "Electrode placement and leads",
-  "Typical changes in athletes"]),
- ("Regulating heart rate and blood pressure", [
-  "Autonomic control of the heart",
-  "Cardiac output, stroke volume and heart rate",
-  "Blood pressure responses to exercise",
-  "Baroreceptors and short-term regulation"]),
  ("Lung function and breathing", [
   "Lung volumes and spirometry",
   "Ventilation at rest and during exercise",
@@ -123,6 +113,16 @@ PARTS = [
   "Haematocrit and plasma volume",
   "Electrolytes and fluid balance",
   "How training changes the blood"]),
+ ("Regulating heart rate and blood pressure", [
+  "Autonomic control of the heart",
+  "Cardiac output, stroke volume and heart rate",
+  "Blood pressure responses to exercise",
+  "Baroreceptors and short-term regulation"]),
+ ("How the electrocardiogram works", [
+  "The heart's electrical conduction system",
+  "Waves and intervals of the recording",
+  "Electrode placement and leads",
+  "Typical changes in athletes"]),
  ("Heart rate variability", [
   "What causes beat-to-beat variation",
   "Time- and frequency-domain measures",
