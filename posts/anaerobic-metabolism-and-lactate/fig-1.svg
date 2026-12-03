@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 395" width="760" height="395">
+<defs><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker><marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c08a45"/></marker></defs>
+<rect width="760" height="395" fill="#fff"/>
+<rect x="30" y="50" width="230" height="190" rx="18" fill="#fafafa" stroke="#444" stroke-width="2.2"/>
+<rect x="330" y="50" width="230" height="190" rx="18" fill="#fafafa" stroke="#444" stroke-width="2.2"/>
+<text x="145.0" y="38.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">Fast fibre</text>
+<text x="445.0" y="38.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">Slow fibre</text>
+<text x="60.0" y="86.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="600">Glycogen</text>
+<path d="M90,94 L90,128" fill="none" stroke="#444" stroke-width="2.6" marker-end="url(#ag)"/>
+<text x="98.0" y="116.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="11" fill="#777" font-style="italic">glycolysis (fast)</text>
+<text x="60.0" y="148.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="600">Pyruvate</text>
+<path d="M122,140 L186,114" fill="none" stroke="#444" stroke-width="1.2" marker-end="url(#ag)"/>
+<ellipse cx="214" cy="108" rx="24" ry="12" fill="#f1dcbc" stroke="#c08a45" stroke-width="1.6"/><path d="M198,108 q4.0,-7.2 8.0,0 t8.0,0 t8.0,0 t8.0,0" fill="none" stroke="#c08a45" stroke-width="1.1"/>
+<text x="214.0" y="136.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="10" fill="#777">few mitochondria</text>
+<path d="M90,156 L90,190" fill="none" stroke="#444" stroke-width="2.6" marker-end="url(#ag)"/>
+<text x="60.0" y="210.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#c08a45" font-weight="700">Lactate</text>
+<rect x="255" y="139" width="10" height="22" rx="3" fill="#c08a45"/>
+<rect x="325" y="139" width="10" height="22" rx="3" fill="#c08a45"/>
+<path d="M124,204 C200,206 240,152 324,150" fill="none" stroke="#c08a45" stroke-width="2.4" marker-end="url(#aa)"/>
+<text x="350.0" y="156.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#c08a45" font-weight="700">Lactate</text>
+<path d="M378,164 L378,186" fill="none" stroke="#444" stroke-width="2" marker-end="url(#ag)"/>
+<text x="350.0" y="206.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="600">Pyruvate</text>
+<path d="M418,202 L452,190" fill="none" stroke="#444" stroke-width="2" marker-end="url(#ag)"/>
+<ellipse cx="490" cy="180" rx="26" ry="13" fill="#f1dcbc" stroke="#c08a45" stroke-width="1.6"/><path d="M472,180 q4.5,-7.8 9.0,0 t9.0,0 t9.0,0 t9.0,0" fill="none" stroke="#c08a45" stroke-width="1.1"/>
+<ellipse cx="480" cy="110" rx="26" ry="13" fill="#f1dcbc" stroke="#c08a45" stroke-width="1.6"/><path d="M462,110 q4.5,-7.8 9.0,0 t9.0,0 t9.0,0 t9.0,0" fill="none" stroke="#c08a45" stroke-width="1.1"/>
+<ellipse cx="400" cy="92" rx="22" ry="11" fill="#f1dcbc" stroke="#c08a45" stroke-width="1.6"/><path d="M386,92 q3.5,-6.6 7.0,0 t7.0,0 t7.0,0 t7.0,0" fill="none" stroke="#c08a45" stroke-width="1.1"/>
+<text x="490.0" y="214.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11" fill="#444">oxidised: ATP,</text>
+<text x="490.0" y="228.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11" fill="#444">CO₂ and H₂O</text>
+<rect x="30" y="290" width="710" height="44" rx="22" fill="#f1dcbc" fill-opacity="0.45" stroke="#c08a45" stroke-width="1.6"/>
+<text x="50.0" y="317.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">Blood</text>
+<rect x="85" y="229" width="10" height="22" rx="3" fill="#c08a45"/>
+<path d="M90,226 L90,284" fill="none" stroke="#c08a45" stroke-width="2.4" marker-end="url(#aa)"/>
+<text x="98.0" y="268.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="11" fill="#c08a45" font-weight="600">lactate</text>
+<rect x="440" y="229" width="10" height="22" rx="3" fill="#c08a45"/>
+<path d="M445,288 L445,254" fill="none" stroke="#c08a45" stroke-width="2" marker-end="url(#aa)"/>
+<rect x="610" y="50" width="130" height="80" rx="14" fill="#fafafa" stroke="#444" stroke-width="2"/>
+<text x="675.0" y="80.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">Heart</text>
+<text x="675.0" y="99.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11" fill="#444">lactate</text>
+<text x="675.0" y="113.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11" fill="#444">oxidised as fuel</text>
+<rect x="610" y="160" width="130" height="80" rx="14" fill="#fafafa" stroke="#444" stroke-width="2"/>
+<text x="675.0" y="190.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">Liver</text>
+<text x="675.0" y="209.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11" fill="#444">lactate → glucose</text>
+<text x="675.0" y="223.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11" fill="#444">(Cori cycle)</text>
+<path d="M592,288 C592,200 592,110 604,92" fill="none" stroke="#c08a45" stroke-width="2" marker-end="url(#aa)"/>
+<path d="M640,288 L640,248" fill="none" stroke="#c08a45" stroke-width="2" marker-end="url(#aa)"/>
+<path d="M710,246 L710,284" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#ag)" stroke-dasharray="4 3"/>
+<text x="716.0" y="270.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="11" fill="#444">glucose</text>
+<rect x="43" y="359" width="10" height="22" rx="3" fill="#c08a45"/>
+<text x="62.0" y="375.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#444">monocarboxylate transporter</text>
+<ellipse cx="300" cy="370" rx="20" ry="10" fill="#f1dcbc" stroke="#c08a45" stroke-width="1.6"/><path d="M288,370 q3.0,-6.0 6.0,0 t6.0,0 t6.0,0 t6.0,0" fill="none" stroke="#c08a45" stroke-width="1.1"/>
+<text x="328.0" y="375.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#444">mitochondrion</text>
+</svg>

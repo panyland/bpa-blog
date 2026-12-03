@@ -21,13 +21,84 @@
     <!-- Heading -->
     <h1>Measuring fuel use from rest to exercise</h1>
     <p>Part 4 · Energy for movement</p>
-    <!-- Outline -->
-    <ul class="aiheet">
-      <li>Carbohydrate and fat as fuels</li>
-      <li>Indirect calorimetry: measuring oxygen and carbon dioxide</li>
-      <li>The respiratory exchange ratio</li>
-      <li>How fuel use shifts with intensity and duration</li>
-    </ul>
+    <p>In the <a href="../the-three-energy-systems/index.html">previous post</a> we saw that ATP is rebuilt by three energy systems, and that oxidative metabolism can burn both carbohydrate and fat. But how do we actually know how much of each fuel is being used, or how much energy came from the phosphocreatine system during a sprint? We cannot easily look inside the muscle while someone is running, but we can measure the gases they breathe in and out. In this post we go through how oxygen uptake and carbon dioxide output tell us the energy use and the fuel mix, how the mix changes with intensity and duration, and how the oxygen uptake after exercise can even be used to estimate the anaerobic energy.</p>
+
+    <h2>Carbohydrate and fat as fuels</h2>
+
+    <p>The two main fuels for oxidative metabolism are carbohydrate and fat. Carbohydrate is stored as <a href="../the-three-energy-systems/index.html">glycogen</a> in the muscles, roughly 400 to 500 grams, and in the liver, about 100 grams, while the blood holds only around 5 grams of glucose. Fat is stored mainly as triglycerides in adipose tissue, but also as small droplets inside the muscle fibres, the <strong>intramuscular triglycerides</strong>. The difference in the size of the stores is huge. Even a lean athlete with 10 kilograms of body fat stores over 350 MJ of energy as fat, enough for days of running, while the carbohydrate stores hold maybe 10 MJ, enough for around 90 minutes of hard exercise.</p>
+
+    <p>Fat is also the denser fuel: one gram yields about 37 kJ, compared to about 17 kJ for carbohydrate. So why do we rely on carbohydrate at all? The answer is the same as in the previous post: rate. Carbohydrate can be broken down much faster, it can also produce ATP through glycolysis without oxygen, and it yields more energy per litre of oxygen, about 21 kJ compared to about 19.6 kJ for fat. When oxygen delivery is the limiting factor, as it is in hard exercise, this difference of around 7 percent matters. Protein can also be oxidised, but in most situations it covers only a few percent of the energy use, so it is usually left out of the calculations.</p>
+
+    <h2>Indirect calorimetry: measuring oxygen and carbon dioxide</h2>
+
+    <p>Almost all the energy released in metabolism ends up as heat, so in principle energy use could be measured directly from the heat produced by the body. This <strong>direct calorimetry</strong> requires an insulated chamber, which is expensive and impractical for most exercise. Since practically all the ATP over longer periods comes from oxidative metabolism, it is much easier to measure the oxygen consumed. This is called <strong>indirect calorimetry</strong>.</p>
+
+    <p>In practice, the person wears a face mask connected to a gas analyser, which measures the volume of the exhaled air and its oxygen and carbon dioxide concentrations breath by breath. Since the composition of the inhaled air is known, the difference gives the oxygen uptake, V̇O<sub>2</sub>, and the carbon dioxide output, V̇CO<sub>2</sub>, usually in litres per minute.</p>
+
+    <p>Oxygen uptake can be converted into energy use by multiplying it by the energy released per litre of oxygen, about 20 kJ on a mixed diet. For example, a runner using 3 litres of oxygen per minute uses about 60 kJ per minute, or roughly 1 kW of metabolic power. To be more precise, we need to know which fuels are being burned, which brings us to carbon dioxide.</p>
+
+    <h2>The respiratory exchange ratio</h2>
+
+    <p>The key is that carbohydrate and fat need different amounts of oxygen for the carbon dioxide they produce. In the oxidation of glucose, which we saw in the previous post, six molecules of oxygen produce six molecules of carbon dioxide. Fat contains much less oxygen in its molecules, so more oxygen is needed from the air. For palmitate, a typical fatty acid:</p>
+
+    <p class="kaava-lohko"><math display="block"><msub><mi mathvariant="normal">C</mi><mn>16</mn></msub><msub><mi mathvariant="normal">H</mi><mn>32</mn></msub><msub><mi mathvariant="normal">O</mi><mn>2</mn></msub><mo>+</mo><mn>23</mn><mspace width="0.1em"/><msub><mi mathvariant="normal">O</mi><mn>2</mn></msub><mo>→</mo><mn>16</mn><mspace width="0.1em"/><mi mathvariant="normal">C</mi><msub><mi mathvariant="normal">O</mi><mn>2</mn></msub><mo>+</mo><mn>16</mn><mspace width="0.1em"/><msub><mi mathvariant="normal">H</mi><mn>2</mn></msub><mi mathvariant="normal">O</mi></math></p>
+
+    <p>The ratio of carbon dioxide produced to oxygen consumed is called the <strong>respiratory quotient</strong>. It is 6/6 = 1.0 for glucose and 16/23 ≈ 0.70 for palmitate. Measured at the mouth, the same ratio is called the <strong>respiratory exchange ratio</strong>, RER:</p>
+
+    <p class="kaava-lohko"><math display="block"><mi>RER</mi><mo>=</mo><mfrac><msub><mover><mi>V</mi><mo>˙</mo></mover><mrow><mi mathvariant="normal">C</mi><msub><mi mathvariant="normal">O</mi><mn>2</mn></msub></mrow></msub><msub><mover><mi>V</mi><mo>˙</mo></mover><mrow><msub><mi mathvariant="normal">O</mi><mn>2</mn></msub></mrow></msub></mfrac></math></p>
+
+    <p>An RER of 1.0 means that practically only carbohydrate is being oxidised, an RER of 0.70 only fat, and the values in between give the mix. The relationship is close to linear, so for example an RER of 0.85 means roughly half of the energy comes from carbohydrate and half from fat. At rest, after a normal mixed diet, the RER is typically around 0.8. More precise tables and equations exist for converting V̇O<sub>2</sub> and V̇CO<sub>2</sub> into grams of carbohydrate and fat oxidised per minute.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-1.svg" alt="Chart of the share of energy from carbohydrate and fat against the respiratory exchange ratio from 0.70 to 1.15.">
+      <figcaption>The share of energy from carbohydrate and fat at different values of the respiratory exchange ratio. An RER of 0.70 means only fat is being oxidised and 1.0 only carbohydrate, with an almost linear relationship in between. At rest the RER is typically around 0.8. Values above 1.0 do not reflect the fuel mix but extra carbon dioxide from bicarbonate buffering or hyperventilation.</figcaption>
+    </figure>
+
+    <p>Note that the RER only reflects what happens in the cells when the gas exchange at the lungs matches the metabolism. This requires a steady state, usually a few minutes at a constant intensity. If someone hyperventilates, extra carbon dioxide is blown off and the RER rises without any change in the fuel mix. The same happens in hard exercise, when the hydrogen ions from glycolysis are buffered by bicarbonate in the blood. The bicarbonate is converted into water and carbon dioxide, which is breathed out on top of the metabolic carbon dioxide, and the RER can rise well above 1.0. This is why an RER above about 1.1 is often used as one sign that a maximal exercise test was truly maximal, but it also means that the fuel mix cannot be read from the RER at high intensities.</p>
+
+    <h2>How fuel use shifts with intensity and duration</h2>
+
+    <p>At rest and during easy exercise, fat covers most of the energy use. As intensity increases, the share of carbohydrate rises, and above roughly 85 percent of the maximal oxygen uptake practically all of the energy comes from carbohydrate. This shift is known as the <strong>crossover concept</strong>, with the crossover point where carbohydrate becomes the main fuel. There are several reasons for it. At higher intensities, more fast motor units are recruited, and their fibres are suited for glycolysis rather than fat oxidation. Adrenaline speeds up the breakdown of glycogen, and the fast glycolysis produces so much acetyl-CoA that it restricts the entry of fatty acids into the mitochondria. And again, carbohydrate simply allows ATP to be produced faster.</p>
+
+    <p>Note that a falling share of fat does not mean that the amount of fat burned falls right away. Since the total energy use grows with intensity, the absolute rate of fat oxidation first increases, peaks at moderate intensity, typically somewhere around 45 to 65 percent of the maximal oxygen uptake, and then drops. The intensity of this peak is sometimes called <strong>Fatmax</strong>. In trained endurance athletes the peak is higher and occurs at a higher intensity, since endurance training increases the number of mitochondria and capillaries in the muscle and the ability to use fat.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-2.svg" alt="Two panels against exercise intensity: the share of carbohydrate and fat crossing, and the energy rate from each fuel with fat peaking at Fatmax.">
+      <figcaption>The crossover concept, shown schematically. Top: as exercise intensity increases, the share of energy from carbohydrate rises and the share from fat falls. Bottom: since the total energy use grows with intensity, the absolute rate of energy from fat first rises, peaks at moderate intensity (Fatmax) and then falls, while carbohydrate covers more and more of the total.</figcaption>
+    </figure>
+
+    <p>Duration matters too. During long exercise at a constant intensity, the RER slowly falls as the glycogen stores run down and more fatty acids are released into the blood from adipose tissue. A marathon runner who started at an RER of 0.95 may be closer to 0.85 by the end. Since fat cannot be oxidised fast enough to sustain the same pace, this is part of the reason for the sudden fatigue when glycogen runs out, known as hitting the wall. Diet also shifts the mix: a high carbohydrate diet raises the RER at the same intensity, and a low carbohydrate diet lowers it.</p>
+
+    <h2>Estimating anaerobic energy from oxygen uptake</h2>
+
+    <p>Indirect calorimetry assumes that all the ATP comes from oxidative metabolism. In short and hard efforts this is clearly not the case, but interestingly, oxygen uptake can still be used to estimate the anaerobic energy, if we look at what happens at the start and after exercise.</p>
+
+    <p>When exercise starts, oxygen uptake rises roughly exponentially and takes a minute or more to reach the level the work requires. As we saw in the previous post, the difference between the required and the actual oxygen uptake, the oxygen deficit, is covered by phosphocreatine and glycolysis. After exercise, the opposite happens. Oxygen uptake does not drop back to the resting level immediately, but stays elevated for a while. This is called the <strong>excess post-exercise oxygen consumption</strong>, or EPOC. Its decay can usually be described by two exponential components:</p>
+
+    <p class="kaava-lohko"><math display="block"><msub><mover><mi>V</mi><mo>˙</mo></mover><mrow><msub><mi mathvariant="normal">O</mi><mn>2</mn></msub></mrow></msub><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><msub><mover><mi>V</mi><mo>˙</mo></mover><mrow><msub><mi mathvariant="normal">O</mi><mn>2</mn></msub><mo>,</mo><mtext>rest</mtext></mrow></msub><mo>+</mo><msub><mi>A</mi><mn>1</mn></msub><msup><mi>e</mi><mrow><mo>−</mo><mi>t</mi><mo>/</mo><msub><mi>τ</mi><mn>1</mn></msub></mrow></msup><mo>+</mo><msub><mi>A</mi><mn>2</mn></msub><msup><mi>e</mi><mrow><mo>−</mo><mi>t</mi><mo>/</mo><msub><mi>τ</mi><mn>2</mn></msub></mrow></msup></math></p>
+
+    <p>The <strong>fast component</strong>, with a time constant τ<sub>1</sub> of around 30 to 60 seconds, mainly reflects the resynthesis of phosphocreatine, which as we saw is fuelled by oxidative metabolism and is largely complete within a few minutes. The amount of oxygen used by the fast component is the area under its curve:</p>
+
+    <p class="kaava-lohko"><math display="block"><msubsup><mo>∫</mo><mn>0</mn><mi>∞</mi></msubsup><msub><mi>A</mi><mn>1</mn></msub><msup><mi>e</mi><mrow><mo>−</mo><mi>t</mi><mo>/</mo><msub><mi>τ</mi><mn>1</mn></msub></mrow></msup><mspace width="0.25em"/><mi>d</mi><mi>t</mi><mo>=</mo><msub><mi>A</mi><mn>1</mn></msub><msub><mi>τ</mi><mn>1</mn></msub></math></p>
+
+    <p>For example, with an amplitude of 2 litres per minute and a time constant of 0.5 minutes, the fast component amounts to 1 litre of oxygen, which corresponds to about 20 kJ of energy that the phosphocreatine system provided during the exercise. Part of the fast component also goes to refilling the oxygen stores of myoglobin and the blood, so this estimate is slightly on the high side.</p>
+
+    <p>The energy from glycolysis can be estimated from the rise in blood lactate. A commonly used conversion is that a rise of 1 mmol/l corresponds to about 3 ml of oxygen per kilogram of body mass. We will come back to lactate in its own post. Adding these two to the oxygen uptake measured during the exercise gives an estimate of all three energy systems, which is how values like those in the figure of the <a href="../the-three-energy-systems/index.html">previous post</a> can be obtained.</p>
+
+    <p>The <strong>slow component</strong> of the EPOC can last from tens of minutes to hours after hard or long exercise. It was long thought to be the oxygen needed to remove lactate, and the whole EPOC was called the oxygen debt. This turned out to be mostly wrong. Most of the lactate is simply oxidised as fuel, and the slow component is due more to the raised body temperature, the elevated levels of hormones like adrenaline, and the extra work of the heart and breathing muscles during recovery. Note also that the slow component is small in energy terms, so it adds only modestly to the energy cost of a training session.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-3.svg" alt="Oxygen uptake over time with the oxygen deficit at the start of exercise and the fast and slow components of EPOC after it.">
+      <figcaption>Oxygen uptake before, during and after a few minutes of hard exercise, shown schematically. At the start, oxygen uptake lags behind the requirement (dashed line), and the oxygen deficit is covered by the anaerobic systems. After exercise, the excess post-exercise oxygen consumption decays in a fast component, which mainly reflects the resynthesis of phosphocreatine and whose area equals A₁τ₁, and a slow component that lasts much longer.</figcaption>
+    </figure>
+
+    <h2>Fuel use and fat loss</h2>
+
+    <p>Knowing which fuel is burned during exercise easily leads to a common misconception: that exercising at the intensity where fat oxidation is highest, the Fatmax, would also be the best way to lose body fat. It sounds logical, but the fuel used during a session tells little about what happens to the body fat over weeks and months. That is decided by the <strong>energy balance</strong>, the difference between the energy we take in and the energy we use over time.</p>
+
+    <p>The fuel used at any given moment depends on what we are doing: the intensity of the exercise, its duration and what we have eaten. Whatever the fuel, the activity costs energy, and that cost is what counts in the energy balance. Over days and weeks, the body keeps its carbohydrate stores within fairly narrow limits. If a hard interval session burns mostly carbohydrate, the glycogen used is refilled from the food eaten afterwards, and in the meantime the body relies more on fat. So in the long run, an energy deficit ends up being covered from the fat stores, whichever fuel was burned during the exercise itself. As a simple example, 30 minutes at Fatmax might use around 1000 kJ, about half of it from fat, while 30 minutes at a high intensity might use twice as much, almost all from carbohydrate. In terms of energy balance, the harder session creates the larger deficit. The same applies to the slow component of the EPOC discussed above: the so-called afterburn is real, but small compared to the energy used during the exercise itself. In practice, the best intensity for fat loss is the one that fits your goals and that you can keep doing consistently, together with a suitable energy intake. We will come back to energy needs in the part on nutrition.</p>
+
+    <p>Simply put, by measuring the oxygen we take up and the carbon dioxide we breathe out, we can estimate both how much energy the body uses and which fuels it burns. The respiratory exchange ratio tells us the mix of carbohydrate and fat, which shifts towards carbohydrate as intensity rises and back towards fat as exercise goes on and glycogen runs low. By looking at the oxygen uptake after exercise, together with blood lactate, we can even estimate the energy from the anaerobic systems. But the fuel burned during exercise does not decide how much body fat we lose; in the long run, that comes down to energy balance. In the next post we will look at how much of the energy we use actually ends up as useful work, in other words mechanical efficiency and movement economy.</p>
   </div>
 
 </body>
