@@ -1,26 +1,40 @@
 """Strip unfinished posts from the site before it is deployed (run by .github/workflows/static.yml).
 A post is live when its card in index.html has the class "julkaistu":  <div class="blogikirjoitus part-1 julkaistu">
-Every other card is removed from index.html and its posts/<slug>/ folder is deleted from the deployed copy.
-Locally nothing changes, so all upcoming posts stay visible when you open index.html.
+Every other card is replaced by a "coming soon" title in its part (<ul class="osa-tulossa">, no link),
+an empty card grid is dropped, and the post's posts/<slug>/ folder is deleted from the deployed copy.
+Locally nothing changes, so all upcoming posts stay visible as cards when you open index.html.
 Run from the repo root: python3 tools/publish_filter.py  (CI only: it edits files in place)."""
 import re, shutil
 
 CARD = re.compile(r'\n[ \t]*<div class="blogikirjoitus ([^"]*)">.*?</a>\s*</div>[ \t]*\n', re.S)
+SECTION = re.compile(r'(<section class="osa[^"]*" id="[^"]+">)(.*?)(\n[ \t]*</section>)', re.S)
 
 idx = open('index.html', encoding='utf-8').read()
 live, hidden = [], []
 
 
-def keep(m):
-    slug = re.search(r'href="posts/([^/]+)/', m.group(0)).group(1)
-    if 'julkaistu' in m.group(1).split():
-        live.append(slug)
-        return m.group(0)
-    hidden.append(slug)
-    return '\n'
+def filter_section(m):
+    upcoming = []
+
+    def keep(c):
+        slug = re.search(r'href="posts/([^/]+)/', c.group(0)).group(1)
+        if 'julkaistu' in c.group(1).split():
+            live.append(slug)
+            return c.group(0)
+        hidden.append(slug)
+        upcoming.append(re.search(r'<h3>(.*?)</h3>', c.group(0)).group(1))
+        return '\n'
+
+    body = CARD.sub(keep, m.group(2))
+    if 'class="blogikirjoitus ' not in body:
+        body = re.sub(r'\n[ \t]*<div class="blogikirjoitukset">\s*</div>', '', body)
+    if upcoming:
+        body += ('\n      <ul class="osa-tulossa">\n'
+                 + ''.join(f'        <li>{t}</li>\n' for t in upcoming) + '      </ul>')
+    return m.group(1) + body + m.group(3)
 
 
-idx = CARD.sub(keep, idx)
+idx = SECTION.sub(filter_section, idx)
 open('index.html', 'w', encoding='utf-8').write(idx)
 for slug in hidden:
     shutil.rmtree(f'posts/{slug}', ignore_errors=True)

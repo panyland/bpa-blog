@@ -162,36 +162,33 @@ PARTS = [
   "The supercompensation model",
   "Balancing load and recovery",
   "Individual differences in response"]),
- ("Acute responses to strength training", [
-  "Neural and metabolic responses during a session",
-  "Hormonal responses",
-  "Muscle damage and soreness",
-  "Recovery in the following days"]),
  ("Neural and muscular adaptations to strength training", [
   "Why strength increases before muscle grows",
-  "Evidence from electrical stimulation",
-  "Evidence from transcranial magnetic stimulation",
+  "How neural adaptations are measured",
+  "Cross-education and specificity of strength gains",
   "The long-term balance of neural and muscular gains"]),
  ("Muscle hypertrophy", [
   "Mechanisms of muscle growth",
   "Mechanical tension, metabolic stress and damage",
   "Training variables that drive growth",
   "Individual variation in response"]),
- ("Periodization and load monitoring", [
-  "Linear, block and undulating periodization",
-  "Internal and external training load",
-  "Monitoring tools and their limits",
-  "Avoiding overreaching and overtraining"]),
  ("Endurance training adaptations", [
   "Cardiovascular adaptations",
   "Muscle adaptations: mitochondria and capillaries",
   "Polarised, pyramidal and threshold training",
-  "What the evidence says about intensity distribution"]),
+  "Combining endurance and strength training"]),
  ("Fatigue: central and peripheral", [
   "Defining and measuring fatigue",
   "Peripheral fatigue inside the muscle",
   "Central fatigue in the nervous system",
-  "How the type of exercise shapes fatigue"]),
+  "How the type of exercise shapes fatigue",
+  "Recovery, muscle damage and soreness"]),
+ ("Managing training load", [
+  "Progression and fatigue management",
+  "Easy weeks, tapering and periodization",
+  "Internal and external training load",
+  "Monitoring tools and their limits",
+  "Avoiding overreaching and overtraining"]),
 ]),
 ("Nutrition and environment", [
  ("Energy and macronutrient needs of athletes", [
@@ -219,18 +216,13 @@ PARTS = [
  ("Video motion analysis", [
   "Two- and three-dimensional video analysis",
   "Marker-based and markerless motion capture",
-  "Sources of error and how to reduce them",
-  "Applications in sport and clinical settings"]),
+  "From markers to joint angles: segment models and inverse kinematics",
+  "Sources of error and how to reduce them"]),
  ("Force plates and inverse dynamics", [
   "How force plates work",
   "Ground reaction forces and centre of pressure",
   "Inverse dynamics: from forces to joint moments",
   "Practical examples from jumping and landing"]),
- ("Gait analysis", [
-  "Phases of the walking and running cycle",
-  "Spatial and temporal measures",
-  "Joint angles, moments and powers",
-  "Clinical and sports applications"]),
  ("Inertial sensors and wearables", [
   "Accelerometers, gyroscopes and magnetometers",
   "Estimating orientation and movement",

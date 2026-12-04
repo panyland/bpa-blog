@@ -218,13 +218,6 @@ def red_cell():
         out += f'<circle cx="{x-9}" cy="{y}" r="10" fill="ACC" stroke="ACC" stroke-width="2"/><circle cx="{x+9}" cy="{y}" r="10" fill="ACC" stroke="ACC" stroke-width="2"/>'
     return out
 
-def footprints():
-    out = ""
-    for x, y in [(70, 105), (210, 105), (350, 105), (140, 185), (280, 185)]:
-        out += f'<ellipse cx="{x}" cy="{y}" rx="26" ry="13"/><circle cx="{x+34}" cy="{y}" r="5"/>'
-    out += '<path d="M60 245 L220 245 M60 233 L60 257 M220 233 L220 257" stroke="ACC" stroke-width="4"/>'
-    return out
-
 THUMBS.update({
  # Part 2
  "the-action-potential": axes("", "t") +
@@ -305,11 +298,6 @@ THUMBS.update({
  "training-principles-and-supercompensation":
    '<line x1="35" y1="150" x2="365" y2="150" stroke-width="2" stroke-dasharray="4 8"/>'
    '<path d="M35 150 L90 150 C120 150 130 222 170 222 C220 222 230 92 280 96 C320 100 330 150 365 150" stroke="ACC"/>',
- "acute-responses-to-strength-training":
-   '<path d="M150 50 L150 185 L265 112" stroke-width="10"/>'
-   '<ellipse cx="172" cy="122" rx="18" ry="46" fill="ACC" stroke="ACC"/>'
-   '<path d="M248 86 L282 138" stroke-width="5"/>'
-   '<circle cx="245" cy="81" r="15" fill="#444"/><circle cx="285" cy="143" r="15" fill="#444"/>',
  "neural-and-muscular-adaptations-to-strength-training": axes("", "t") +
    '<path d="M55 245 C200 240 250 130 355 80"/>'
    '<path d="M55 240 C90 140 140 130 355 138" stroke="ACC"/>',
@@ -317,7 +305,7 @@ THUMBS.update({
    '<circle cx="100" cy="150" r="42"/>'
    '<path d="M160 150 L210 150" marker-end="url(#ag)"/>'
    '<circle cx="295" cy="150" r="75" fill="ACC" stroke="ACC"/><circle cx="295" cy="150" r="75"/>',
- "periodization-and-load-monitoring": periodization(),
+ "managing-training-load": periodization(),
  "endurance-training-adaptations":
    '<ellipse cx="200" cy="150" rx="140" ry="75"/><ellipse cx="200" cy="150" rx="122" ry="58" stroke-width="3"/>'
    '<path d="M95 150 L115 110 L135 190 L155 110 L175 190 L195 110 L215 190 L235 110 L255 190 L275 110 L295 190 L305 150" stroke="ACC"/>',
@@ -344,7 +332,6 @@ THUMBS.update({
    '<path d="M172 40 L176 168 Q158 186 160 208 L272 208 Q270 190 226 178 L212 40"/>'
    '<circle cx="194" cy="172" r="7" fill="#444"/>'
    '<path d="M218 208 L246 75" stroke="ACC" stroke-width="5" marker-end="url(#aa)"/>',
- "gait-analysis": footprints(),
  "inertial-sensors-and-wearables":
    '<path d="M140 120 L250 120 L250 200 L140 200 Z M140 120 L170 95 L280 95 L250 120 M280 95 L280 175 L250 200"/>'
    '<path d="M195 160 L345 160 M195 160 L195 30 M195 160 L105 250" stroke="ACC" marker-end="url(#aa)"/>'

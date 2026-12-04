@@ -94,17 +94,6 @@ body {
   }
 }
 
-@keyframes slide-in {
-  0% {
-    transform: translateX(50%);
-    opacity: 0;
-  }
-  100% {
-    transform: translateX(0);
-    opacity: 1;
-  }
-}
-
 
 /* Blog listing */
 .cursive {
@@ -116,7 +105,7 @@ body {
   align-items: center;
   justify-content: center;
   margin-top: 32px;
-  animation: slide-in ease-in-out 1s forwards;
+  animation: fade-in ease-in-out 1s forwards;
 }
 
 .search-input {
@@ -138,8 +127,236 @@ body {
 }
 
 
-.bloginsisalto {
+/* Series map: the nine parts at a glance */
+html {
+  scroll-behavior: smooth;
+}
+
+.sarjakartta {
+  max-width: 1260px;
+  margin: 40px auto 0;
+  padding: 0 20px;
+  animation: fade-in ease-in-out 1s forwards;
+}
+
+/* Introduction banner above the series map: plain white, lifted with a slightly deeper shadow */
+.aloitus {
+  position: relative;
+  display: grid;
+  grid-template-columns: 84px 1fr auto;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 36px;
+  padding: 12px 24px 10px 14px;
+  background: white;
+  border: 1px solid #dededa;
+  border-left: 5px solid #555;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06), 0 10px 28px rgba(0, 0, 0, 0.08);
+  color: inherit;
+  text-decoration: none;
+  overflow: hidden;
+  transition: transform 0.3s ease-out;
+  will-change: transform;
+}
+
+
+.aloitus:hover {
+  transform: scale(1.02);
+}
+
+.aloitus-kuva {
+  width: 84px;
+  height: 54px;
+  object-fit: contain;
+}
+
+.aloitus-otsikko {
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.aloitus-nuoli {
+  font-size: 22px;
+  font-weight: 600;
+  white-space: nowrap;
+  color: #555;
+}
+
+.osat {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.osa-tile {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  column-gap: 12px;
+  align-items: center;
+  padding: 16px 18px;
+  background: white;
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--part-color);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.3s ease-out;
+  will-change: transform;
+}
+
+.osa-tile:hover {
+  transform: scale(1.05);
+}
+
+.osa-num {
+  grid-row: 1 / 3;
+  font-family: var(--serif);
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1;
+  text-align: center;
+  color: color-mix(in srgb, var(--part-color) 60%, #333);
+}
+
+.osa-name {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.osa-meta {
   display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 20px;
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.dots {
+  display: flex;
+  gap: 4px;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1.5px solid var(--part-color);
+}
+
+.dot.on {
+  background: var(--part-color);
+}
+
+.osa-tile.tulossa {
+  background: #fbfbfa;
+}
+
+.osa-tile.tulossa .osa-name {
+  color: #777;
+}
+
+/* Posts grouped by part */
+.osa {
+  max-width: 1260px;
+  margin: 50px auto 0;
+  scroll-margin-top: 20px;
+}
+
+.osa h2 {
+  margin: 0 20px;
+  padding-bottom: 8px;
+  border-bottom: 3px solid var(--part-color);
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 28px;
+}
+
+.osa-h-num {
+  margin-right: 6px;
+  color: color-mix(in srgb, var(--part-color) 60%, #333);
+}
+
+.osa .blogikirjoitukset {
+  margin: 24px auto 0;
+}
+
+.bloginsisalto {
+  padding-bottom: 40px;
+}
+
+/* Scroll reveal: part headings, cards and coming-soon titles rise and fade in as they come into view.
+   The class is added by the script in index.html, so without JavaScript everything is simply visible.
+   Uses the separate translate property so the cards' scale hover (transform, 0.3 s) is not affected.
+   .blogikirjoitus.nousee is needed because the card rule further down sets its own transition. */
+.nousee,
+.blogikirjoitus.nousee {
+  opacity: 0;
+  translate: 0 40px;
+  transition: transform 0.3s ease-out, opacity 0.9s ease-out, translate 0.9s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.nousee.nakyvissa {
+  opacity: 1;
+  translate: 0 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nousee,
+  .blogikirjoitus.nousee {
+    opacity: 1;
+    translate: none;
+    transition: transform 0.3s ease-out;
+  }
+}
+
+/* Posts not published yet (added on deploy by tools/publish_filter.py) */
+.osa-tulossa {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 18px 20px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.osa-tulossa li {
+  padding: 12px 16px;
+  border: 1.5px dashed #d6d6d2;
+  border-radius: 10px;
+  font-size: 15px;
+  color: #888;
+}
+
+.osa-tulossa li::before {
+  content: "Coming soon · ";
+  font-size: 12px;
+  font-weight: 600;
+  color: #aaa;
+}
+
+@media (max-width: 1000px) {
+  .osat, .osa-tulossa {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .osat, .osa-tulossa {
+    grid-template-columns: 1fr;
+  }
+  .aloitus {
+    grid-template-columns: 1fr auto;
+  }
+  .aloitus-kuva {
+    display: none;
+  }
 }
 
 .blogikirjoitukset {
@@ -148,7 +365,6 @@ body {
   grid-auto-rows: minmax(200px, auto);
   grid-gap: 30px;
   margin: 40px auto;
-  animation: fade-in ease-in-out 1s forwards;
 }
 
 .blogikirjoitus {
@@ -268,7 +484,8 @@ body {
   margin-bottom: 8px;
 }
 
-.blogiteksti h1 + p {
+/* The "Part N · ..." label under a post title (the introduction has no label: h1.ei-osaa) */
+.blogiteksti h1:not(.ei-osaa) + p {
   margin-top: 0;
   text-align: center;
   font-size: 14px;
