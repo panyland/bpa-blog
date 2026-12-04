@@ -1,4 +1,4 @@
-"""Figures for 'Motor units and how force is graded'.
+"""Figures for 'Motor units and force development'.
 Run from the repo root: python3 tools/fig_mu.py
   -> posts/motor-units-and-how-force-is-graded/fig-1.svg  (two motor units, scattered fibres)
   -> posts/motor-units-and-how-force-is-graded/fig-2.svg  (recruitment and rate coding during a force ramp)

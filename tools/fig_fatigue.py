@@ -1,4 +1,4 @@
-"""Figures for 'Fatigue: central and peripheral'.
+"""Figures for 'Central and peripheral fatigue'.
 Run from the repo root: python3 tools/fig_fatigue.py
   -> fig-1.svg  Simplified path from the brain to the muscle with numbered sites of fatigue (schematic)
   -> fig-2.svg  Interpolated twitch before and after fatiguing exercise (schematic):

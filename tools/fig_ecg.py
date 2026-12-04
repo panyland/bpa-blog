@@ -1,4 +1,4 @@
-"""Figures for 'How the electrocardiogram works'.
+"""Figures for 'Electrocardiogram explained'.
 Run from the repo root: python3 tools/fig_ecg.py
   -> posts/how-the-electrocardiogram-works/fig-1.svg  (conduction system of the heart, schematic frontal section)
   -> posts/how-the-electrocardiogram-works/fig-2.svg  (one ECG cycle, lead II, synthetic: sum of Gaussians,

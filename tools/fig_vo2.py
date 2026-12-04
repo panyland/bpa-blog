@@ -1,4 +1,4 @@
-"""Figures for 'Maximal oxygen uptake: what limits it?'.
+"""Figures for 'What limits maximal oxygen uptake'.
 Run from the repo root: python3 tools/fig_vo2.py
   -> posts/maximal-oxygen-uptake-what-limits-it/fig-1.svg  (Fick principle at max: untrained 195 x 105 ml = 20.5 l/min,
      x 160 ml/l = 3.3 l/min; elite 190 x 190 ml = 36 l/min, x 175 ml/l = 6.3 l/min; values from the text)

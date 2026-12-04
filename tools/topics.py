@@ -31,7 +31,7 @@ PARTS = [
   "Methods for identifying fibre types",
   "Fibre type distribution in different athletes"]),
 ]),
-("How muscle makes force", [
+("How muscles generate force", [
  ("The action potential", [
   "Resting membrane potential and ion gradients",
   "Depolarisation, repolarisation and the refractory period",
@@ -59,7 +59,7 @@ PARTS = [
   "How architecture changes with training"]),
 ]),
 ("Neural control of movement", [
- ("Motor units and how force is graded", [
+ ("Motor units and force development", [
   "What a motor unit is",
   "Recruitment order and the size principle",
   "Rate coding: increasing firing frequency",
@@ -118,7 +118,7 @@ PARTS = [
   "Cardiac output, stroke volume and heart rate",
   "Blood pressure responses to exercise",
   "Baroreceptors and short-term regulation"]),
- ("How the electrocardiogram works", [
+ ("Electrocardiogram explained", [
   "The heart's electrical conduction system",
   "Waves and intervals of the recording",
   "Electrode placement and leads",
@@ -128,7 +128,7 @@ PARTS = [
   "Time- and frequency-domain measures",
   "Recording methods and their accuracy",
   "Using it to monitor recovery and training"]),
- ("Maximal oxygen uptake: what limits it?", [
+ ("What limits maximal oxygen uptake", [
   "What maximal oxygen uptake represents",
   "Central limits: heart and oxygen delivery",
   "Peripheral limits: muscle oxygen extraction",
@@ -177,7 +177,7 @@ PARTS = [
   "Muscle adaptations: mitochondria and capillaries",
   "Polarised, pyramidal and threshold training",
   "Combining endurance and strength training"]),
- ("Fatigue: central and peripheral", [
+ ("Central and peripheral fatigue", [
   "Defining and measuring fatigue",
   "Peripheral fatigue inside the muscle",
   "Central fatigue in the nervous system",
