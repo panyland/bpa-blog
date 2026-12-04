@@ -21,13 +21,42 @@
     <!-- Heading -->
     <h1>Estimating aerobic fitness outside the laboratory</h1>
     <p>Part 6 · Testing performance</p>
-    <!-- Outline -->
-    <ul class="aiheet">
-      <li>Submaximal tests and their assumptions</li>
-      <li>Estimates based on heart rate and its variability</li>
-      <li>How accurate are wearable estimates?</li>
-      <li>When an estimate is good enough</li>
-    </ul>
+    <p>In the previous post, we went through the incremental laboratory test, where the oxygen uptake and the blood lactate are measured directly. It is accurate, but it needs expensive equipment, trained staff and time, so most people never do one. Luckily, aerobic fitness can also be estimated in many simpler ways, from a run on a track to the data a sports watch collects during normal training. In this post we briefly go through the most common ones and look at what each assumes, what it does well and where it goes wrong.</p>
+
+    <h2>Maximal field tests</h2>
+
+    <p>The simplest way to estimate the maximal oxygen uptake is to measure how far or how fast a person can run with a maximal effort. In the <strong>Cooper test</strong>, the distance run in 12 minutes is put into an equation that gives the maximal oxygen uptake. In the <strong>shuttle run test</strong>, often called the beep test, the athletes run back and forth between lines 20 metres apart at a speed that increases every minute, and the level reached at exhaustion gives the estimate. A time trial, for example over 3000 metres, works in the same way.</p>
+
+    <p>These tests are cheap, a whole team can be tested at once, and they are close to the real sport, especially for runners and team sport athletes. Their weakness is that they depend on much more than the maximal oxygen uptake. The effort must really be maximal, pacing matters a lot in the Cooper test, and the turns of the shuttle run favour agile players. The running economy also affects the result: two athletes with the same maximal oxygen uptake can run quite different distances. Simply put, these tests measure endurance performance well, and the maximal oxygen uptake only indirectly.</p>
+
+    <h2>Submaximal tests and their assumptions</h2>
+
+    <p>A <strong>submaximal test</strong> avoids the maximal effort altogether. The person walks, steps or cycles at one or a few submaximal intensities, and the heart rate is measured. Well-known examples are the Åstrand cycle ergometer test and the UKK walking test, where two kilometres are walked as fast as possible. The idea is that the heart rate rises in a straight line with the oxygen uptake. If we know the oxygen uptake at a few intensities, either measured or calculated from the speed or power, the line can be extended up to the maximal heart rate, and the oxygen uptake there is the estimate of the maximum.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-1.svg" alt="Oxygen uptake against heart rate in a submaximal test. Three measured stages lie on a straight line that is extended to a predicted maximal heart rate of 175 bpm, giving an estimate of 42 ml/kg/min. If the true maximal heart rate is 165 or 185 bpm, the estimate would be 38 or 45 ml/kg/min.">
+      <figcaption>The principle of a submaximal test. The line through the measured stages is extended to the maximal heart rate predicted from age. If the true maximal heart rate of this 45-year-old is 10 beats lower or higher than predicted, the true maximal oxygen uptake is about 38 or 45 ml/kg/min instead of the estimated 42. Schematic.</figcaption>
+    </figure>
+
+    <p>The test rests on a few assumptions, and each of them adds error. The relationship between heart rate and oxygen uptake is close to linear, but not perfectly, and the heart rate at a given intensity also depends on things like heat, fatigue, caffeine and nervousness. The economy of walking or cycling is assumed to be the same for everyone. The biggest source of error, however, is usually the <strong>maximal heart rate</strong>, which is predicted from age, for example as 220 minus age. People of the same age differ by around ±10 beats per minute from this prediction, and as the figure shows, that alone changes the estimate by about 8 percent. Altogether, the estimate of a single person can easily be off by 10 to 15 percent. On the other hand, the tests are safe, quick and suitable for untrained people, older adults and patients, for whom a maximal test would not be reasonable.</p>
+
+    <h2>Heart rate and wearable estimates</h2>
+
+    <p>There are also estimates that need no exercise test at all. The ratio of the maximal and resting heart rates gives a rough estimate, and questionnaires based on age, body composition and physical activity do surprisingly well at the population level. For an individual, however, they are little more than an educated guess.</p>
+
+    <p>Most people today meet fitness estimates through <strong>wearables</strong>. A sports watch applies the same principle as the submaximal test, but continuously: it combines the heart rate with the speed from GPS, or with the power on a bike, during normal training, and follows how much speed the person gets for a given heart rate. A fitter person runs faster at the same heart rate. The estimates are reasonably good at the group level, but an individual can be off by several ml/kg/min. They work best when the watch knows the real maximal heart rate, the heart rate is measured with a chest strap and the runs are steady and on flat ground. Hills, trails, intervals, heat and the less reliable optical wrist heart rate all make the estimate worse, since the speed no longer reflects the actual effort.</p>
+
+    <h2>Thresholds outside the laboratory</h2>
+
+    <p>For training, the thresholds and zones are often more useful than the maximal oxygen uptake, and they can also be estimated without blood samples or gas analysis. A common method for runners is a 30-minute time trial run as fast as possible at an even pace, where the average heart rate over the last 20 minutes is close to the heart rate at the second threshold. Cyclists use the <strong>functional threshold power</strong>, often estimated as 95 percent of the average power in a 20-minute all-out effort. A third option is DFA α1, which we covered in the post on <a href="../heart-rate-variability/index.html">heart rate variability</a> and which gives estimates of both thresholds from an incremental test with only a chest strap. These methods are practical and specific to the sport, but like the field tests, they depend on pacing and motivation and are less exact than a laboratory test.</p>
+
+    <h2>When an estimate is good enough</h2>
+
+    <p>Whether an estimate is good enough depends on what it is used for. For a single absolute number, such as comparing one's maximal oxygen uptake to an athlete's, the error of most estimates is large. For following one's own fitness over time, the situation is much better, as long as the same method is used in the same conditions. Many of the errors, such as a wrongly predicted maximal heart rate or a poor economy, stay the same from test to test, so the trend is more reliable than the number itself. Note, however, that a wearable may change its algorithm with a software update, which can shift the estimate without any change in fitness.</p>
+
+    <p>A laboratory test is worth it when precise zones or small changes really matter, such as for well-trained athletes, or when a field estimate gives clearly unexpected results. For most recreational exercisers, a simple field test or a watch estimate followed over time is quite enough.</p>
+
+    <p>To sum up, aerobic fitness can be estimated with maximal field tests, submaximal tests, heart rate based methods and wearables, and the thresholds with time trials or DFA α1. All of them rely on assumptions, most often on a predicted maximal heart rate or on a fixed economy, and they are therefore less accurate than the laboratory test, but far easier to do. They work best for following one's own trend with the same method. So far in this part we have looked at aerobic fitness. In the next post, we turn to <a href="../testing-anaerobic-performance/index.html">testing anaerobic performance</a>.</p>
   </div>
 
 </body>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 402" width="700" height="402">
+<rect width="700" height="402" fill="#fff"/>
+<rect x="461.8" y="30" width="101.8" height="320" fill="#d2ebe5" opacity="0.7"/>
+<rect x="80" y="70.0" width="381.8" height="53.3" fill="#d2ebe5" opacity="0.7"/>
+<line x1="80.0" y1="123.3" x2="461.8" y2="123.3" stroke="#9bbfb6" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="80.0" y1="70.0" x2="563.6" y2="70.0" stroke="#9bbfb6" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="512.7" y1="30.0" x2="512.7" y2="350.0" stroke="#3f8f7d" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="80.0" y1="96.7" x2="512.7" y2="96.7" stroke="#3f8f7d" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="130.9" y1="296.7" x2="334.5" y2="190.0" stroke="#444" stroke-width="2.4"/>
+<line x1="334.5" y1="190.0" x2="584.0" y2="59.3" stroke="#444" stroke-width="2.2" stroke-dasharray="7 5"/>
+<circle cx="181.8" cy="270.0" r="6" fill="#3f8f7d"/>
+<circle cx="258.2" cy="230.0" r="6" fill="#3f8f7d"/>
+<circle cx="334.5" cy="190.0" r="6" fill="#3f8f7d"/>
+<text x="266.2" y="254.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#3f8f7d" font-weight="700">measured stages</text>
+<text x="385.5" y="149.3" text-anchor="end" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="700">extrapolated</text>
+<text x="512.7" y="20.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#3f8f7d" font-weight="700">predicted max HR 175 (220 − age)</text>
+<text x="457.8" y="340.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="11" fill="#6f9c92" font-weight="700">165</text>
+<text x="567.6" y="340.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="11" fill="#6f9c92" font-weight="700">185</text>
+<text x="88.0" y="64.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="11" fill="#6f9c92" font-weight="700">45</text>
+<text x="88.0" y="90.7" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#3f8f7d" font-weight="700">estimate 42 ml/kg/min</text>
+<text x="88.0" y="139.3" text-anchor="start" font-family="Open Sans, sans-serif" font-size="11" fill="#6f9c92" font-weight="700">38</text>
+<rect x="80" y="30" width="560" height="320" fill="none" stroke="#444" stroke-width="1.6"/>
+<line x1="75.0" y1="350.0" x2="80.0" y2="350.0" stroke="#444" stroke-width="1.5"/>
+<text x="71.0" y="354.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="12" fill="#444">10</text>
+<line x1="75.0" y1="270.0" x2="80.0" y2="270.0" stroke="#444" stroke-width="1.5"/>
+<text x="71.0" y="274.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="12" fill="#444">20</text>
+<line x1="75.0" y1="190.0" x2="80.0" y2="190.0" stroke="#444" stroke-width="1.5"/>
+<text x="71.0" y="194.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="12" fill="#444">30</text>
+<line x1="75.0" y1="110.0" x2="80.0" y2="110.0" stroke="#444" stroke-width="1.5"/>
+<text x="71.0" y="114.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="12" fill="#444">40</text>
+<line x1="75.0" y1="30.0" x2="80.0" y2="30.0" stroke="#444" stroke-width="1.5"/>
+<text x="71.0" y="34.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="12" fill="#444">50</text>
+<text x="38.0" y="190.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="700" transform="rotate(-90 38.0 190.0)">oxygen uptake (ml/kg/min)</text>
+<line x1="130.9" y1="350.0" x2="130.9" y2="355.0" stroke="#444" stroke-width="1.5"/>
+<text x="130.9" y="370.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">100</text>
+<line x1="232.7" y1="350.0" x2="232.7" y2="355.0" stroke="#444" stroke-width="1.5"/>
+<text x="232.7" y="370.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">120</text>
+<line x1="334.5" y1="350.0" x2="334.5" y2="355.0" stroke="#444" stroke-width="1.5"/>
+<text x="334.5" y="370.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">140</text>
+<line x1="436.4" y1="350.0" x2="436.4" y2="355.0" stroke="#444" stroke-width="1.5"/>
+<text x="436.4" y="370.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">160</text>
+<line x1="538.2" y1="350.0" x2="538.2" y2="355.0" stroke="#444" stroke-width="1.5"/>
+<text x="538.2" y="370.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">180</text>
+<line x1="640.0" y1="350.0" x2="640.0" y2="355.0" stroke="#444" stroke-width="1.5"/>
+<text x="640.0" y="370.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">200</text>
+<text x="360.0" y="390.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="700">heart rate (bpm)</text>
+</svg>

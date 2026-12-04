@@ -135,11 +135,6 @@ PARTS = [
   "How it responds to training"]),
 ]),
 ("Testing performance", [
- ("What makes a good test?", [
-  "Validity and reliability",
-  "Sensitivity to meaningful change",
-  "Standardising test conditions",
-  "Choosing the right test for the question"]),
  ("Measuring maximal oxygen uptake and training zones", [
   "Laboratory test protocols",
   "Aerobic and anaerobic thresholds",

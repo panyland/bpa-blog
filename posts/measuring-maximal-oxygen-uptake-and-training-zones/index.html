@@ -21,13 +21,79 @@
     <!-- Heading -->
     <h1>Measuring maximal oxygen uptake and training zones</h1>
     <p>Part 6 · Testing performance</p>
-    <!-- Outline -->
-    <ul class="aiheet">
-      <li>Laboratory test protocols</li>
-      <li>Aerobic and anaerobic thresholds</li>
-      <li>Defining intensity zones from test results</li>
-      <li>Interpreting and using the results</li>
-    </ul>
+    <p>In the last post of the previous part, we looked at what limits the maximal oxygen uptake. This part is about testing performance, and we start with the test that is probably the most classic one in exercise physiology: the incremental exercise test in the laboratory, where the athlete runs or cycles with a mask on until exhaustion while the breathing gases and the blood lactate are measured. The maximal oxygen uptake is the headline number of the test, but for training, the thresholds found on the way there are often even more useful. They show at which intensities the body changes how it produces energy, and they can be turned into training zones that are individual to the athlete.</p>
+
+    <p>Note that there are many ways to get at these numbers. The maximal oxygen uptake can be measured directly with gas analysis, as here, or estimated indirectly from a submaximal test, a running test on a track or the heart rate data of a sports watch. The thresholds can likewise be estimated from the heart rate variability, as we saw in the post on <a href="../heart-rate-variability/index.html">heart rate variability</a>. These methods are covered in the following posts. Here we concentrate on the laboratory test and go through it step by step, from preparing the athlete to the final training zones.</p>
+
+    <h2>Running the test</h2>
+
+    <p>The oxygen uptake is measured with the same indirect calorimetry we went through in the post on <a href="../measuring-fuel-use-from-rest-to-exercise/index.html">measuring fuel use</a>: the athlete breathes through a mask connected to a flow sensor and to analysers that measure the oxygen and carbon dioxide content of the exhaled air. The test is done on an ergometer that resembles the sport, so runners are tested on a treadmill and cyclists on a cycle ergometer. This matters more than one might think: a runner usually reaches a clearly lower maximal oxygen uptake on a bike, because less muscle mass is working and the thigh muscles fatigue before the heart and lungs reach their limit.</p>
+
+    <p>The most common protocol for measuring both the maximal oxygen uptake and the thresholds is a <strong>step test</strong>, where the intensity is increased in stages of usually three minutes. In the example of this post, a trained runner starts at 8 km/h on a treadmill with a 1 percent incline, and the speed is increased by 1 km/h every three minutes. The incline is there to compensate for the missing air resistance of running outdoors. The stages need to be this long because the oxygen uptake, the heart rate and especially the blood lactate take time to settle after each increase. Shorter stages would give lactate values that lag behind the actual intensity.</p>
+
+    <p>During the test, the gas analyser records the oxygen uptake, the carbon dioxide output and the ventilation for every breath, and the heart rate is recorded continuously. At the end of each stage, a small blood sample is taken from the fingertip for lactate, either while the athlete keeps running or during a short pause of 15 to 30 seconds. At the same time, the athlete points at a scale for the <strong>rating of perceived exertion</strong>, which will later help to connect the measured zones with how the effort feels.</p>
+
+    <p>The stages continue until the athlete can no longer keep up with the treadmill. For a valid maximal oxygen uptake, the effort really must be maximal, so verbal encouragement is used towards the end, and the athlete wears a safety harness so that they can run all the way to exhaustion without the risk of falling. In our example, the runner gives up 1.5 minutes into the 17 km/h stage, after about 28 minutes of running. A final lactate sample is taken right after the end, since the lactate keeps rising for a minute or two after exhaustion.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-1.svg" alt="Treadmill speed rising in three-minute steps from 8 to 17 km/h with a lactate sample at the end of each stage, and the oxygen uptake below it: single breaths as scattered dots and the 30-second average rising step by step until it levels off at 57 ml/kg/min.">
+      <figcaption>An incremental treadmill test. The speed is increased by 1 km/h every three minutes, and a blood lactate sample is taken at the end of each stage. The oxygen uptake rises with each step until it levels off at the end of the test, at 57 ml/kg/min in this runner. Single breaths are noisy, so the results are calculated from 30-second averages. Synthetic data.</figcaption>
+    </figure>
+
+    <p>Some laboratories use a different protocol. In a <strong>ramp test</strong>, the intensity rises continuously, for example by 20 to 30 watts per minute on a bike, so that the test ends in about 8 to 12 minutes. A short ramp is good for reaching the maximal oxygen uptake, but since the body lags behind the rising intensity, the thresholds appear at a higher power than the athlete could actually sustain. A common solution is to combine the two: a few submaximal steps with lactate samples, followed by a ramp to exhaustion.</p>
+
+    <h2>Determining the maximal oxygen uptake</h2>
+
+    <p>After the test, the data are analysed. Breath-by-breath data are noisy, since every breath is a little different, so the values are first averaged, usually over 30 seconds. The maximal oxygen uptake is the highest 30-second average of the test. The averaging may sound like a detail, but a shorter window gives a slightly higher value, so the same averaging should be used every time.</p>
+
+    <p>How do we know that this was really the maximum? The classic sign is the <strong>plateau</strong>, where the oxygen uptake stops rising even though the speed still increases, as at the end of the test in the figure above. Not everyone shows a clear plateau, however, so other criteria are used alongside it: a respiratory exchange ratio clearly above 1.1, a heart rate close to the athlete's known maximum, a blood lactate above about 8 mmol/l and a perceived exertion near the top of the scale. If the criteria are not met, the highest value is called the <strong>peak oxygen uptake</strong> instead. If in doubt, a short verification bout can be run after some minutes of rest, at a speed slightly above the final stage. If the oxygen uptake does not rise above the earlier value, it was indeed the maximum.</p>
+
+    <p>Our runner reaches 57 ml/kg/min, with a maximal heart rate of 190 beats per minute and a peak lactate of 9.3 mmol/l, so the criteria are met. With a body mass of 70 kg, the absolute value is 4.0 litres per minute. Another useful result is the speed at which the maximal oxygen uptake was first reached, here 16 km/h. This <strong>maximal aerobic speed</strong> combines the size of the engine with the economy of running, and it predicts endurance performance better than the maximal oxygen uptake alone.</p>
+
+    <h2>Finding the lactate thresholds</h2>
+
+    <p>We went through the physiology of the thresholds in the post on <a href="../anaerobic-metabolism-and-lactate/index.html">anaerobic metabolism and lactate</a>. At the first threshold, the blood lactate starts to rise above the resting level, and at the second threshold, it no longer stays stable over time but keeps accumulating. In the test, the lactate values of the stages are plotted against the speed, and a smooth curve is fitted through them.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-2.svg" alt="Blood lactate and heart rate against treadmill speed. Lactate stays near 1 mmol/l up to about 11 km/h and then rises ever more steeply. The first lactate threshold is at 11.5 km/h and the second at 14.8 km/h.">
+      <figcaption>Blood lactate and heart rate at the end of each stage. The first lactate threshold is where the lactate rises 0.5 mmol/l above its lowest value. The second is found with the modified Dmax method, as the point of the curve furthest from the straight line between the first threshold and the last point. Synthetic data.</figcaption>
+    </figure>
+
+    <p>The first threshold is usually placed where the lactate rises clearly above its lowest level. A common criterion is an increase of 0.5 mmol/l, which our runner reaches at 11.5 km/h. For the second threshold, there are many methods. The oldest is a fixed value of 4 mmol/l, but since the lactate curves of individuals differ a lot, a fixed value can be far from the true threshold of a given athlete. A well-trained endurance athlete may reach the maximal lactate steady state at 2.5 mmol/l, while another athlete may still be in a steady state at 5. Methods that look at the shape of the individual curve are therefore usually preferred. One of them, the <strong>modified Dmax</strong> method, draws a straight line from the first threshold to the last point of the curve and places the second threshold where the curve is furthest from this line, simply put, where the curve bends most sharply upwards. For our runner, this gives 14.8 km/h, at a lactate of 4.1 mmol/l. Different methods give somewhat different results, so the important thing is to use the same one from test to test.</p>
+
+    <p>Once the thresholds are known as speeds, the heart rate at each one is read from the heart rate curve. For our runner, the first threshold is at 154 and the second at 176 beats per minute. These are the numbers that the athlete will mostly use in training.</p>
+
+    <h2>Finding the ventilatory thresholds</h2>
+
+    <p>The same thresholds can be found from the breathing gases, without blood samples. The <strong>ventilatory thresholds</strong> are based on how the breathing responds to the lactate. When lactate is produced, the hydrogen ions released with it are buffered by bicarbonate in the blood, and this produces extra carbon dioxide:</p>
+
+    <p class="kaava-lohko"><math display="block"><msup><mi mathvariant="normal">H</mi><mo>+</mo></msup><mo>+</mo><msubsup><mi>HCO</mi><mn>3</mn><mo>−</mo></msubsup><mo>→</mo><msub><mi mathvariant="normal">H</mi><mn>2</mn></msub><mi mathvariant="normal">O</mi><mo>+</mo><msub><mi>CO</mi><mn>2</mn></msub></math></p>
+
+    <p>The body breathes out this extra carbon dioxide, so at the first threshold the ventilation starts to rise faster than the oxygen uptake. The easiest way to see this is to follow the <strong>ventilatory equivalents</strong>, the ventilation divided by the oxygen uptake (VE/VO<sub>2</sub>) and by the carbon dioxide output (VE/VCO<sub>2</sub>). They describe how many litres of air are breathed for each litre of oxygen taken up or carbon dioxide removed. At the first ventilatory threshold, VE/VO<sub>2</sub> starts to rise, while VE/VCO<sub>2</sub> stays flat, since the ventilation still matches the carbon dioxide output. At the second threshold, also called the respiratory compensation point, the buffering can no longer keep up, the blood starts to become more acidic, and the ventilation increases even faster than the carbon dioxide output. Now VE/VCO<sub>2</sub> starts to rise as well.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-3.svg" alt="The ventilatory equivalents for oxygen and carbon dioxide during the test. VE/VO2 starts to rise at the first ventilatory threshold in the 12 km/h stage while VE/VCO2 stays flat; at the second threshold in the 14 km/h stage, both rise.">
+      <figcaption>The ventilatory equivalents during the test, as 30-second averages. The first ventilatory threshold is where VE/VO<sub>2</sub> starts to rise while VE/VCO<sub>2</sub> stays flat, and the second is where VE/VCO<sub>2</sub> starts to rise too. Synthetic data.</figcaption>
+    </figure>
+
+    <p>In our runner, the first ventilatory threshold appears in the 12 km/h stage and the second in the 14 km/h stage. The thresholds are usually determined by eye by one or two experienced testers, often with the help of other curves, such as the carbon dioxide output plotted against the oxygen uptake. The lactate and ventilatory thresholds are based on related but not identical processes, so they agree reasonably well but not perfectly, here within about half a km/h to one km/h. In practice, the two are looked at together, and if they disagree clearly, the tester has to judge which one is more trustworthy. This is one of the strengths of measuring both in the same test.</p>
+
+    <h2>From thresholds to training zones</h2>
+
+    <p>The two thresholds divide the intensities naturally into three zones. In the first zone, below the first threshold, the energy comes almost entirely from aerobic metabolism, the lactate stays at the resting level and the exercise can be sustained for hours. In the second zone, between the thresholds, the lactate is elevated but stable, the breathing is clearly heavier and the exercise can be sustained for roughly one to a few hours depending on the training status. In the third zone, above the second threshold, the lactate keeps rising and exhaustion comes within minutes to tens of minutes. Many coaches use five zones instead of three, by splitting these further, but the thresholds are still the anchor points.</p>
+
+    <figure>
+      <img class="tekstikuva" src="fig-4.svg" alt="A bar divided into three training zones by the first and second lactate thresholds, at 11.5 km/h and 154 bpm and at 14.8 km/h and 176 bpm, with the maximal aerobic speed at 16 km/h and 185 bpm.">
+      <figcaption>Training zones of the example runner. Zone 1 is below the first threshold, zone 2 between the thresholds and zone 3 above the second threshold. The speed and heart rate at each threshold come from the test.</figcaption>
+    </figure>
+
+    <p>The benefit of zones based on a test is that they are individual. A common alternative is to use fixed percentages of the maximal heart rate, but the thresholds of different people fall at different percentages. In our runner, the first threshold is at 81 percent of the maximal heart rate, while in an untrained person it can be closer to 70 percent. With fixed percentages, the same zone can mean easy training for one and hard training for another.</p>
+
+    <p>The zones are given in the measures that the athlete can follow in training, usually heart rate and speed or power. <strong>Heart rate</strong> reflects the load on the body, but it responds slowly to changes in intensity, and in long sessions it slowly rises at the same speed, a phenomenon called cardiovascular drift. Speed and power respond immediately, but the same speed loads the body very differently uphill, in a headwind or on a hot day. In practice, the two are best used together, along with the perceived exertion recorded during the test. Note also that the zones are specific to the ergometer: the heart rates at the thresholds are often several beats lower on a bike than when running, so a triathlete benefits from being tested in both.</p>
+
+    <p>The test is usually repeated every few months to follow the effects of training and to update the zones. In well-trained athletes, the maximal oxygen uptake changes only a little from season to season, and the improvement shows mostly as a higher speed at the thresholds. When comparing tests, keep in mind that the results contain some noise: the maximal oxygen uptake of the same person typically varies by a few percent from one test to the next, and the thresholds slightly more. Doing the test in the same way each time keeps this noise as small as possible.</p>
+
+    <p>To sum up, the incremental laboratory test follows a clear workflow: three-minute stages with continuous gas analysis and a lactate sample at the end of each stage, and a maximal effort to exhaustion. From the data, the maximal oxygen uptake is found as the highest 30-second average, the lactate thresholds from the lactate curve and the ventilatory thresholds from the ventilatory equivalents. The thresholds then give individual training zones in heart rate and speed. A laboratory test is, however, not always available. In the next post, we look at <a href="../estimating-aerobic-fitness-outside-the-laboratory/index.html">estimating aerobic fitness outside the laboratory</a>, with simpler tests, heart rate and wearable devices.</p>
   </div>
 
 </body>

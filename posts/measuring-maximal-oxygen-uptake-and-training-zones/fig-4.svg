@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 188" width="720" height="188">
+<defs><marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3f8f7d"/></marker></defs>
+<rect width="720" height="188" fill="#fff"/>
+<rect x="60.0" y="70" width="242.5" height="56" fill="#e9f5f2"/>
+<text x="181.2" y="95.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">Zone 1</text>
+<text x="181.2" y="113.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">easy</text>
+<rect x="302.5" y="70" width="224.6" height="56" fill="#d2ebe5"/>
+<text x="414.8" y="95.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">Zone 2</text>
+<text x="414.8" y="113.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">moderate</text>
+<rect x="527.1" y="70" width="152.9" height="56" fill="#9fd0c4"/>
+<text x="603.5" y="95.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">Zone 3</text>
+<text x="603.5" y="113.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">hard</text>
+<rect x="60" y="70" width="620" height="56" fill="none" stroke="#444" stroke-width="1.6"/>
+<line x1="302.5" y1="48.0" x2="302.5" y2="136.0" stroke="#3f8f7d" stroke-width="1.8"/>
+<text x="302.5" y="42.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#3f8f7d" font-weight="700">LT1</text>
+<text x="302.5" y="154.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="600">11.5 km/h</text>
+<text x="302.5" y="172.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#888" font-weight="600">154 bpm</text>
+<line x1="527.1" y1="48.0" x2="527.1" y2="136.0" stroke="#3f8f7d" stroke-width="1.8"/>
+<text x="527.1" y="42.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#3f8f7d" font-weight="700">LT2</text>
+<text x="527.1" y="154.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="600">14.8 km/h</text>
+<text x="527.1" y="172.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#888" font-weight="600">176 bpm</text>
+<line x1="611.1" y1="48.0" x2="611.1" y2="70.0" stroke="#3f8f7d" stroke-width="1.8"/>
+<line x1="611.1" y1="126.0" x2="611.1" y2="136.0" stroke="#3f8f7d" stroke-width="1.8"/>
+<text x="611.1" y="42.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#3f8f7d" font-weight="700">VO₂max</text>
+<text x="611.1" y="154.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="600">16.0 km/h</text>
+<text x="611.1" y="172.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#888" font-weight="600">185 bpm</text>
+<text x="52.0" y="154.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="700">speed</text>
+<text x="52.0" y="172.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="12" fill="#888" font-weight="700">HR</text>
+</svg>
