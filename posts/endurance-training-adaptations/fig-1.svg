@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 353" width="700" height="353">
+<rect width="700" height="353" fill="#fff"/>
+<text x="126.0" y="101.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">polarised</text>
+<rect x="140.0" y="70" width="424.0" height="52" fill="#e1eed6" stroke="#fff" stroke-width="1.5"/>
+<text x="352.0" y="101.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">80 %</text>
+<rect x="564.0" y="70" width="26.5" height="52" fill="#a9c98f" stroke="#fff" stroke-width="1.5"/>
+<rect x="590.5" y="70" width="79.5" height="52" fill="#6e9a4f" stroke="#fff" stroke-width="1.5"/>
+<text x="630.2" y="101.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#fff" font-weight="700">15 %</text>
+<rect x="140" y="70" width="530" height="52" fill="none" stroke="#444" stroke-width="1.4"/>
+<text x="126.0" y="183.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">pyramidal</text>
+<rect x="140.0" y="152" width="413.4" height="52" fill="#e1eed6" stroke="#fff" stroke-width="1.5"/>
+<text x="346.7" y="183.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">78 %</text>
+<rect x="553.4" y="152" width="90.1" height="52" fill="#a9c98f" stroke="#fff" stroke-width="1.5"/>
+<text x="598.5" y="183.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">17 %</text>
+<rect x="643.5" y="152" width="26.5" height="52" fill="#6e9a4f" stroke="#fff" stroke-width="1.5"/>
+<rect x="140" y="152" width="530" height="52" fill="none" stroke="#444" stroke-width="1.4"/>
+<text x="126.0" y="265.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">threshold</text>
+<rect x="140.0" y="234" width="265.0" height="52" fill="#e1eed6" stroke="#fff" stroke-width="1.5"/>
+<text x="272.5" y="265.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">50 %</text>
+<rect x="405.0" y="234" width="212.0" height="52" fill="#a9c98f" stroke="#fff" stroke-width="1.5"/>
+<text x="511.0" y="265.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">40 %</text>
+<rect x="617.0" y="234" width="53.0" height="52" fill="#6e9a4f" stroke="#fff" stroke-width="1.5"/>
+<text x="643.5" y="265.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="13" fill="#fff" font-weight="700">10 %</text>
+<rect x="140" y="234" width="530" height="52" fill="none" stroke="#444" stroke-width="1.4"/>
+<rect x="140" y="24" width="18" height="18" fill="#e1eed6" stroke="#444" stroke-width="1"/>
+<text x="166.0" y="38.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">zone 1</text>
+<rect x="270" y="24" width="18" height="18" fill="#a9c98f" stroke="#444" stroke-width="1"/>
+<text x="296.0" y="38.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">zone 2</text>
+<rect x="400" y="24" width="18" height="18" fill="#6e9a4f" stroke="#444" stroke-width="1"/>
+<text x="426.0" y="38.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">zone 3</text>
+<line x1="140.0" y1="298.0" x2="670.0" y2="298.0" stroke="#444" stroke-width="1.4"/>
+<line x1="140.0" y1="298.0" x2="140.0" y2="303.0" stroke="#444" stroke-width="1.4"/>
+<text x="140.0" y="319.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">0</text>
+<line x1="246.0" y1="298.0" x2="246.0" y2="303.0" stroke="#444" stroke-width="1.4"/>
+<text x="246.0" y="319.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">20</text>
+<line x1="352.0" y1="298.0" x2="352.0" y2="303.0" stroke="#444" stroke-width="1.4"/>
+<text x="352.0" y="319.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">40</text>
+<line x1="458.0" y1="298.0" x2="458.0" y2="303.0" stroke="#444" stroke-width="1.4"/>
+<text x="458.0" y="319.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">60</text>
+<line x1="564.0" y1="298.0" x2="564.0" y2="303.0" stroke="#444" stroke-width="1.4"/>
+<text x="564.0" y="319.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">80</text>
+<line x1="670.0" y1="298.0" x2="670.0" y2="303.0" stroke="#444" stroke-width="1.4"/>
+<text x="670.0" y="319.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444">100</text>
+<text x="405.0" y="340.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-weight="700">share of training time (%)</text>
+</svg>
