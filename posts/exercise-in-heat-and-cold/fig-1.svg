@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350" width="700" height="350">
+<rect width="700" height="350" fill="#fff"/>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a8923c"/></marker>
+</defs>
+<g fill="none" stroke="#444" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="318" cy="100" r="15" fill="#fff"/>
+<path d="M312,118 L298,190"/>
+<path d="M310,128 L332,152 L350,138"/>
+<path d="M310,128 L290,152 L274,144"/>
+<path d="M298,190 L330,222 L322,266"/>
+<path d="M298,190 L278,228 L248,244"/>
+</g>
+<line x1="150.0" y1="270.0" x2="470.0" y2="270.0" stroke="#444" stroke-width="1.6"/>
+<circle cx="304" cy="160" r="30" fill="#f1ead0" fill-opacity="0.75" stroke="none"/>
+<text x="232.0" y="196.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">heat from the</text>
+<text x="232.0" y="212.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">muscles (M − W)</text>
+<line x1="236.0" y1="198.0" x2="280.0" y2="176.0" stroke="#444" stroke-width="1.3"/>
+<circle cx="88" cy="62" r="20" fill="none" stroke="#444" stroke-width="3"/>
+<line x1="115.0" y1="62.0" x2="125.0" y2="62.0" stroke="#444" stroke-width="3"/>
+<line x1="107.1" y1="81.1" x2="114.2" y2="88.2" stroke="#444" stroke-width="3"/>
+<line x1="88.0" y1="89.0" x2="88.0" y2="99.0" stroke="#444" stroke-width="3"/>
+<line x1="68.9" y1="81.1" x2="61.8" y2="88.2" stroke="#444" stroke-width="3"/>
+<line x1="61.0" y1="62.0" x2="51.0" y2="62.0" stroke="#444" stroke-width="3"/>
+<line x1="68.9" y1="42.9" x2="61.8" y2="35.8" stroke="#444" stroke-width="3"/>
+<line x1="88.0" y1="35.0" x2="88.0" y2="25.0" stroke="#444" stroke-width="3"/>
+<line x1="107.1" y1="42.9" x2="114.2" y2="35.8" stroke="#444" stroke-width="3"/>
+<path d="M126.0,70.0 L127.1,71.8 L128.3,73.5 L129.5,74.9 L130.7,76.1 L132.0,77.0 L133.3,77.4 L134.8,77.5 L136.3,77.1 L137.9,76.4 L139.5,75.5 L141.1,74.3 L142.8,73.0 L144.5,71.7 L146.1,70.5 L147.7,69.6 L149.3,68.9 L150.8,68.5 L152.3,68.6 L153.6,69.0 L154.9,69.9 L156.1,71.1 L157.3,72.5 L158.5,74.2 L159.6,76.0 L160.7,77.8 L161.9,79.5 L163.1,80.9 L164.3,82.1 L165.6,83.0 L166.9,83.4 L168.4,83.5 L169.9,83.1 L171.5,82.4 L173.1,81.5 L174.7,80.3 L176.4,79.0 L178.1,77.7 L179.7,76.5 L181.3,75.6 L182.9,74.9 L184.4,74.5 L185.9,74.6 L187.2,75.0 L188.5,75.9 L189.7,77.1 L190.9,78.5 L192.1,80.2 L193.2,82.0 L194.3,83.8 L195.5,85.5 L196.7,86.9 L197.9,88.1 L199.2,89.0 L200.5,89.4 L202.0,89.5 L203.5,89.1 L205.1,88.4 L206.7,87.5 L208.3,86.3 L210.0,85.0 L211.7,83.7 L213.3,82.5 L214.9,81.6 L216.5,80.9 L218.0,80.5 L219.5,80.6 L220.8,81.0 L222.1,81.9 L223.3,83.1 L224.5,84.5 L225.7,86.2 L226.8,88.0 L227.9,89.8 L229.1,91.5 L230.3,92.9 L231.5,94.1 L232.8,95.0 L234.1,95.4 L235.6,95.5 L237.1,95.1 L238.7,94.4 L240.3,93.5 L241.9,92.3 L243.6,91.0 L245.3,89.7 L246.9,88.5 L248.5,87.6 L250.1,86.9 L251.6,86.5 L253.1,86.6 L254.4,87.0 L255.7,87.9 L256.9,89.1 L258.1,90.5 L259.3,92.2 L260.4,94.0 L261.5,95.8 L262.7,97.5 L263.9,98.9 L265.1,100.1 L266.4,101.0 L267.7,101.4 L269.2,101.1 L270.8,100.5 L272.4,99.7 L274.0,98.8 L275.6,97.9 L277.2,97.0 L278.8,96.3 L280.3,95.9 L281.8,95.7 L283.2,95.7 L284.6,96.0 L286.0,96.5 L287.3,97.2 L288.6,97.9 L289.9,98.6 L291.3,99.2 L292.6,99.7 L294.0,100.0" fill="none" stroke="#444" stroke-width="3" stroke-linecap="round" marker-end="url(#ag)"/>
+<text x="150.0" y="50.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#444"><tspan font-weight="700">radiation</tspan> from the sun</text>
+<line x1="334.0" y1="84.0" x2="380.0" y2="36.0" stroke="#a8923c" stroke-width="4" stroke-linecap="round" marker-end="url(#aa)"/>
+<line x1="344.0" y1="112.0" x2="390.0" y2="64.0" stroke="#a8923c" stroke-width="4" stroke-linecap="round" marker-end="url(#aa)"/>
+<path d="M330,126 q4,6 0,9 q-4,-3 0,-9 z" fill="#a8923c"/>
+<path d="M322,140 q4,6 0,9 q-4,-3 0,-9 z" fill="#a8923c"/>
+<path d="M340,114 q4,6 0,9 q-4,-3 0,-9 z" fill="#a8923c"/>
+<text x="392.0" y="38.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#86742c" font-weight="700">evaporation</text>
+<text x="392.0" y="54.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#86742c">of sweat</text>
+<line x1="520.0" y1="150.0" x2="380.0" y2="150.0" stroke="#999" stroke-width="2" stroke-linecap="round" marker-end="url(#ag)" stroke-dasharray="7 6"/>
+<line x1="520.0" y1="175.0" x2="380.0" y2="175.0" stroke="#999" stroke-width="2" stroke-linecap="round" marker-end="url(#ag)" stroke-dasharray="7 6"/>
+<line x1="520.0" y1="200.0" x2="380.0" y2="200.0" stroke="#999" stroke-width="2" stroke-linecap="round" marker-end="url(#ag)" stroke-dasharray="7 6"/>
+<text x="528.0" y="172.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">air flow</text>
+<text x="528.0" y="188.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#444">(running speed</text>
+<text x="528.0" y="204.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#444">+ wind)</text>
+<line x1="284.0" y1="146.0" x2="214.0" y2="126.0" stroke="#a8923c" stroke-width="4" stroke-linecap="round" marker-end="url(#aa)"/>
+<line x1="282.0" y1="172.0" x2="210.0" y2="162.0" stroke="#a8923c" stroke-width="4" stroke-linecap="round" marker-end="url(#aa)"/>
+<text x="200.0" y="150.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="13" fill="#86742c" font-weight="700">convection</text>
+<line x1="330.0" y1="268.0" x2="344.0" y2="296.0" stroke="#a8923c" stroke-width="3" stroke-linecap="round" marker-end="url(#aa)"/>
+<text x="352.0" y="300.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#86742c" font-weight="700">conduction (small)</text>
+<line x1="80.0" y1="330.0" x2="110.0" y2="330.0" stroke="#444" stroke-width="4"/>
+<text x="118.0" y="335.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#444">heat gain</text>
+<line x1="220.0" y1="330.0" x2="250.0" y2="330.0" stroke="#a8923c" stroke-width="4"/>
+<text x="258.0" y="335.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="13" fill="#86742c">heat loss</text>
+</svg>
