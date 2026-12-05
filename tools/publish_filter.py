@@ -38,5 +38,15 @@ idx = SECTION.sub(filter_section, idx)
 open('index.html', 'w', encoding='utf-8').write(idx)
 for slug in hidden:
     shutil.rmtree(f'posts/{slug}', ignore_errors=True)
+
+# Previous / next links (tools/prevnext.py) that point to a hidden post become an unlinked "Coming soon" box
+NAVLINK = re.compile(r'<a class="sarjanav-linkki ([^"]*)" href="\.\./([^/]+)/index.html">(.*?)</a>', re.S)
+for slug in live + [re.search(r'<a class="aloitus" href="posts/([^/]+)/', idx).group(1)]:
+    path = f'posts/{slug}/index.html'
+    html = open(path, encoding='utf-8').read()
+    html = NAVLINK.sub(lambda m: m.group(0) if m.group(2) not in hidden else
+                       f'<div class="sarjanav-linkki {m.group(1)} tulossa">'
+                       + re.sub(r'\s*<img [^>]*>', '', m.group(3)) + '</div>', html)  # its thumbnail is deleted too
+    open(path, 'w', encoding='utf-8').write(html)
 print(f'live ({len(live)}): {", ".join(live)}')
 print(f'hidden: {len(hidden)} posts')
