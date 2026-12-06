@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" width="700" height="380">
+<rect width="700" height="380" fill="#fff"/>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker><marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5d7189"/></marker></defs>
+<rect x="18.0" y="26" width="142" height="128" rx="8" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<g transform="translate(97.0 60.0) rotate(0.0) scale(0.9)"><rect x="-34" y="-11" width="24" height="22" rx="3" fill="#fff" stroke="#444" stroke-width="1.6"/><path d="M-10 -6 L0 -9 L0 9 L-10 6 Z" fill="#fff" stroke="#444" stroke-width="1.6" stroke-linejoin="round"/></g>
+<line x1="99.0" y1="60.0" x2="117.0" y2="50.0" stroke="#bbb" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="99.0" y1="60.0" x2="117.0" y2="70.0" stroke="#bbb" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="89.0" y="104.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">Cameras</text>
+<text x="89.0" y="123.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">calibrated, around</text>
+<text x="89.0" y="138.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">the capture volume</text>
+<rect x="190.0" y="26" width="142" height="128" rx="8" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<rect x="237.0" y="44" width="48" height="32" rx="2" fill="#333" stroke="#444"/>
+<circle cx="249.0" cy="52.0" r="2.4" fill="#fff" stroke="none" stroke-width="1.5"/>
+<circle cx="265.0" cy="56.0" r="2.4" fill="#fff" stroke="none" stroke-width="1.5"/>
+<circle cx="257.0" cy="66.0" r="2.4" fill="#fff" stroke="none" stroke-width="1.5"/>
+<circle cx="273.0" cy="68.0" r="2.4" fill="#fff" stroke="none" stroke-width="1.5"/>
+<circle cx="275.0" cy="50.0" r="2.4" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="261.0" y="104.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">2D points</text>
+<text x="261.0" y="123.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">markers or keypoints</text>
+<text x="261.0" y="138.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">found in each image</text>
+<rect x="362.0" y="26" width="142" height="128" rx="8" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<path d="M419.0 53.0 L440.0 53.0 L440.0 74.0 L419.0 74.0 Z" fill="none" stroke="#444" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M419.0 53.0 L426.0 46.0 L447.0 46.0 L447.0 67.0 L440.0 74.0" fill="none" stroke="#444" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="440.0" y1="53.0" x2="447.0" y2="46.0" stroke="#444" stroke-width="1.3"/>
+<circle cx="434.0" cy="63.0" r="3.4" fill="#5d7189" stroke="none" stroke-width="1.5"/>
+<text x="433.0" y="104.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">3D points</text>
+<text x="433.0" y="123.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">triangulated from</text>
+<text x="433.0" y="138.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">several cameras</text>
+<rect x="534.0" y="26" width="142" height="128" rx="8" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<path d="M579.0 60.0 L581.0 62.9 L583.0 65.5 L585.0 67.5 L587.0 68.7 L589.0 69.0 L591.0 68.3 L593.0 66.7 L595.0 64.3 L597.0 61.5 L599.0 58.6 L601.0 55.8 L603.0 53.4 L605.0 51.8 L607.0 51.0 L609.0 51.3 L611.0 52.4 L613.0 54.4 L615.0 57.0 L617.0 59.9 L619.0 62.8 L621.0 65.4 L623.0 67.5 L625.0 68.7 L627.0 69.0 L629.0 68.3 L631.0 66.7" fill="none" stroke="#5d7189" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="579.0" cy="60.0" r="2.4" fill="#444" stroke="none" stroke-width="1.5"/>
+<circle cx="597.0" cy="61.5" r="2.4" fill="#444" stroke="none" stroke-width="1.5"/>
+<circle cx="615.0" cy="57.0" r="2.4" fill="#444" stroke="none" stroke-width="1.5"/>
+<circle cx="631.0" cy="66.7" r="2.4" fill="#444" stroke="none" stroke-width="1.5"/>
+<text x="605.0" y="104.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">Trajectories</text>
+<text x="605.0" y="123.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">labelled, gaps filled,</text>
+<text x="605.0" y="138.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">filtered</text>
+<rect x="104.0" y="210" width="142" height="128" rx="8" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<path d="M169.0 226.0 L181.0 242.0 L171.0 260.0 L187.0 262.0" fill="none" stroke="#444" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="169.0" cy="226.0" r="3.2" fill="#fff" stroke="#5d7189" stroke-width="1.6"/>
+<circle cx="181.0" cy="242.0" r="3.2" fill="#fff" stroke="#5d7189" stroke-width="1.6"/>
+<circle cx="171.0" cy="260.0" r="3.2" fill="#fff" stroke="#5d7189" stroke-width="1.6"/>
+<text x="175.0" y="288.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">Segment model</text>
+<text x="175.0" y="307.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">landmarks, joint centres,</text>
+<text x="175.0" y="322.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">segment axes</text>
+<rect x="276.0" y="210" width="142" height="128" rx="8" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<path d="M341.0 226.0 L353.0 242.0 L343.0 260.0 L359.0 262.0" fill="none" stroke="#444" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="341.0" y1="226.0" x2="346.0" y2="223.0" stroke="#5d7189" stroke-width="1.3"/>
+<circle cx="346.0" cy="223.0" r="2.2" fill="#444" stroke="none" stroke-width="1.5"/>
+<line x1="353.0" y1="242.0" x2="358.0" y2="246.0" stroke="#5d7189" stroke-width="1.3"/>
+<circle cx="358.0" cy="246.0" r="2.2" fill="#444" stroke="none" stroke-width="1.5"/>
+<line x1="343.0" y1="260.0" x2="337.0" y2="262.0" stroke="#5d7189" stroke-width="1.3"/>
+<circle cx="337.0" cy="262.0" r="2.2" fill="#444" stroke="none" stroke-width="1.5"/>
+<line x1="359.0" y1="262.0" x2="361.0" y2="268.0" stroke="#5d7189" stroke-width="1.3"/>
+<circle cx="361.0" cy="268.0" r="2.2" fill="#444" stroke="none" stroke-width="1.5"/>
+<text x="347.0" y="288.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#444" font-weight="700">Inverse kinematics</text>
+<text x="347.0" y="307.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">model fitted to</text>
+<text x="347.0" y="322.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">the markers</text>
+<rect x="448.0" y="210" width="142" height="128" rx="8" fill="#dfe5ec" stroke="#5d7189" stroke-width="1.6"/>
+<line x1="492.0" y1="259.0" x2="546.0" y2="259.0" stroke="#444" stroke-width="1.2"/>
+<line x1="492.0" y1="259.0" x2="492.0" y2="229.0" stroke="#444" stroke-width="1.2"/>
+<path d="M493.0 249.8 L495.0 249.3 L497.0 248.5 L499.0 247.4 L501.0 246.4 L503.0 246.0 L505.0 246.4 L507.0 247.3 L509.0 248.3 L511.0 248.9 L513.0 248.8 L515.0 248.2 L517.0 247.1 L519.0 245.6 L521.0 243.7 L523.0 241.6 L525.0 239.8 L527.0 238.5 L529.0 238.0 L531.0 238.5 L533.0 239.8 L535.0 241.6 L537.0 243.7 L539.0 245.6 L541.0 247.2 L543.0 248.3 L545.0 249.1" fill="none" stroke="#5d7189" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="519.0" y="288.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="#4d5f75" font-weight="700">Joint angles</text>
+<text x="519.0" y="307.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">q(t), and its</text>
+<text x="519.0" y="322.0" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">derivatives</text>
+<line x1="163.0" y1="90.0" x2="186.0" y2="90.0" stroke="#444" stroke-width="1.8" marker-end="url(#ag)"/>
+<line x1="335.0" y1="90.0" x2="358.0" y2="90.0" stroke="#444" stroke-width="1.8" marker-end="url(#ag)"/>
+<line x1="507.0" y1="90.0" x2="530.0" y2="90.0" stroke="#444" stroke-width="1.8" marker-end="url(#ag)"/>
+<line x1="249.0" y1="274.0" x2="272.0" y2="274.0" stroke="#444" stroke-width="1.8" marker-end="url(#ag)"/>
+<line x1="421.0" y1="274.0" x2="444.0" y2="274.0" stroke="#444" stroke-width="1.8" marker-end="url(#ag)"/>
+<path d="M605.0 157.0 L605.0 182.0 L175.0 182.0" fill="none" stroke="#444" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="175.0" y1="182.0" x2="175.0" y2="206.0" stroke="#444" stroke-width="1.8" marker-end="url(#ag)"/>
+<text x="18.0" y="368.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12" fill="#444" font-style="italic">marker-based and markerless systems differ mainly in the second step</text>
+</svg>

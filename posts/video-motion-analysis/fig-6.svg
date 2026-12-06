@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" width="700" height="450">
+<rect width="700" height="450" fill="#fff"/>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker><marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5d7189"/></marker></defs>
+<path d="M267.7 62.8 L337.2 239.6 L382.8 224.4 L332.3 41.2 Z" fill="#f1f1f1" stroke="#444" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M339.3 219.8 L249.9 390.9 L274.1 405.1 L380.7 244.2 Z" fill="#f1f1f1" stroke="#444" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="360.0" cy="232.0" r="23" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<line x1="300.0" y1="52.0" x2="360.0" y2="232.0" stroke="#bbb" stroke-width="1.3" stroke-dasharray="4 4"/>
+<line x1="360.0" y1="232.0" x2="401.1" y2="355.3" stroke="#bbb" stroke-width="1.3" stroke-dasharray="2 4"/>
+<path d="M379.6 290.8 L377.1 291.6 L374.5 292.3 L371.9 292.8 L369.3 293.3 L366.7 293.6 L364.0 293.9 L361.4 294.0 L358.7 294.0 L356.1 293.9 L353.5 293.7 L350.8 293.3 L348.2 292.9 L345.6 292.3 L343.1 291.6 L340.5 290.9 L338.0 290.0 L335.6 289.0 L333.2 287.9 L330.8 286.7 L328.5 285.4" fill="none" stroke="#444" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="352.0" y="311.6" text-anchor="start" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">knee flexion angle</text>
+<line x1="302.0" y1="271.3" x2="484.2" y2="147.9" stroke="#5d7189" stroke-width="2" stroke-dasharray="7 4"/>
+<path d="M458.8 159.2 L457.9 155.8 L457.6 152.4 L457.9 148.9 L458.8 145.5 L460.2 142.4 L462.2 139.5 L464.7 137.0 L467.6 135.0 L470.7 133.6 L474.1 132.7 L477.6 132.4 L481.0 132.7 L484.4 133.6 L487.6 135.0 L490.4 137.0 L492.9 139.5 L494.9 142.4 L496.4 145.5 L497.3 148.9 L497.6 152.4 L497.3 155.8 L496.4 159.2 L494.9 162.4 L492.9 165.2 L490.4 167.7 L487.6 169.7" fill="none" stroke="#5d7189" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#aa)"/>
+<text x="507.6" y="138.4" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12.5" fill="#4d5f75" font-weight="700">1  flexion / extension</text>
+<text x="507.6" y="154.4" text-anchor="start" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">around the thigh’s</text>
+<text x="507.6" y="169.4" text-anchor="start" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">mediolateral axis</text>
+<line x1="325.6" y1="211.7" x2="506.4" y2="318.4" stroke="#5d7189" stroke-width="2" stroke-dasharray="7 4"/>
+<path d="M490.7 313.4 L487.7 316.2 L485.1 318.9 L482.8 321.4 L480.9 323.7 L479.6 325.7 L478.8 327.3 L478.6 328.5 L479.0 329.2 L479.9 329.4 L481.4 329.2 L483.4 328.5 L485.8 327.3 L488.6 325.7 L491.7 323.7 L494.9 321.4 L498.3 318.8 L501.6 316.1 L504.8 313.3 L507.8 310.5 L510.5 307.8 L512.8 305.3 L514.7 303.0 L516.0 301.0 L516.8 299.4 L517.0 298.2 L516.6 297.5 L515.7 297.2 L514.2 297.5 L512.2 298.2" fill="none" stroke="#5d7189" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#aa)"/>
+<text x="521.8" y="309.3" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12.5" fill="#4d5f75" font-weight="700">2  abduction / adduction</text>
+<text x="521.8" y="325.3" text-anchor="start" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">around the floating axis</text>
+<line x1="360.0" y1="232.0" x2="241.7" y2="432.4" stroke="#5d7189" stroke-width="2" stroke-dasharray="7 4"/>
+<path d="M282.4 373.3 L288.3 374.0 L294.2 374.0 L300.0 373.3 L305.5 372.1 L310.4 370.2 L314.7 367.8 L318.2 364.9 L320.7 361.7 L322.4 358.2 L323.0 354.5 L322.6 350.8 L321.1 347.1 L318.7 343.5 L315.3 340.3 L311.2 337.4 L306.4 335.0 L301.0 333.1 L295.3 331.8 L289.3 331.2 L283.4 331.1 L277.6 331.8 L272.2 333.0 L267.3 334.9 L263.0 337.3 L259.5 340.2 L256.9 343.4 L255.3 346.9 L254.7 350.6 L255.1 354.4 L256.6 358.0" fill="none" stroke="#5d7189" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#aa)"/>
+<text x="312.0" y="406.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="12.5" fill="#4d5f75" font-weight="700">3  internal / external rotation</text>
+<text x="312.0" y="422.0" text-anchor="start" font-family="Open Sans, sans-serif" font-size="11.5" fill="#444">around the shank’s long axis</text>
+<circle cx="360.0" cy="232.0" r="4" fill="#5d7189" stroke="none" stroke-width="1.5"/>
+<text x="254.0" y="92.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">thigh</text>
+<text x="222.0" y="338.0" text-anchor="end" font-family="Open Sans, sans-serif" font-size="13" fill="#444" font-weight="700">shank</text>
+</svg>
